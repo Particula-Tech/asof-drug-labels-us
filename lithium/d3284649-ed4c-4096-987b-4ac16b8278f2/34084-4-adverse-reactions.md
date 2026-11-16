@@ -19,10 +19,10 @@ Because clinical trials are conducted under widely varying conditions, adverse r
 
 Pediatric Patients (7 to 17 years)
 
-Bipolar I Disorder: The following findings are based on an 8-week, placebo-controlled study for acute manic or mixed episodes of bipolar I disorder in pediatric patients 7 to 17 years (N= 81).
+Bipolar I Disorder:The following findings are based on an 8-week, placebo-controlled study for acute manic or mixed episodes of bipolar I disorder in pediatric patients 7 to 17 years (N= 81).
 In this study, lithium was administered at daily doses ranging from 300 to 3600 (mean dose 1483 mg ± 584) with serum levels ranging from 0 to 2.0 (mean level 0.98 mEq/L ± 0.47).
 
-Common Adverse Reactions (incidence ≥ 5% and at least twice the rate of placebo): nausea/vomiting, polyuria, thyroid abnormalities, tremor, thirst/polydipsia, dizziness, rash/dermatitis, ataxia/gait disturbance, decreased appetite, and blurry vision.
+Common Adverse Reactions (incidence ≥ 5% and at least twice the rate of placebo):nausea/vomiting, polyuria, thyroid abnormalities, tremor, thirst/polydipsia, dizziness, rash/dermatitis, ataxia/gait disturbance, decreased appetite, and blurry vision.
 
 Adverse Reactions Occurring at an Incidence of 2% or More in Lithium-Treated Pediatric Patients: Adverse reactions associated with the use of lithium (incidence of 2% or greater, rounded to the nearest percent, and lithium incidence greater than placebo) that occurred during acute therapy (up to 8-weeks in pediatric patients with bipolar disorder) are shown in Table 3.
 
@@ -55,9 +55,9 @@ Adult Patients
 The following adverse reactions have been identified following use of lithium.
 Because these reactions are reported voluntarily from a population of uncertain size, it is not always possible to reliably estimate their frequency or establish a causal relationship to drug exposure.
 
-Central Nervous System: tremor, muscle hyperirritability (fasciculations, twitching, clonic movements of whole limbs), hypertonicity, ataxia, choreoathetotic movements, hyperactive deep tendon reflexes, extrapyramidal symptoms including acute dystonia, cogwheel rigidity, blackout spells, epileptiform seizures, slurred speech, dizziness, vertigo, downbeat nystagmus, incontinence of urine or feces, somnolence, psychomotor retardation, restlessness, confusion, stupor, coma, tongue movements, tics, tinnitus, hallucinations, poor memory, slowed intellectual functioning, startled response, worsening of organic brain syndromes, myasthenic syndromes (rarely).
+Central Nervous System:tremor, muscle hyperirritability (fasciculations, twitching, clonic movements of whole limbs), hypertonicity, ataxia, choreoathetotic movements, hyperactive deep tendon reflexes, extrapyramidal symptoms including acute dystonia, cogwheel rigidity, blackout spells, epileptiform seizures, slurred speech, dizziness, vertigo, downbeat nystagmus, incontinence of urine or feces, somnolence, psychomotor retardation, restlessness, confusion, stupor, coma, tongue movements, tics, tinnitus, hallucinations, poor memory, slowed intellectual functioning, startled response, worsening of organic brain syndromes, myasthenic syndromes (rarely).
 
-EEG Changes: diffuse slowing, widening of frequency spectrum, potentiation and disorganization of background rhythm.
+EEG Changes:diffuse slowing, widening of frequency spectrum, potentiation and disorganization of background rhythm.
 
 Cardiovascular: conduction disturbance (mostly sinus node dysfunction with possibly severe sinus bradycardia and sinoatrial block), ventricular tachyarrhythmia, peripheral vasculopathy (resembling Raynaud’s Syndrome).
 

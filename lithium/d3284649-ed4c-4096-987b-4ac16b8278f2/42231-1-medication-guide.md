@@ -46,7 +46,7 @@ It is not known if lithium carbonate tablet is safe and effective in children un
 
 Who should not take lithium carbonate tablets?
 
-Do not take lithium carbonate tablets if you are allergic to lithium or any of the ingredients in lithium carbonate tablets.
+Do not take lithium carbonate tabletsif you are allergic to lithium or any of the ingredients in lithium carbonate tablets.
 See the end of this Medication Guide for a complete list of ingredients in lithium carbonate tablets.
 
 What should I tell my healthcare provider before taking lithium carbonate tablets?
@@ -64,7 +64,7 @@ Before taking lithium carbonate tablets, tell your healthcare provider if you:
   You should not breastfeed during treatment with lithium carbonate tablets.
   Talk to your healthcare provider about the best way to feed your baby if you take lithium carbonate tablets.
 
-Tell your healthcare provider about all the medicines you take, including prescription, over-the-counter medicines, vitamins, and herbal supplements.
+Tell your healthcare provider about all the medicines you take,including prescription, over-the-counter medicines, vitamins, and herbal supplements.
 
 Using lithium carbonate tablets with certain other medicines may affect each other causing possible side effects.
 Lithium carbonate tablets may affect the way other medicines work, and other medicines may affect how lithium carbonate tablets work.
@@ -84,7 +84,7 @@ Especially tell your healthcare provider if you take:
 - St John’s Wort
 
 Your healthcare provider can tell you if it is safe to take lithium carbonate tablets with your other medicines.
-Do not start or stop any medicines while taking lithium carbonate tablets without talking to your healthcare provider first.
+Do notstart or stop any medicines while taking lithium carbonate tablets without talking to your healthcare provider first.
 
 Know the medicines you take.
 Keep a list of your medicines to show your healthcare provider and pharmacist when you get a new medicine.
@@ -112,7 +112,7 @@ What should I avoid while taking lithium carbonate tablets?
   Follow your healthcare provider instructions about the type and amount of liquids you should drink.
   In some cases, drinking too much liquid can be as unsafe as not drinking enough.
 
-Do not change the amount of salt in your diet.
+Do notchange the amount of salt in your diet.
 Changing the amount of salt in your diet could change the amount of lithium carbonate in your blood.
 
 What are the possible side effects of lithium carbonate tablets?
@@ -207,11 +207,11 @@ You can ask your pharmacist or healthcare provider for information about lithium
 
 For more information about lithium carbonate tablets, call 1-800-818-4555.
 
-What are the ingredients in lithium carbonate tablets?
+What are the ingredients inlithium carbonate tablets?
 
 Active ingredient:lithium carbonate, USP
 
-Inactive ingredients: microcrystalline cellulose, povidone, sodium lauryl sulfate, sodium starch glycolate type A, colloidal silicon dioxide and calcium stearate.
+Inactive ingredients:microcrystalline cellulose, povidone, sodium lauryl sulfate, sodium starch glycolate type A, colloidal silicon dioxide and calcium stearate.
 
 Dispense with Medication Guide available at: https://www.sunpharma.com/usa/products
 

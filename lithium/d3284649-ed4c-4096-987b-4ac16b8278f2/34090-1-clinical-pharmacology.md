@@ -9,7 +9,7 @@ The mechanism of action of lithium as a mood stabilizing agent is unknown.
 Absorption
 
 After oral administration, lithium is reported to be completely absorbed in the upper gastrointestinal tract.
-Peak serum concentrations (Tmax) occur 0.25 to 3 hours after oral administration of immediate release preparations and 2 to 6 hours after sustained-release preparations.
+Peak serum concentrations (T max) occur 0.25 to 3 hours after oral administration of immediate release preparations and 2 to 6 hours after sustained-release preparations.
 
 Distribution
 

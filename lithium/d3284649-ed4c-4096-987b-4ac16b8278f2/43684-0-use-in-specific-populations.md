@@ -5,8 +5,7 @@
 Risk Summary Lithium may cause harm when administered to a pregnant woman.
 Early voluntary reports to international birth registries suggested an increase in cardiovascular malformations, especially for Ebstein’s anomaly, with first trimester use of lithium.
 Subsequent case-control and cohort studies indicate that the increased risk for cardiac malformations is likely to be small; however, the data are insufficient to establish a drug-associated risk.
-There are concerns for maternal and/or neonatal lithium toxicity during late pregnancy and the postpartum period [see Clinical Considerations].
-Published animal developmental and toxicity studies in mice and rats report an increased incidence of fetal mortality, decreased fetal weight, increased fetal skeletal abnormalities, and cleft palate (mouse fetuses only) with oral doses of lithium that produced serum concentrations similar to the human therapeutic range.
+There are concerns for maternal and/or neonatal lithium toxicity during late pregnancy and the postpartum period [see Clinical Considerations].Published animal developmental and toxicity studies in mice and rats report an increased incidence of fetal mortality, decreased fetal weight, increased fetal skeletal abnormalities, and cleft palate (mouse fetuses only) with oral doses of lithium that produced serum concentrations similar to the human therapeutic range.
 Other published animal studies report adverse effects on embryonic implantation in rats after lithium administration.
 Advise pregnant women of the potential risk to a fetus.
 The background risk of major birth defects and miscarriage for the indicated population(s) is unknown.

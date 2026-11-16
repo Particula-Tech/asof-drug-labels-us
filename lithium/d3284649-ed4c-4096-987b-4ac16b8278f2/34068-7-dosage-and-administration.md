@@ -22,7 +22,7 @@ Lithium Dosing for Bipolar I Disorder
 | Adult and Pediatric Patients over 30 kg | Tablets | 300 mg three times daily | 300 mg every 3 days | 0.8 to 1.2 mEq/L | 600 mg two to three times daily | 0.8 to 1.0 mEq/L | 300 to 600 mg two to three times daily |
 | Pediatric Patients 20 to 30 kg | Tablets | 300 mg twice daily | 300 mg weekly | 600 to 1500 mg in divided doses daily | 600 to 1200 mg in divided doses daily |  |  |
 
-Each 5 mL of Lithium Oral Solution contains 8 mEq of lithium ion (Li+) which is equivalent to the amount of lithium in 300 mg of lithium carbonate.
+Each 5 mL of Lithium Oral Solution contains 8 mEq of lithium ion (Li +) which is equivalent to the amount of lithium in 300 mg of lithium carbonate.
 See Table 2 for lithium carbonate and lithium oral solution dose conversion.
 
 Table 2.
@@ -52,6 +52,5 @@ Restart treatment at the preconception dose when the patient is medically stable
 
 ## 2.5 Dosage Adjustments for Patients with Renal Impairment
 
-Start patients with mild to moderately impaired renal function (creatinine clearance 30 to 89 mL/min evaluated by Cockcroft-Gault) with dosages less than those for patients with normal renal function [see Dosage and Administration (2.2)].
-Titrate slowly while frequently monitoring serum lithium concentrations and monitoring for signs of lithium toxicity.
+Start patients with mild to moderately impaired renal function (creatinine clearance 30 to 89 mL/min evaluated by Cockcroft-Gault) with dosages less than those for patients with normal renal function [see Dosage and Administration (2.2)].Titrate slowly while frequently monitoring serum lithium concentrations and monitoring for signs of lithium toxicity.
 Lithium is not recommended for use in patients with severe renal impairment (creatinine clearance less than 30 mL/min evaluated by Cockcroft-Gault) [see Use in Specific Populations (8.6)].

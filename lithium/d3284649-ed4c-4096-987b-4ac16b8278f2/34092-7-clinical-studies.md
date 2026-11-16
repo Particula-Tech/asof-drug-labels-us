@@ -17,10 +17,10 @@ Table 5: Primary Efficacy Results
 | N | Mean Baseline Score (SD) | LS Mean Change from Baseline (SE) | Differencea (95% CI) |  |  |
 | Acute Efficacy | Lithium: | 53 | 29.5 (5.6) | -12.9 (3.1) | -5.5 (-10.5, -0.5) |
 | Placebo: | 28 | 30.0 (6.0) | -7.3 (3.1) |  |  |
-| Analysis | Treatment Groupb | All-cause Discontinuation |  |  |  |
-| N | Number of Discontinued Subjects |  | Hazard Ratioc (95% CI) |  |  |
+| Analysis | Treatment Group b | All-cause Discontinuation |  |  |  |
+| N | Number of Discontinued Subjects |  | Hazard Ratio c (95% CI) |  |  |
 | Randomized Withdrawal | Lithium: | 17 | 7 (41.2%) |  | 0.28 (0.10, 0.78) |
 
 SD: standard deviation; SE: standard error; LS Mean: least-squares mean; CI: confidence interval.
 
-a Difference (drug minus placebo) in least-squares mean change from baseline. b Patients analyzed by received treatment. c Lithium to placebo.
+aDifference (drug minus placebo) in least-squares mean change from baseline. bPatients analyzed by received treatment. cLithium to placebo.
