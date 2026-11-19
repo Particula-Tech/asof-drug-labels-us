@@ -75,9 +75,6 @@ The time course of ACR 20 response for Study RA-III is shown in Figure 1.
 In Study RA-III, 85% of subjects with ACR 20 responses at Week 24 maintained the response at 52 weeks.
 The time course of ACR 20 response for Study RA-I and Study RA-II were similar.
 
-| Figure 1. Study RA-III ACR 20 Responses over 52 Weeks |
-| --- |
-
 In Study RA-IV, 53% of subjects treated with adalimumab 40 mg every other week plus standard of care had an ACR 20 response at Week 24 compared to 35% on placebo plus standard of care (p < 0.001).
 No unique adverse reactions related to the combination of adalimumab and other DMARDs were observed.
 
@@ -391,11 +388,11 @@ Clinical Remission and Clinical Response in Study PCD-I
 |  | Low Maintenance DoseThe low maintenance dose was 20 mg every other week for subjects weighing ≥ 40 kg and 10 mg every other week for subjects weighing < 40 kg. (20 or 10 mg every other week) N = 95 | High Maintenance DoseThe high maintenance dose was 40 mg every other week for subjects weighing ≥ 40 kg and 20 mg every other week for subjects weighing < 40 kg. (40 or 20 mg every other week) N = 93 |
 | --- | --- | --- |
 | Week 26 |  |  |
-| Clinical remissionClinical remission defined as PCDAI ≤ 10. | 28% | 39% |
-| Clinical responseClinical response defined as reduction in PCDAI of at least 15 points from baseline. | 48% | 59% |
+| Clinical RemissionClinical remission defined as PCDAI ≤ 10. | 28% | 39% |
+| Clinical ResponseClinical response defined as reduction in PCDAI of at least 15 points from baseline. | 48% | 59% |
 | Week 52 |  |  |
-| Clinical remission | 23% | 33% |
-| Clinical response | 28% | 42% |
+| Clinical Remission | 23% | 33% |
+| Clinical Response | 28% | 42% |
 
 ## 14.7 Clinical Studies in Adults with Ulcerative Colitis
 
@@ -419,7 +416,7 @@ In Study UC-II, 518 subjects were randomized to receive either adalimumab 160 mg
 Corticosteroid taper was permitted starting at Week 8.
 
 In both Studies UC-I and UC-II, a greater percentage of the subjects treated with 160/80 mg of adalimumab compared to subjects treated with placebo achieved induction of clinical remission.
-In Study UC-II, a greater percentage of the subjects treated with 160/80 mg of adalimumab compared to subjects treated with placebo achieved sustained clinical remission (clinical remission at both Weeks 8 and 52) (see Table 15).
+In Study UC-II, a greater percentage of the subjects treated with 160/80 mg of adalimumab compared to subjects treated with placebo achieved sustained clinical remission (clinical remission at both Weeks 8 and 52) (Table 15).
 
 Table 15.
 Induction of Clinical Remission in Studies UC-I and UC-II and Sustained Clinical Remission in Study UC-II (Percent of Subjects)
@@ -583,7 +580,7 @@ Analysis Results of Time to Treatment Failure (Study PUV-I)
 |  | Placebo N = 30 | Adalimumab N = 60 | HR (95% CI)HR of adalimumab versus placebo from proportional hazards regression with treatment as factor. |
 | --- | --- | --- | --- |
 | Failure (n[%]) | 18 (60%) | 16 (26.7%) | 0.25 (0.12, 0.49) |
-| Median Time to Failure (Weeks) (95% CI)Estimated based on Kaplan-Meier curve. | 24.1 (12.4, 81.0) | NENE = not estimable. Fewer than half of at-risk subjects had an event |  |
+| Median Time to Failure (Weeks) (95% CI)Estimated based on Kaplan-Meier curve. | 24.1 (12.4, 81.0) | NENE = not estimable. Fewer than half of at-risk subjects had an event. |  |
 
 Figure 4.
 Kaplan-Meier Curves Summarizing Time to Treatment Failure (Study PUV-I)
