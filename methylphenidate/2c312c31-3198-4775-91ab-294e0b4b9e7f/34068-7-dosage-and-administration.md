@@ -21,7 +21,7 @@ Dose titration, final dosage, and wear time should be individualized according t
 | Transdermal System Size | 12.5 cm 2 | 18.75 cm 2 | 25 cm 2 | 37.5 cm 2 |
 | Nominal Delivered Dose* (mg/9 hours) | 10 mg | 15 mg | 20 mg | 30 mg |
 | Delivery Rate* | (1.1 mg/hr)* | (1.6 mg/hr)* | (2.2 mg/hr)* | (3.3 mg/hr)* |
-| *Nominal in vivo delivery rate in children and adolescents when applied to the hip, based on a 9-hour wear period. |  |  |  |  |
+| *Nominal in vivodelivery rate in children and adolescents when applied to the hip, based on a 9-hour wear period. |  |  |  |  |
 
 Patients converting from another formulation of methylphenidate should follow the above titration schedule due to differences in bioavailability of DAYTRANA compared to other products.
 
@@ -40,7 +40,7 @@ When applying the transdermal system the next morning, place on the opposite hip
 If patients or caregivers experience difficulty separating the transdermal system from the release liner or observe transfer of adhesive to the liner, tearing and/or other damage to the transdermal system during removal from the liner, the transdermal system should be discarded and a new transdermal system should be applied.
 Patients or caregivers should inspect the release liner to ensure that no adhesive containing medication has transferred to the liner.
 If adhesive transfer has occurred, the transdermal system should be discarded.
-Refer to the Instructions for Use for recommendations for discarding used DAYTRANA.
+Refer to the Instructions for Usefor recommendations for discarding used DAYTRANA.
 
 DAYTRANA should be applied immediately after opening the individual pouch and removing the protective liner.
 Do not use if the individual pouch seal is broken or if the transdermal system appears to be damaged.

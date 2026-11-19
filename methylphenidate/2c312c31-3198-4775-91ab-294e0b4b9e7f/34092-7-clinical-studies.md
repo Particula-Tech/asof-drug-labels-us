@@ -1,6 +1,6 @@
 # 14 CLINICAL STUDIES
 
-DAYTRANA was demonstrated to be effective in the treatment of ADHD in two (2) randomized double-blind, placebo-controlled studies in children aged 6 to 12 years and one (1) randomized, double-blind, placebo-controlled study in adolescents aged 13 to 17 years who met Diagnostic and Statistical Manual (DSM-IV-TR®) criteria for ADHD.
+DAYTRANA was demonstrated to be effective in the treatment of ADHD in two (2) randomized double-blind, placebo-controlled studies in children aged 6 to 12 years and one (1) randomized, double-blind, placebo-controlled study in adolescents aged 13 to 17 years who met Diagnostic and Statistical Manual (DSM-IV-TR ®) criteria for ADHD.
 DAYTRANA wear time was 9 hours in all three (3) studies.
 
 In Study 1, conducted in a classroom setting, symptoms of ADHD were evaluated by school teachers and observers using the Deportment Subscale from the Swanson, Kotkin, Agler, M-Flynn, and Pelham (SKAMP) rating scale which assesses behavior symptoms in the classroom setting.

@@ -1,4 +1,4 @@
-| INSTRUCTIONS FOR USE DAYTRANA® (day-TRON-ah) (methylphenidate transdermal system) CII |
+| INSTRUCTIONS FOR USE DAYTRANA ®(day-TRON-ah) (methylphenidate transdermal system) CII |
 | --- |
 
 1.
@@ -77,15 +77,15 @@ Figure C Figure D
 
 Layers:
 
-- Protective liner: The protective liner is the layer that you remove before you put the patch on (See Figure C).
-- Adhesive with medicine: The adhesive with medicine is the layer that sticks to your skin (See Figure C).
-- Outside backing: The outside backing is the layer that you see after you put the patch on your skin.
+- Protective liner:The protective liner is the layer that you remove before you put the patch on (See Figure C).
+- Adhesive with medicine:The adhesive with medicine is the layer that sticks to your skin (See Figure C).
+- Outside backing:The outside backing is the layer that you see after you put the patch on your skin.
   The word "Daytrana" is printed on this layer (See Figure D).
 
 - Apply the patch right away after you remove the patch from protective pouch.
 - Hold the patch with the hard protective liner facing you.
   The word DAYTRANA will appear backwards.
-- Gently bend the patch along the faint line and slowly peel half the liner, which covers the sticky surface of the patch (See Figure E).
+- Gentlybend the patch along the faint line and slowly peelhalf the liner, which covers the sticky surface of the patch (See Figure E).
 
 Figure E
 
@@ -97,7 +97,7 @@ Figure F
 
 - Press the sticky side of the patch firmly into place and smooth it down.
 - While you are still holding the sticky side down, gently fold back the other half of the patch.
-- Hold an edge of the remaining protective liner and slowly peel it off (See Figure G).
+- Hold an edge of the remaining protective liner and slowly peelit off (See Figure G).
 
 Figure G
 

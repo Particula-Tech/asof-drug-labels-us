@@ -26,7 +26,7 @@ Priapism
 Advise patients, caregivers, and family members of the possibility of painful or prolonged penile erections (priapism).
 Instruct the patient to seek immediate medical attention in the event of priapism [see Warnings and Precautions (5.6)].
 
-Circulation problems in fingers and toes [Peripheral vasculopathy, including Raynaud’s phenomenon] [see Warnings and Precautions (5.7)]
+Circulation problems in fingers and toes[Peripheral vasculopathy, including Raynaud’s phenomenon] [see Warnings and Precautions (5.7)]
 
 - Instruct patients beginning treatment with DAYTRANA about the risk of peripheral vasculopathy, including Raynaud’s Phenomenon, and in associated signs and symptoms: fingers or toes may feel numb, cool, painful, and/or may change color from pale, to blue, to red.
 - Instruct patients to report to their physician any new numbness, pain, skin color change, or sensitivity to temperature in fingers or toes.
@@ -93,6 +93,6 @@ By: Noven Pharmaceuticals, Inc., Miami, FL 33186.
 
 For more information, call 1-800-455-8070 or visit www.daytrana.com.
 
-DOT Matrix™ is a trademark of Noven Pharmaceuticals, Inc. DAYTRANA® is a registered trademark of Noven Therapeutics, LLC.
+DOT Matrix™ is a trademark of Noven Pharmaceuticals, Inc. DAYTRANA ®is a registered trademark of Noven Therapeutics, LLC.
 
 102086-23

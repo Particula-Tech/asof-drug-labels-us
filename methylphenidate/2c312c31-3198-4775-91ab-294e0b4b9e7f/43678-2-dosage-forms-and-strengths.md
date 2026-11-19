@@ -8,4 +8,4 @@ Four dosage strengths are available:
 | 15 | 1.6 | 18.75 | 41.3 |
 | 20 | 2.2 | 25 | 55 |
 | 30 | 3.3 | 37.5 | 82.5 |
-| *Nominal in vivo delivery rate in children and adolescents when applied to the hip, based on a 9-hour wear period. |  |  |  |
+| *Nominal in vivodelivery rate in children and adolescents when applied to the hip, based on a 9-hour wear period. |  |  |  |

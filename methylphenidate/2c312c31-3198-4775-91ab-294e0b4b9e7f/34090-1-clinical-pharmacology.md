@@ -18,7 +18,7 @@ The pharmacokinetics of DAYTRANA when applied to the hip for 9 hours have been s
 Absorption
 
 The amount of methylphenidate absorbed systemically is a function of both wear time and transdermal system size.
-In patients with ADHD, peak plasma levels of methylphenidate are reached at about 10 hours after single application and 8 hours after repeat transdermal system applications (12.5cm2 to 37.5cm2) when worn up to 9 hours.
+In patients with ADHD, peak plasma levels of methylphenidate are reached at about 10 hours after single application and 8 hours after repeat transdermal system applications (12.5cm 2to 37.5cm 2) when worn up to 9 hours.
 
 On single dosing of children or adolescents with DAYTRANA, there was a delay of, on average, 2 hours before d-methylphenidate was detectable in the circulation.
 On repeat dosing, low concentrations (1.2-3.0 ng/mL in children and 0.5-1.7ng/mL in adolescents, on average across the dose range) were observed earlier in the profile, due to carry-over effect.
@@ -37,10 +37,10 @@ Following the application of DAYTRANA once daily with a 9-hour wear time, the me
 | C ssmin (ng/mL) | 0.544 ± 0.383 | 1.02 ± 0.629 | 0.360 ± 0.478 | 1.50 ± 0.937 |
 | AUC ss (ng·hr/mL) | 85.7 ± 50.0 | 167 ± 66.0 | 59.7 ± 19.1 | 216 ± 80.8 |
 | t lag (h) 4 | 0 (0 - 2.0) | 0 (0 - 2.0) | 0 | 0 |
-| 1 Dose maintained fixed for 28 days;2 Dose escalated at 7 day intervals from 12.5 cm2 through 18.75 cm2 and 25 cm2 to 37.5 cm2;3 Dose escalated at 7 day intervals from 18 mg through 27 mg and 36 mg to 54 mg;4 Median (minimum - maximum); t lag = Last Sampling Time Prior to Time of First Quantifiable Plasma Concentration |  |  |  |  |
+| 1Dose maintained fixed for 28 days; 2Dose escalated at 7 day intervals from 12.5 cm 2through 18.75 cm 2and 25 cm 2to 37.5 cm 2; 3Dose escalated at 7 day intervals from 18 mg through 27 mg and 36 mg to 54 mg; 4Median (minimum - maximum); t lag= Last Sampling Time Prior to Time of First Quantifiable Plasma Concentration |  |  |  |  |
 
-Following administration of DAYTRANA 12.5cm2 to pediatric and adolescent ADHD patients daily for 7 days, there were 13% and 14% increases, respectively, in steady state area under the plasma concentration-time curve (AUC ss) relative to that anticipated on the basis of single dose pharmacokinetics (AUC0 -∞); after 28 days administration, these increments increased to 64% and 76%, respectively.
-C max increased by nearly 69% and 100% within 4 weeks of daily administration of the starting dose in children and adolescents, respectively.
+Following administration of DAYTRANA 12.5cm 2to pediatric and adolescent ADHD patients daily for 7 days, there were 13% and 14% increases, respectively, in steady state area under the plasma concentration-time curve (AUC ss) relative to that anticipated on the basis of single dose pharmacokinetics (AUC0 -∞); after 28 days administration, these increments increased to 64% and 76%, respectively.
+C maxincreased by nearly 69% and 100% within 4 weeks of daily administration of the starting dose in children and adolescents, respectively.
 
 The observed exposures with DAYTRANA could not be explained by drug accumulation predicted from observed single dose pharmacokinetics and there was no evidence that clearance or rate of elimination changed between single and repeat dosing.
 Neither were they explainable by differences in dosing patterns between treatments, age, race, or gender.
@@ -51,19 +51,19 @@ In the single- and multiple dose study described above, exposure to l-methylphen
 In a phase 2 PK/PD study in children aged 6-12 years, 2/3 of patients had 2-hour d-MPH concentrations < 5 ng/mL on chronic dosing, and at 3 hours 40% of patients had d-MPH concentrations < 5 ng/mL [see Clinical Studies (14)].
 
 When DAYTRANA is applied to inflamed skin both the rate and extent of absorption are increased as compared with intact skin.
-When applied to inflamed skin, lag time is no greater than 1 hour, T max is 4 hours, and both C max and AUC are approximately 3-fold higher.
+When applied to inflamed skin, lag time is no greater than 1 hour, T maxis 4 hours, and both C maxand AUC are approximately 3-fold higher.
 
 When heat is applied to DAYTRANA after application, both the rate and the extent of absorption are significantly increased.
-Median T lag occurs 1 hour earlier, T max occurs 0.5 hours earlier, and median C max and AUC are 2-fold and 2.5-fold higher, respectively.
+Median T lagoccurs 1 hour earlier, T maxoccurs 0.5 hours earlier, and median C maxand AUC are 2-fold and 2.5-fold higher, respectively.
 
 Application sites other than the hip can have different absorption characteristics and have not been adequately studied in safety or efficacy studies.
 
 Dose Proportionality
 
-Following a single 9-hour application of DAYTRANA doses of 10 mg / 9 hours to 30 mg / 9 hours transdermal systems to 34 children with ADHD, C max and AUC 0-t of d-methylphenidate were proportional to the transdermal system dose.
+Following a single 9-hour application of DAYTRANA doses of 10 mg / 9 hours to 30 mg / 9 hours transdermal systems to 34 children with ADHD, C maxand AUC 0-tof d-methylphenidate were proportional to the transdermal system dose.
 Mean plasma concentration-time plots are shown in Figure 1.
-C max of l-methylphenidate was also proportional to the transdermal system dose.
-AUC 0-t of l-methylphenidate was only slightly greater than proportional to transdermal system dose.
+C maxof l-methylphenidate was also proportional to the transdermal system dose.
+AUC 0-tof l-methylphenidate was only slightly greater than proportional to transdermal system dose.
 
 Distribution
 
@@ -78,10 +78,10 @@ Transdermal administration of methylphenidate exhibits much less first pass effe
 Consequently, a much lower dose of DAYTRANA on a mg/kg basis compared to oral dosages may still produce higher exposures of d-MPH with transdermal administration compared to oral administration.
 In addition, very little, if any, l-methylphenidate is systemically available after oral administration due to first pass metabolism, whereas after transdermal administration of racemic methylphenidate exposure to l-methylphenidate is nearly as high as to d-methylphenidate.
 
-The mean elimination t 1/2 from plasma of d-methylphenidate after removal of DAYTRANA in children aged 6 to 12 years and adolescents aged 13-17 years was approximately 4 to 5 hours.
-The t 1/2 of l-methylphenidate was shorter than for d-methylphenidate and ranged from 1.4 to 2.9 hours, on average.
+The mean elimination t 1/2from plasma of d-methylphenidate after removal of DAYTRANA in children aged 6 to 12 years and adolescents aged 13-17 years was approximately 4 to 5 hours.
+The t 1/2of l-methylphenidate was shorter than for d-methylphenidate and ranged from 1.4 to 2.9 hours, on average.
 
-The C max and AUC of d-methylphenidate were approximately 50% lower in adolescents, compared to children, following either a 1-day or 7-day administration of DAYTRANA (10mg/9hr).
+The C maxand AUC of d-methylphenidate were approximately 50% lower in adolescents, compared to children, following either a 1-day or 7-day administration of DAYTRANA (10mg/9hr).
 Multiple-dose administration of DAYTRANA did not result in significant accumulation of methylphenidate; following 7 days of DAYTRANA administration (10mg/9hr) in children and adolescents, the accumulation index of methylphenidate was 1.1, based on the mean steady state area under the plasma concentration-time curve (AUC ss) relative to that anticipated on the basis of single dose pharmacokinetics (AUC 0-∞).
 
 Food Effects
