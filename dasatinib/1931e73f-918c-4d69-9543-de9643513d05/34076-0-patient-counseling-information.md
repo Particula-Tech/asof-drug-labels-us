@@ -86,4 +86,4 @@ Advise patients not to drink grapefruit juice as it may increase the amount of D
 Distributed by: Prasco Laboratories Mason, OH 45040 USA
 
 Rev.
-07/2024
+10/2026
