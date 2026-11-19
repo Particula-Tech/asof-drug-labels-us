@@ -134,5 +134,5 @@ Because these reactions are reported voluntarily from a population of uncertain 
 - Sweet’s syndrome (acute febrile neutrophilic dermatosis)
 - decreased bone density and osteoporosis in pediatric patients receiving chronic treatment with filgrastim products
 - myelodysplastic syndrome (MDS) and acute myeloid leukemia (AML) in patients with breast and lung cancer receiving chemotherapy and/or radiotherapy [see Warnings and Precautions (5.8)]
-- large and medium vessel arteritis, including aortitis [see Warnings and Precautions (5.15)]
+- Large and medium vessel arteritis, including aortitis [see Warnings and Precautions (5.15)]
 - extramedullary hematopoiesis
