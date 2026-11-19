@@ -16,9 +16,9 @@ Chlordiazepoxide Hydrochloride revealed a “taming” action with the eliminati
 The taming effect of chlordiazepoxide hydrochloride was further demonstrated in rats made vicious by lesions in the septal area of the brain.
 The drug dosage which effectively blocked the vicious reaction was well below the dose which caused sedation in these animals.
 
-The LD 50 of parenterally administered chlordiazepoxide hydrochloride was determined in mice (72 hours) and rats (5 days), and calculated according to the method of Miller and Tainter, with the following results: mice, IV, 123±12mg/kg; mice, IM, 366±7mg/kg; rats, IV, 120±7 mg/kg; rats, IM, >160 mg/kg.
+The LD 50of parenterally administered chlordiazepoxide hydrochloride was determined in mice (72 hours) and rats (5 days), and calculated according to the method of Miller and Tainter, with the following results: mice, IV, 123±12mg/kg; mice, IM, 366±7mg/kg; rats, IV, 120±7 mg/kg; rats, IM, >160 mg/kg.
 
-Effects on Reproduction
+Effects on Reproduction​​​​​​​
 
 Reproduction studies in rats fed 10, 20 and 80 mg/kg daily and bred through one or two matings showed no congenital anomalies, nor were there adverse effects on lactation of the dams or growth of the newborn.
 However, in another study at 100 mg/kg daily there was noted a significant decrease in the fertilization rate and a marked decrease in the viability and body weight of offspring which may be attributable to sedative activity, thus resulting in lack of interest in mating and lessened maternal nursing and care of the young.

@@ -1,10 +1,10 @@
 # DESCRIPTION
 
-Chlordiazepoxide Hydrochloride, is the prototype for the benzodiazepine compounds.
+Chlordiazepoxide hydrochloride, is the prototype for the benzodiazepine compounds.
 It is a versatile therapeutic agent of proven value for the relief of anxiety.
-Chlordiazepoxide Hydrochloride is among the safer of the effective psychopharmacologic compounds available, as demonstrated by extensive clinical evidence.
+Chlordiazepoxide hydrochloride is among the safer of the effective psychopharmacologic compounds available, as demonstrated by extensive clinical evidence.
 
-Chlordiazepoxide Hydrochloride is available as capsules containing 5 mg, 10 mg or 25 mg chlordiazepoxide hydrochloride.
+Chlordiazepoxide hydrochloride is available as capsules containing 5 mg, 10 mg or 25 mg chlordiazepoxide hydrochloride.
 In addition, each capsule contains the following inactive ingredients:
 
 5 mg: colloidal silicon dioxide, corn starch, D & C Yellow #10, FD & C Blue #1, FD & C Yellow #6, gelatin, lactose monohydrate, talc, titanium dioxide, shellac, black iron oxide, and propylene glycol.
@@ -13,7 +13,7 @@ In addition, each capsule contains the following inactive ingredients:
 
 25 mg: colloidal silicon dioxide, corn starch, D & C Yellow #10, FD & C Blue #1, gelatin, lactose monohydrate, talc, titanium dioxide, shellac, black iron oxide, and propylene glycol.
 
-Chlordiazepoxide Hydrochloride is 7-chloro-2-(methylamino)-5-phenyl-3H-1,4-benzodiazepine 4-oxide hydrochloride.
+Chlordiazepoxide hydrochloride is 7-chloro-2-(methylamino)-5-phenyl-3 H-1,4-benzodiazepine 4-oxide hydrochloride.
 A white to practically white crystalline substance, it is soluble in water.
 It is unstable in solution and the powder must be protected from light.
 The molecular weight is 336.22.
