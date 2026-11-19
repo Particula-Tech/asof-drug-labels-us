@@ -2,4 +2,4 @@
 
 Rx only
 
-LAB-0013-6.0 Revised April 2026
+LAB-0013-7.0 Revised November 2026
