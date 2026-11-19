@@ -84,7 +84,7 @@ No unique adverse reactions related to the combination of adalimumab and other D
 In Study RA-V with MTX naïve subjects with recent onset RA, the combination treatment with adalimumab plus MTX led to greater percentages of subjects achieving ACR responses than either MTX monotherapy or adalimumab monotherapy at Week 52 and responses were sustained at Week 104 (see Table 5).
 
 Table 5.
-ACR Response in Study RA-V (Percent of Subjectsa)
+ACR Response in Study RA-V (Percent of Subjects)
 
 | Response | MTXp < 0.05, Adalimumab/MTX vs. MTX for ACR 20 p < 0.001, Adalimumab/MTX vs. MTX for ACR 50 and 70, and Major Clinical Response N = 257 | Adalimumabp < 0.001, Adalimumab/MTX vs. Adalimumab N = 274 | Adalimumab/MTX N = 268 |
 | --- | --- | --- | --- |
@@ -391,11 +391,11 @@ Clinical Remission and Clinical Response in Study PCD-I
 |  | Low Maintenance DoseThe low maintenance dose was 20 mg every other week for subjects weighing ≥ 40 kg and 10 mg every other week for subjects weighing < 40 kg. (20 or 10 mg every other week) N = 95 | High Maintenance DoseThe high maintenance dose was 40 mg every other week for subjects weighing ≥ 40 kg and 20 mg every other week for subjects weighing < 40 kg. (40 or 20 mg every other week) N = 93 |
 | --- | --- | --- |
 | Week 26 |  |  |
-| Clinical remissionClinical remission defined as PCDAI ≤ 10. | 28% | 39% |
-| Clinical responseClinical response defined as reduction in PCDAI of at least 15 points from baseline. | 48% | 59% |
+| Clinical RemissionClinical remission defined as PCDAI ≤ 10. | 28% | 39% |
+| Clinical ResponseClinical response defined as reduction in PCDAI of at least 15 points from baseline. | 48% | 59% |
 | Week 52 |  |  |
-| Clinical remission | 23% | 33% |
-| Clinical response | 28% | 42% |
+| Clinical Remission | 23% | 33% |
+| Clinical Response | 28% | 42% |
 
 ## 14.7 Clinical Studies in Adults with Ulcerative Colitis
 
@@ -419,7 +419,7 @@ In Study UC-II, 518 subjects were randomized to receive either adalimumab 160 mg
 Corticosteroid taper was permitted starting at Week 8.
 
 In both Studies UC-I and UC-II, a greater percentage of the subjects treated with 160/80 mg of adalimumab compared to subjects treated with placebo achieved induction of clinical remission.
-In Study UC-II, a greater percentage of the subjects treated with 160/80 mg of adalimumab compared to subjects treated with placebo achieved sustained clinical remission (clinical remission at both Weeks 8 and 52) (see Table 15).
+In Study UC-II, a greater percentage of the subjects treated with 160/80 mg of adalimumab compared to subjects treated with placebo achieved sustained clinical remission (clinical remission at both Weeks 8 and 52) (Table 15).
 
 Table 15.
 Induction of Clinical Remission in Studies UC-I and UC-II and Sustained Clinical Remission in Study UC-II (Percent of Subjects)
@@ -505,7 +505,6 @@ Nail pain was also evaluated and improvement in nail pain was observed in Study 
 ## 14.10 Clinical Studies in Hidradenitis Suppurativa
 
 Two randomized, double-blind, placebo-controlled studies (Studies HS-I and II) evaluated the safety and efficacy of adalimumab in a total of 633 adult subjects with moderate to severe hidradenitis suppurativa (HS) with Hurley Stage II or III disease and with at least 3 abscesses or inflammatory nodules.
-
 In both studies, subjects received placebo or adalimumab at an initial dose of 160 mg at Week 0, 80 mg at Week 2, and 40 mg every week starting at Week 4 and continued through Week 11.
 Subjects used topical antiseptic wash daily.
 Concomitant oral antibiotic use was allowed in Study HS-II.
@@ -588,6 +587,5 @@ Analysis Results of Time to Treatment Failure (Study PUV-I)
 Figure 4.
 Kaplan-Meier Curves Summarizing Time to Treatment Failure (Study PUV-I)
 
-| Study PUV-I |
+| Study PUV-I Note: P# = Placebo (Number at Risk); A# = adalimumab (Number at Risk). |
 | --- |
-| Note: P# = Placebo (Number at Risk); A# = adalimumab (Number at Risk). |

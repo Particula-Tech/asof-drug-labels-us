@@ -53,7 +53,7 @@ In a controlled Phase 3 trial of adalimumab in subjects with polyarticular JIA w
 In general, these elevations did not lead to discontinuation of adalimumab treatment.
 No ALT elevations ≥ 3 × ULN occurred in the open-label study of adalimumab in subjects with polyarticular JIA who were 2 to < 4 years.
 
-In controlled Phase 3 trials of adalimumab (initial doses of 160 mg and 80 mg, or 80 mg and 40 mg on Days 1 and 15, respectively, followed by 40 mg every other week) in adult subjects with Crohn's disease with a control period duration ranging from 4 to 52 weeks, ALT elevations ≥ 3 × ULN occurred in 0.9% of adalimumab-treated subjects and 0.9% of control-treated subjects.
+In controlled Phase 3 trials of adalimumab (initial doses of 160 mg and 80 mg, or 80 mg and 40 mg on Days 1 and 15, respectively, followed by 40 mg every other week) in adult subjects with Crohn's Disease with a control period duration ranging from 4 to 52 weeks, ALT elevations ≥ 3 × ULN occurred in 0.9% of adalimumab-treated subjects and 0.9% of control-treated subjects.
 In the Phase 3 trial of adalimumab in pediatric subjects with Crohn's disease which evaluated efficacy and safety of two body weight based maintenance dose regimens following body weight based induction therapy up to 52 weeks of treatment, ALT elevations ≥ 3 × ULN occurred in 2.6% (5/192) of subjects, of whom 4 were receiving concomitant immunosuppressants at baseline; none of these subjects discontinued due to abnormalities in ALT tests.
 In controlled Phase 3 trials of adalimumab (initial doses of 160 mg and 80 mg on Days 1 and 15, respectively, followed by 40 mg every other week) in adult subjects with UC with control period duration ranging from 1 to 52 weeks, ALT elevations ≥ 3 × ULN occurred in 1.5% of adalimumab-treated subjects and 1.0% of control-treated subjects.
 In controlled Phase 3 trials of adalimumab (initial dose of 80 mg then 40 mg every other week) in subjects with Ps with control period duration ranging from 12 to 24 weeks, ALT elevations ≥ 3 × ULN occurred in 1.8% of adalimumab-treated subjects and 1.8% of control-treated subjects.
@@ -156,7 +156,7 @@ CPK concentrations decreased or returned to normal in all subjects.
 Most subjects were able to continue adalimumab without interruption.
 
 In Study JIA-II, adalimumab was studied in 32 subjects who were 2 to < 4 years of age or 4 years of age and older weighing < 15 kg with polyarticular JIA.
-The safety profile for this patient population was similar to the safety profile seen in subjects 4 to 17 years of age with polyarticular JIA.
+The safety profile for this population was similar to the safety profile seen in subjects 4 to 17 years of age with polyarticular JIA.
 
 In Study JIA-II, 78% of subjects experienced an infection while receiving adalimumab.
 These included nasopharyngitis, bronchitis, upper respiratory tract infection, otitis media, and were mostly mild to moderate in severity.
