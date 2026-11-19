@@ -32,7 +32,7 @@ Trial Design
   The primary endpoints were mean change from baseline in van der Heijde-modified Total Sharp Score (mTSS) at Month 6 and the proportion of patients who achieved an ACR70 response at Month 6.
 
 Although other dosages have been studied, the recommended dosage of tofacitinib tablets is 5 mg twice daily.
-Tofacitinib tablets 10 mg twice daily is not recommended for the treatment of RA [see Dosage and Administration (2.3)].
+Tofacitinib tablets10 mg twice daily is not recommended for the treatment of RA [see Dosage and Administration (2.3)].
 
 Clinical Response
 
@@ -52,15 +52,15 @@ Table 10: Proportion of Adults with Moderate to Severe Active RA with an ACR Res
 | ACR50 Month 3 Month 6 | 12% NA | 31% 42% | 8% 9% | 29% 32% | 8% NA | 26% 37% |
 | ACR70 Month 3 Month 6 | 6% NA | 15% 22% | 3% 1% | 11% 14% | 2% NA | 14% 16% |
 
-a N is number of randomized and treated patients.
+aN is number of randomized and treated patients.
 
-b NA (not applicable), as data for placebo treatment is not available beyond 3 months in Studies RA-I and RA-V due to placebo advancement.
+bNA (not applicable), as data for placebo treatment is not available beyond 3 months in Studies RA-I and RA-V due to placebo advancement.
 
-c Inadequate response to at least one DMARD (biologic or nonbiologic) due to lack of efficacy or toxicity.
+cInadequate response to at least one DMARD (biologic or nonbiologic) due to lack of efficacy or toxicity.
 
-d Inadequate response to MTX defined as the presence of sufficient residual disease activity to meet the entry criteria.
+dInadequate response to MTX defined as the presence of sufficient residual disease activity to meet the entry criteria.
 
-e Inadequate response to a least one TNF blocker due to lack of efficacy and/or intolerance.
+eInadequate response to at least one TNF blocker due to lack of efficacy and/or intolerance.
 
 In Study RA-IV, a greater proportion of patients treated with tofacitinib tablets 5 mg twice daily plus MTX achieved a low level of disease activity as measured by a DAS28-4(ESR) less than 2.6 at 6 months compared to those treated with MTX alone (Table 11).
 
@@ -92,9 +92,9 @@ Table 12: Components of ACR Response in Adults with Moderate to Severe Active RA
 | Physician global assessmentb | 56 (18) | 43 (22) | 59 (16) | 30 (19) |
 | CRP (mg/L) | 13.7 (14.9) | 14.6 (18.7) | 15.3 (19.0) | 7.1 (19.1) |
 
-a Data shown is mean (Standard Deviation) at Month 3.
+aData shown is mean (Standard Deviation) at Month 3.
 
-b Visual analog scale: 0 = best, 100 = worst.
+bVisual analog scale: 0 = best, 100 = worst.
 
 c Health Assessment Questionnaire Disability Index: 0 = best, 3 = worst; 20 questions; categories: dressing and grooming, arising, eating, walking, hygiene, reach, grip, and activities.
 
@@ -121,17 +121,17 @@ Table 13: Radiographic Changes in Adults with Moderate to Severe Active RA at Mo
 
 |  | Study RA-IV |  |  |
 | --- | --- | --- | --- |
-|  | Placebo N=139 Mean (SD)a | Tofacitinib Tablets 5 mg Twice Daily N=277 Mean (SD)a | Tofacitinib Tablets 5 mg Twice Daily Mean Difference from Placebob (CI) |
+|  | Placebo N=139 Mean (SD)a | Tofacitinib Tablets 5 mg Twice Daily N=277 Mean (SD)a | Tofacitinib Tablets 5 mg Twice Daily Mean Difference from Placebob(CI) |
 | mTSSc Baseline Month 6 | 33 (42) 0.5 (2.0) | 31 (48) 0.1 (1.7) | - -0.3 (-0.7, 0.0) |
 |  | Study RA-VI |  |  |
-|  | MTX N=166 Mean (SD)a | Tofacitinib Tablets 5 mg Twice Daily N=346 Mean (SD)a | Tofacitinib Tablets 5 mg Twice Daily Mean Difference from MTXb (CI) |
+|  | MTX N=166 Mean (SD)a | Tofacitinib Tablets 5 mg Twice Daily N=346 Mean (SD)a | Tofacitinib Tablets 5 mg Twice Daily Mean Difference from MTXb(CI) |
 | mTSSc Baseline Month 6 Month 12 | 17 (29) 0.8 (2.7) 1.3 (3.7) | 20 (40) 0.2 (2.3) 0.4 (3.0) | - -0.7 (-1.0, -0.3) -0.9 (-1.4, -0.4) |
 
-a SD = Standard Deviation
+aSD = Standard Deviation
 
-b Difference between least squares means tofacitinib tablets minus placebo or MTX (95% CI = 95% confidence interval)
+bDifference between least squares means tofacitinib tablets minus placebo or MTX (95% CI = 95% confidence interval)
 
-c Month 6 and Month 12 data are mean change from baseline.
+cMonth 6 and Month 12 data are mean change from baseline.
 
 Physical Function Response
 

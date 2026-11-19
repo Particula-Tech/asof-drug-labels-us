@@ -67,14 +67,14 @@ Patients treated with tofacitinib tablets 5 mg twice daily may be switched to XE
 
 ## 2.4 Recommended Dosage in Pediatric Patients 2 Years of Age and Older with Psoriatic Arthritis or Polyarticular Course Juvenile Idiopathic Arthritis
 
-Table 2 displays the recommended body weight-based dosages for tofacitinib tablets in pediatric patients 2 years of age and older with PsA or pcJIA [see Indication and Usage (1.2, 1.4)] with and without renal impairment (including those who are undergoing hemodialysis) or hepatic impairment [see Use in Specific Populations (8.6,8.7)].
+Table 2 displays the recommended body weight-based dosages for tofacitinib tablets in pediatric patients 2 years of age and older with PsA or pcJIA [see Indication and Usage (1.2, 1.4)] with and without renal impairment (including those who are undergoing hemodialysis) or hepatic impairment [see Use in Specific Populations (8.6, 8.7)].
 The table also includes recommended dosage modification for pediatric patients concomitantly using CYP2C19 and/or CYP3A4 inhibitors [see Drug Interactions (7) and Clinical Pharmacology (12.3)], and pediatric patients with lymphopenia, neutropenia, or anemia.
 
 Table 2: Recommended Dosage of Tofacitinib Tablets in Pediatric Patients 2 Years of Age and Older with PsA or pcJIA
 
-| Pediatric Patients 2 Years ofAge and Older | Tofacitinib tablets |
+| Pediatric Patients 2 Years of Age and Older | Tofacitinib tablets |
 | --- | --- |
-| Patients with Normal Renal andHepatic Functiona | Body weight ≥40 kg: 5 mg (one 5 mg tablet or 5 mL oral solution)twice dailyb |
+| Patients with Normal Renal and Hepatic Functiona | Body weight ≥40 kg: 5 mg (one 5 mg tablet or 5 mL oral solution) twice dailyb |
 | Recommended Dosage in Patients with Renal Impairment (RI) |  |
 | Mild RI | Same as patients with normal renal function. |
 | Moderate RI | Body weight ≥40 kg: 5 mg once dailyb |

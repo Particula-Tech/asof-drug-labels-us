@@ -68,7 +68,7 @@ Opportunistic Infections (excluding tuberculosis): In the seven placebo-controll
 In the seven placebo-controlled trials, during the 0 to 12 months exposure, opportunistic infections were reported in 4 patients (0.3 events per 100 patient-years) who received tofacitinib tablets 5 mg twice daily and 4 patients (0.3 events per 100 patient-years) who received tofacitinib tablets 10 mg twice daily.
 The rate difference between tofacitinib tablets doses (and the corresponding 95% confidence interval) was 0 (-0.5, 0.5) events per 100 patient-years for tofacitinib tablets 10 mg twice daily minus tofacitinib tablets 5 mg twice daily.
 
-The median tofacitinib tablets exposure prior to diagnosis of an opportunistic infection was8 months (range from 41 to 698 days) [see Warnings and Precautions (5.1)].
+The median tofacitinib tablets exposure prior to diagnosis of an opportunistic infection was 8 months (range from 41 to 698 days) [see Warnings and Precautions (5.1)].
 
 Malignancies
 
@@ -94,7 +94,7 @@ There was no clear relationship between neutropenia and the occurrence of seriou
 
 In the long-term safety population, the pattern and incidence of confirmed decreases in ANC remained consistent with what was seen in the placebo-controlled clinical trials [see Warnings and Precautions (5.9)].
 
-Liver Enzyme Elevations: Confirmed increases in liver enzymes greater than 3 times the upper limit of normal (3x ULN) were observed in patients with RA treated with tofacitinib tablets.
+Liver Enzyme Elevations: Confirmed increases in liver enzymes greater than 3 times the upper limit of normal (3 x ULN) were observed in patients with RA treated with tofacitinib tablets.
 In patients experiencing liver enzyme elevation, modification of treatment regimen, such as reduction in the dose of concomitant DMARD, interruption of tofacitinib tablets, or reduction in tofacitinib tablets dosage, resulted in decrease or normalization of liver enzymes.
 
 In the placebo-controlled monotherapy trials (0 to 3 months), no differences in the incidence of ALT or AST elevations were observed between the placebo, and tofacitinib tablets 5 mg, and 10 mg twice daily groups.
@@ -103,7 +103,7 @@ In the placebo-controlled background DMARD trials (0 to 3 months), ALT elevation
 In these trials, AST elevations greater than 3x ULN were observed in 0.6%, 0.5% and 0.4% of patients who received placebo, tofacitinib tablets 5 mg, and 10 mg twice daily, respectively.
 
 One case of drug-induced liver injury was reported in a patient treated with tofacitinib tablets 10 mg twice daily for approximately 2.5 months.
-The patient developed symptomatic elevations of AST and ALT greater than 3x ULN and bilirubin elevations greater than 2x ULN, which required hospitalizations and a liver biopsy.
+The patient developed symptomatic elevations of AST and ALT greater than 3 x ULN and bilirubin elevations greater than 2x ULN, which required hospitalizations and a liver biopsy.
 
 Lipid Elevations: In the placebo-controlled clinical trials in patients with RA, dose-related elevations in lipid parameters (total cholesterol, LDL cholesterol, HDL cholesterol, triglycerides) were observed at one month of exposure and remained stable thereafter.
 Changes in lipid parameters during the first 3 months of exposure in the placebo-controlled clinical trials are summarized below:
@@ -273,5 +273,4 @@ Five cases of pulmonary embolism were reported in patients taking tofacitinib ta
 
 The following adverse reactions have been identified during post-approval use of tofacitinib tablets.
 Because these reactions are reported voluntarily from a population of uncertain size, it is not always possible to reliably estimate their frequency or establish a causal relationship to drug exposure.
-
-Immune system disorders: Drug hypersensitivity (events such as angioedema and urticaria have been observed) Metabolism and nutrition disorders: Hypoglycemia Skin and subcutaneous tissue disorders: Acne
+Immune system disorders: Drug hypersensitivity (events such as angioedema and urticaria have been observed) Infections and infestations: Progressive multifocal leukoencephalopathy Metabolism and nutrition disorders: Hypoglycemia Skin and subcutaneous tissue disorders: Acne

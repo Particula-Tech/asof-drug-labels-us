@@ -35,7 +35,7 @@ Table 8 describes the pharmacokinetic parameters of tofacitinib tablets.
 
 Table 8: Pharmacokinetic Parameters of Tofacitinib Tablets Following Multiple Oral Dosing
 
-| PK Parametersa(CV%) | Tofacitinib Tablets |  |
+| PK Parametersa (CV%) | Tofacitinib Tablets |  |
 | --- | --- | --- |
 | Dosing Regimen | 5 mg Twice Daily | 10 mg Twice Daily |
 | AUC24(ng.hr/mL) | 263.4 (15) | 539.6 (22) |
@@ -45,7 +45,7 @@ Table 8: Pharmacokinetic Parameters of Tofacitinib Tablets Following Multiple Or
 
 Abbreviations: AUC24= area under the concentration time profile from time 0 to 24 hours; Cmax= maximum plasma concentration; Cmin= minimum plasma concentration; Tmax= time to Cmax; CV = Coefficient of variation.
 
-aValues represent the geometric mean, except Tmax, for which is the median (range) is shown.
+aValues represent the geometric mean, except Tmax, for which the median (range) is shown.
 
 b Values beyond 12 hours were after the evening dose which was administered 12 hours after the morning dose of twice-daily tofacitinib tablets.
 
@@ -101,7 +101,7 @@ Figure 1: Impact of Intrinsic Factors on Tofacitinib Pharmacokinetics
 Note: Reference values for weight, age, biological sex, and race comparisons are 70 kg, 55 years, male, and white, respectively; reference groups for renal and hepatic impairment data are patients with normal renal and hepatic function.
 Renal function was estimated using creatinine clearance by Cockcroft-Gault method and hepatic function was estimated using Child-Pugh scoring method.
 
-In patients with end-stage renal disease maintained on hemodialysis, mean AUC was approximately 40% higher compared with historical healthy subject data, consistent with approximately 30% contribution of renal clearance to the total clearance of tofacitinib [see Dosage and Administration (2.3,2.4,2.5) and Use in Specific Populations (8.6)].
+In patients with end-stage renal disease maintained on hemodialysis, mean AUC was approximately 40% higher compared with historical healthy subject data, consistent with approximately 30% contribution of renal clearance to the total clearance of tofacitinib [see Dosage and Administration (2.3, 2.4, 2.5) and Use in Specific Populations (8.6)].
 
 Drug Interaction Studies
 
