@@ -2,7 +2,7 @@
 
 See WARNING box.
 
-NOTE: PROSTIN VR PEDIATRIC Sterile Solution must be diluted before it is administered.
+NOTE: PROSTIN VR PEDIATRIC Injection must be diluted before it is administered.
 See dilution instructions in DOSAGE AND ADMINISTRATION section.
 
 The administration of PROSTIN VR PEDIATRIC to neonates may result in gastric outlet obstruction secondary to antral hyperplasia.

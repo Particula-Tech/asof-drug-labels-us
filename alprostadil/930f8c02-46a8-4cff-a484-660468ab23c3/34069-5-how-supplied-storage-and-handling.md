@@ -1,6 +1,9 @@
 # HOW SUPPLIED
 
-PROSTIN VR PEDIATRIC Sterile Solution is available in a package of 5 ×1 mL ampoules (NDC 0009-0215-05).
+PROSTIN VR PEDIATRIC Injection is available in a package of 5 ×1 mL single-dose ampules (NDC 0009-0215-05).
 Each mL contains 500 micrograms alprostadil in dehydrated alcohol.
+The injection is a clear colorless solution.
 
-Store PROSTIN VR PEDIATRIC Sterile Solution in a refrigerator at 2° to 8°C (36° to 46°F).
+Store PROSTIN VR PEDIATRIC Injection in a refrigerator at 2°C to 8°C (36°F to 46°F).
+
+Discard unused portion of the injection.

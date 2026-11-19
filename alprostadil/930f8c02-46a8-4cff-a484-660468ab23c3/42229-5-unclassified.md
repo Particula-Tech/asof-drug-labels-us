@@ -6,4 +6,4 @@ Distributed by Pharmacia & Upjohn Company LLC A subsidiary of Pfizer Inc. New Yo
 
 Novaplus is a registered trademark of Vizient, Inc.
 
-LAB-1522-3.0 Revised April 2026
+LAB-1522-4.0 Revised November 2026
