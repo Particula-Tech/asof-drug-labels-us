@@ -1,3 +1,7 @@
 PRINCIPAL DISPLAY PANEL
 
-NDC 59762-0407-4 Dispense the enclosed Medication Guide to each patient 4 tablets Once-a-Week GREENSTONE® BRAND risedronate sodium delayed-release tablets 35 mg Rx only
+NDC 59762-0407-4 Risedronate Sodium Delayed-Release Tablets 35 mg
+
+Dispense the enclosed Medication
+
+Guide to each patient Rx only 4 tablets Once-a-Week Viatris
