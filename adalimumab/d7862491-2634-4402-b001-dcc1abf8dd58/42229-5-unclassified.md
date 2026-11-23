@@ -10,6 +10,6 @@ AMJEVITA® (adalimumab-atto) is a trademark owned or licensed by Amgen Inc., its
 
 All third party trademarks are the property of their respective owners.
 
-© 2024, 2025 Amgen Inc. All rights reserved.
+© 2024-2026 Amgen Inc. All rights reserved.
 
-1xxxxxx-v2
+1xxxxxx-v3

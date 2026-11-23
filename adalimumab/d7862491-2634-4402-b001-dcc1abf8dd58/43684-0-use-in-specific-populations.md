@@ -84,7 +84,7 @@ Post-marketing cases of lymphoma, including hepatosplenic T-cell lymphoma and ot
 Juvenile Idiopathic Arthritis
 
 The safety and effectiveness of AMJEVITA for the treatment of moderately to severely active polyarticular JIA have been established in pediatric patients 2 years of age and older.
-Use for this indication is supported by evidence from an adequate and well-controlled study (Study JIA) of adalimumab in patients 4 to 17 years of age [see Clinical Studies (14.2)] and a safety study (Study JIA-II), of adalimumab in patients 2 to < 4 years of age where the safety profile was similar to patients 4 to 17 years of age [see Adverse Reactions (6.1)].
+Use for this indication is supported by evidence from an adequate and well-controlled study (Study JIA-I) of adalimumab in patients 4 to 17 years of age [see Clinical Studies (14.2)] and a safety study (Study JIA-II), of adalimumab in patients 2 to < 4 years of age where the safety profile was similar to patients 4 to 17 years of age [see Adverse Reactions (6.1)].
 Adalimumab products have not been studied in patients with polyarticular JIA less than 2 years of age or in patients with a weight below 10 kg.
 
 The safety of adalimumab in pediatric patients in the polyarticular JIA trials was generally similar to that observed in adults with certain exceptions [see Adverse Reactions (6.1)].

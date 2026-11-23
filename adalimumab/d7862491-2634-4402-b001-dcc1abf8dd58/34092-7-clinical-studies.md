@@ -129,7 +129,7 @@ Greater inhibition of radiographic progression, as assessed by changes in TSS, e
 Table 7.
 Radiographic Mean Changemean (95% confidence interval) in Study RA-V
 
-|  |  | MTXp < 0.001, adalimumab/MTX vs. MTX at 52 and 104 weeks and for adalimumab/MTX vs. adalimumab at 104 weeks N = 257 | Adalimumab,p < 0.01, for adalimumab/MTX vs. adalimumab at 52 weeks N = 274 | Adalimumab/MTX N = 268 |
+|  |  | MTXp < 0.001, adalimumab/MTX vs. MTX at 52 and 104 weeks and for adalimumab /MTX vs. adalimumab at 104 weeks N = 257 | Adalimumab,p < 0.01, for adalimumab/MTX vs. adalimumab at 52 weeks N = 274 | Adalimumab/MTX N = 268 |
 | --- | --- | --- | --- | --- |
 | 52 Weeks | Total Sharp score | 5.7 (4.2, 7.3) | 3.0 (1.7, 4.3) | 1.3 (0.5, 2.1) |
 | Erosion score | 3.7 (2.7, 4.8) | 1.7 (1.0, 2.4) | 0.8 (0.4, 1.2) |  |
@@ -394,11 +394,11 @@ Clinical Remission and Clinical Response in Study PCD-I
 |  | Low Maintenance DoseThe low maintenance dose was 20 mg every other week for subjects weighing ≥ 40 kg and 10 mg every other week for subjects weighing < 40 kg. (20 or 10 mg every other week) N = 95 | High Maintenance DoseThe high maintenance dose was 40 mg every other week for subjects weighing ≥ 40 kg and 20 mg every other week for subjects weighing < 40 kg. (40 or 20 mg every other week) N = 93 |
 | --- | --- | --- |
 | Week 26 |  |  |
-| Clinical remissionClinical remission defined as PCDAI ≤ 10. | 28% | 39% |
-| Clinical responseClinical response defined as reduction in PCDAI of at least 15 points from baseline. | 48% | 59% |
+| Clinical RemissionClinical remission defined as PCDAI ≤ 10. | 28% | 39% |
+| Clinical ResponseClinical response defined as reduction in PCDAI of at least 15 points from baseline. | 48% | 59% |
 | Week 52 |  |  |
-| Clinical remission | 23% | 33% |
-| Clinical response | 28% | 42% |
+| Clinical Remission | 23% | 33% |
+| Clinical Response | 28% | 42% |
 
 ## 14.7 Clinical Studies in Adults with Ulcerative Colitis
 
@@ -422,7 +422,7 @@ In Study UC-II, 518 subjects were randomized to receive either adalimumab 160 mg
 Corticosteroid taper was permitted starting at Week 8.
 
 In both Studies UC-I and UC-II, a greater percentage of the subjects treated with 160/80 mg of adalimumab compared to subjects treated with placebo achieved induction of clinical remission.
-In Study UC-II, a greater percentage of the subjects treated with 160/80 mg of adalimumab compared to subjects treated with placebo achieved sustained clinical remission (clinical remission at both Weeks 8 and 52) (see Table 15).
+In Study UC-II, a greater percentage of the subjects treated with 160/80 mg of adalimumab compared to subjects treated with placebo achieved sustained clinical remission (clinical remission at both Weeks 8 and 52) (Table 15).
 
 Table 15.
 Induction of Clinical Remission in Studies UC-I and UC-II and Sustained Clinical Remission in Study UC-II (Percent of Subjects)

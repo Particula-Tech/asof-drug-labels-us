@@ -29,7 +29,7 @@ For patients who will use the AMJEVITA SureClick autoinjector, tell them that th
 
 - May hear or feel a 'click' when the light blue-colored start button is pressed.
 - Must keep holding the AMJEVITA SureClick autoinjector against their pinched, raised skin until all of the medicine is injected.
-  This can take up to 10 seconds for the 40 mg/0.4 mL and up to 15 seconds for the 80 mg/0.8 mL.
+  This can take up to 15 seconds for the 40 mg/0.4 mL and 80 mg/0.8 mL.
 - Will know that the injection has finished when the window is fully yellow.
 
 Instruct patients to dispose of their used needles and syringes or used prefilled autoinjector in a FDA-cleared sharps disposal container immediately after use.
