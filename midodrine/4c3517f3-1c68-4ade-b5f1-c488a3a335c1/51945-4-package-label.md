@@ -1,6 +1,6 @@
 # PRINCIPAL DISPLAY PANEL - 2.5 mg Tablet Bottle Label
 
-NDC 0245-0211-11
+NDC 0245- 0211-11
 
 Midodrine Hydrochloride Tablets, USP
 
@@ -12,7 +12,7 @@ UPSHER-SMITH
 
 # PRINCIPAL DISPLAY PANEL - 5 mg Tablet Bottle Label
 
-NDC 0245-0212-11
+NDC 0245- 0212-11
 
 Midodrine Hydrochloride Tablets, USP
 
@@ -24,7 +24,7 @@ UPSHER-SMITH
 
 # PRINCIPAL DISPLAY PANEL - 10 mg Tablet Bottle Label
 
-NDC 0245-0213-11
+NDC 0245- 0213-11
 
 Midodrine Hydrochloride Tablets, USP
 

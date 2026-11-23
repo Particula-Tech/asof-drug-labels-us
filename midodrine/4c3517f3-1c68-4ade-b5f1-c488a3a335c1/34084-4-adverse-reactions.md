@@ -10,13 +10,13 @@ Adverse Events
 | --- | --- | --- | --- | --- |
 | Event | # of reports | % of patients | # of reports | % of patients |
 | Total # of reports | 22 |  | 77 |  |
-| Paresthesia1 | 4 | 4.5 | 15 | 18.3 |
+| Paresthesia 1 | 4 | 4.5 | 15 | 18.3 |
 | Piloerection | 0 | 0 | 11 | 13.4 |
-| Dysuria2 | 0 | 0 | 11 | 13.4 |
-| Pruritis3 | 2 | 2.3 | 10 | 12.2 |
-| Supine hypertension4 | 0 | 0 | 6 | 7.3 |
+| Dysuria 2 | 0 | 0 | 11 | 13.4 |
+| Pruritis 3 | 2 | 2.3 | 10 | 12.2 |
+| Supine hypertension 4 | 0 | 0 | 6 | 7.3 |
 | Chills | 0 | 0 | 4 | 4.9 |
-| Pain5 | 0 | 0 | 4 | 4.9 |
+| Pain 5 | 0 | 0 | 4 | 4.9 |
 | Rash | 1 | 1.1 | 2 | 2.4 |
 | 1Includes hyperesthesia and scalp paresthesia |  |  |  |  |
 | 2Includes dysuria (1), increased urinary frequency (2), impaired urination (1), urinary retention (5), urinary urgency (2) |  |  |  |  |
