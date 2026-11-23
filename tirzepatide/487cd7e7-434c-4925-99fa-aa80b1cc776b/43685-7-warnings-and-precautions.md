@@ -75,7 +75,18 @@ The risk of hypoglycemia may be lowered by a reduction in the dose of insulin or
 Temporary worsening of diabetic retinopathy has been reported with rapid improvement in glucose control.
 Patients with a history of diabetic retinopathy should be monitored for progression of diabetic retinopathy.
 
-## 5.9 Pulmonary Aspiration During General Anesthesia or Deep Sedation
+## 5.9 Unilateral Decrease or Loss of Vision: Non-arteritic Anterior Ischemic Optic Neuropathy
+
+Non-arteritic anterior ischemic optic neuropathy (NAION), a rare condition that can result in acute, painless decreased vision in one eye, including permanent loss of vision, has been reported in patients treated with GLP-1 receptor agonists.
+Based on published literature, the annual incidence of NAION is 2.3 to 10.2 cases per 100,000 persons in adults older than 50 years of age.
+Data from an analysis of randomized controlled clinical trials for multiple GLP-1 receptor agonists showed an occurrence of 6.4 NAION cases per 100,000 person-years in GLP-1 receptor agonist-treated patients versus 3.8 NAION cases per 100,000 person-years in placebo- or non-GLP-1 receptor agonist comparator-treated patients.
+
+Patients with a history of NAION are at increased risk of recurrence.
+Instruct patients to immediately report sudden onset of acute, painless decreased vision; visual field deficits; or other visual disturbance in one eye.
+If NAION is suspected, promptly refer the patient to an ophthalmologist for evaluation.
+Consider discontinuing ZEPBOUND in patients who develop NAION, unless the benefits of treatment clearly outweigh the risks.
+
+## 5.10 Pulmonary Aspiration During General Anesthesia or Deep Sedation
 
 ZEPBOUND delays gastric emptying [see Clinical Pharmacology (12.2)].
 There have been rare postmarketing reports of pulmonary aspiration in patients receiving GLP-1 receptor agonists undergoing elective surgeries or procedures requiring general anesthesia or deep sedation who had residual gastric contents despite reported adherence to preoperative fasting recommendations.
@@ -83,7 +94,7 @@ There have been rare postmarketing reports of pulmonary aspiration in patients r
 Available data are insufficient to inform recommendations to mitigate the risk of pulmonary aspiration during general anesthesia or deep sedation in patients taking ZEPBOUND, including whether modifying preoperative fasting recommendations or temporarily discontinuing ZEPBOUND could reduce the incidence of retained gastric contents.
 Instruct patients to inform healthcare providers prior to any planned surgeries or procedures if they are taking ZEPBOUND.
 
-## 5.10 Never Share a ZEPBOUND KwikPen Between Patients
+## 5.11 Never Share a ZEPBOUND KwikPen Between Patients
 
 Never share ZEPBOUND KwikPen between patients, even if the pen needle is changed.
 Sharing poses a risk for transmission of blood-borne pathogens.
