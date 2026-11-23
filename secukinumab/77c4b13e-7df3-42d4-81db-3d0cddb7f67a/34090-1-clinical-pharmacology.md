@@ -13,8 +13,8 @@ Treatment with COSENTYX may reduce epidermal neutrophils and IL-17A levels in ps
 Serum levels of total IL-17A (free and secukinumab-bound IL-17A) measured at Week 4 and Week 12 were increased following secukinumab treatment.
 The relationship between these pharmacodynamic activities and the mechanism(s) by which secukinumab exerts its clinical effects is unknown.
 
-Increased numbers of IL-17A producing lymphocytes and innate immune cells and increased levels of IL-17A have been found in the blood of patients with PsA and AS.
-Increased numbers of IL-17A producing lymphocytes have also been found in patients with nr-axSpA.
+Increased numbers of IL-17A-producing lymphocytes and innate immune cells and increased levels of IL-17A have been found in the blood of patients with PsA and AS.
+Increased numbers of IL-17A-producing lymphocytes have also been found in patients with nr-axSpA.
 
 Immune Response to Non-Live Vaccines During Treatment
 
@@ -25,7 +25,7 @@ The clinical effectiveness of meningococcal and influenza vaccines has not been 
 
 Pharmacokinetics Following Subcutaneous Administration
 
-The observed pharmacokinetics (PK) of secukinumab administered subcutaneously in patients with PsO, PsA, AS and nr-axSpA were similar.
+The observed pharmacokinetics (PK) of secukinumab administered subcutaneously in patients with PsO, PsA, AS, nr-axSpA, and PMR were similar.
 The secukinumab PK is also similar in pediatric patients with ERA and PsO for the same weight tiered dosing regimen.
 
 The mean steady-state trough concentration of secukinumab was approximately 26% lower in HS subjects than that of PsO subjects.
@@ -125,6 +125,7 @@ The immunogenicity of COSENTYX was evaluated using an electrochemiluminescence-b
 Less than 1% of subjects treated with COSENTYX developed antibodies to secukinumab in up to 52 weeks of treatment.
 However, this assay has limitations in detecting anti-secukinumab antibodies in the presence of secukinumab; therefore, the incidence of antibody development might not have been reliably determined.
 
-In up to 52 weeks of treatment with subcutaneous COSENTYX in controlled trials in adult patients with PsO, PsA, AS, nr-axSpA, HS, and in pediatric patients with PsO, JPsA and ERA [see Clinical Studies (14)], the incidence of anti-secukinumab antibodies (referred as ADA) formation was less than 1% (25 of 6268 total of subjects treated with COSENTYX).
-Of the subjects treated with COSENTYX who developed ADA, approximately 8% developed neutralizing antibodies.
+In up to 52 weeks of treatment with subcutaneous COSENTYX in controlled trials in adult patients with PsO, PsA, AS, nr-axSpA, HS, and in pediatric patients with PsO, JPsA and ERA [see Clinical Studies (14)], the incidence of ADA formation was less than 1% (25 of 6268 total of subjects treated with COSENTYX).
+Of the subjects treated with COSENTYX in these trials who developed ADA, approximately 8% developed neutralizing antibodies.
+In adult patients with PMR, the incidence of treatment-emergent ADA formation was 1.2% and no neutralizing antibodies developed.
 Because of the low occurrence of ADA, the effect of these antibodies on pharmacokinetics, pharmacodynamics, safety, or effectiveness of COSENTYX is unknown.

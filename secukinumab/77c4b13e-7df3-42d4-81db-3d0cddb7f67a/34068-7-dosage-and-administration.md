@@ -30,7 +30,7 @@ The COSENTYX “Instructions for Use” for each presentation and strength conta
 Important Intravenous Infusion Instructions
 
 Intravenous infusion is only for use by a healthcare professional in a healthcare setting.
-Prepare COSENTYX intravenous infusion by diluting COSENTYX injection in vial(s) and administering based on patient body weight [see Dosage and Administration (2.13)].
+Prepare COSENTYX intravenous infusion by diluting COSENTYX injection in vial(s) and administering based on patient body weight [see Dosage and Administration (2.14)].
 Intravenous infusion may be administered only in adults with active PsA, active AS, active nr-axSpA, and moderate to severe HS.
 
 ## 2.3 Recommended Dosage in Moderate to Severe Plaque Psoriasis
@@ -73,9 +73,9 @@ The recommended intravenous dosage regimen in adults with active PsA:
 - With a loading dosage is 6 mg/kg given at Week 0, followed by 1.75 mg/kg every 4 weeks thereafter (maintenance dosage).
 - Without a loading dosage is 1.75 mg/kg every 4 weeks.
 
-Administer as an intravenous infusion over a period of 30 minutes [see Dosage and Administration (2.13)].
+Administer as an intravenous infusion over a period of 30 minutes [see Dosage and Administration (2.14)].
 
-Total doses exceeding 300 mg per infusion are not recommended for the 1.75 mg/kg maintenance dose in adults with active PsA [see Dosage and Administration (2.13)].
+Total doses exceeding 300 mg per infusion are not recommended for the 1.75 mg/kg maintenance dose in adults with active PsA [see Dosage and Administration (2.14)].
 
 ## 2.5 Recommended Dosage in Pediatric Patients 2 Years of Age and Older with Active Juvenile Psoriatic Arthritis
 
@@ -105,9 +105,9 @@ The recommended intravenous dosage regimen in adult patients with active AS:
 - With a loading dosage is 6 mg/kg given at Week 0, followed by 1.75 mg/kg every 4 weeks thereafter (maintenance dosage).
 - Without a loading dosage is 1.75 mg/kg every 4 weeks.
 
-Administer as an intravenous infusion over a period of 30 minutes [see Dosage and Administration (2.13)].
+Administer as an intravenous infusion over a period of 30 minutes [see Dosage and Administration (2.14)].
 
-Total doses exceeding 300 mg per infusion are not recommended for the 1.75 mg/kg maintenance dose in patients with active AS [see Dosage and Administration (2.13)].
+Total doses exceeding 300 mg per infusion are not recommended for the 1.75 mg/kg maintenance dose in patients with active AS [see Dosage and Administration (2.14)].
 
 ## 2.7 Recommended Dosage in Pediatric Patients 12 Years of Age and Older with Active Juvenile Ankylosing Spondylitis
 
@@ -133,9 +133,9 @@ The recommended intravenous dosage regimen in adult patients with active nr-axSp
 - With a loading dosage is 6 mg/kg given at Week 0, followed by 1.75 mg/kg every 4 weeks thereafter (maintenance dosage).
 - Without a loading dosage is 1.75 mg/kg every 4 weeks.
 
-Administer as an intravenous infusion over a period of 30 minutes [see Dosage and Administration (2.13)].
+Administer as an intravenous infusion over a period of 30 minutes [see Dosage and Administration (2.14)].
 
-Total doses exceeding 300 mg per infusion are not recommended for the 1.75 mg/kg maintenance dose in patients with active nr-axSpA [see Dosage and Administration (2.13)].
+Total doses exceeding 300 mg per infusion are not recommended for the 1.75 mg/kg maintenance dose in patients with active nr-axSpA [see Dosage and Administration (2.14)].
 
 ## 2.9 Recommended Dosage in Active Enthesitis-Related Arthritis
 
@@ -161,9 +161,9 @@ The recommended intravenous dosage regimen in adult patients with moderate to se
 
 - The loading dosage is 4.5 mg/kg given at Weeks 0, 2, and 4, followed by 1.5 mg/kg every 2 weeks thereafter (maintenance dosage).
 
-Administer as an intravenous infusion over a period of 30 minutes [see Dosage and Administration (2.13)].
+Administer as an intravenous infusion over a period of 30 minutes [see Dosage and Administration (2.14)].
 
-Total doses exceeding 300 mg per infusion are not recommended for the 1.5 mg/kg maintenance dose in patients with moderate to severe HS [see Dosage and Administration (2.13)].
+Total doses exceeding 300 mg per infusion are not recommended for the 1.5 mg/kg maintenance dose in patients with moderate to severe HS [see Dosage and Administration (2.14)].
 
 ## 2.11 Recommended Dosage in Pediatric Patients 12 Years and Older with Moderate to Severe Hidradenitis Suppurativa
 
@@ -172,7 +172,13 @@ The recommended weight-based subcutaneous dosage in pediatric patients 12 years 
 - For patients 30 kg or greater and less than 90 kg, the recommended dose is 150 mg.
 - For patients 90 kg or greater, the recommended dose is 300 mg.
 
-## 2.12 Preparation for Use of COSENTYX UnoReady Pen, Sensoready Pen, and Prefilled Syringes
+## 2.12 Recommended Dosage in Adults with Polymyalgia Rheumatica
+
+The recommended dosage in adult patients with PMR is 150 mg by subcutaneous injection at Weeks 0, 1, 2, 3, and 4 and every 4 weeks thereafter, in combination with a tapering course of glucocorticoids.
+
+In PMR, COSENTYX can be used alone following discontinuation of glucocorticoids.
+
+## 2.13 Preparation for Use of COSENTYX UnoReady Pen, Sensoready Pen, and Prefilled Syringes
 
 COSENTYX UnoReady pen, Sensoready pen, and prefilled syringes are for subcutaneous injection only.
 
@@ -188,7 +194,7 @@ COSENTYX injection is a clear to slightly opalescent, colorless to slightly yell
 Do not use if the liquid contains visible particles, is discolored or cloudy.
 Discard any unused product.
 
-## 2.13 Preparation and Administration of COSENTYX for Intravenous Use
+## 2.14 Preparation and Administration of COSENTYX for Intravenous Use
 
 COSENTYX (for intravenous use) must be diluted prior to infusion.
 Using aseptic technique, prepare COSENTYX (for intravenous use) as follows:

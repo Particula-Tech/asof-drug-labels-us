@@ -23,3 +23,7 @@ COSENTYX is indicated for the treatment of active enthesitis-related arthritis (
 ## 1.6 Moderate to Severe Hidradenitis Suppurativa
 
 COSENTYX is indicated for the treatment of moderate to severe hidradenitis suppurativa (HS) in adults and pediatric patients 12 years of age and older.
+
+## 1.7 Polymyalgia Rheumatica
+
+COSENTYX is indicated for the treatment of adult patients with polymyalgia rheumatica (PMR) who have had an inadequate response to corticosteroids or who cannot tolerate corticosteroid taper.

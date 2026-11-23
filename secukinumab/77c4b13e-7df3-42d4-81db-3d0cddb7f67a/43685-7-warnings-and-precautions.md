@@ -3,9 +3,9 @@
 ## 5.1 Infections
 
 COSENTYX may increase the risk of infections.
-In clinical trials, a higher rate of infections was observed in COSENTYX treated subjects compared to placebo-treated subjects.
+In clinical trials, a higher rate of infections was observed in COSENTYX-treated subjects compared to placebo-treated subjects, including a fatal case of cryptococcal meningitis in a subject with PMR treated with COSENTYX in a placebo-controlled clinical trial.
 In placebo-controlled clinical trials in subjects with moderate to severe PsO, higher rates of common infections, such as nasopharyngitis (11.4% versus 8.6%), upper respiratory tract infection (2.5% versus 0.7%) and mucocutaneous infections with candida (1.2% versus 0.3%) were observed in subjects treated with COSENTYX compared to placebo-treated subjects.
-A similar increase in risk of infection in subjects treated with COSENTYX was seen in placebo-controlled trials in subjects with PsA, AS and nr-axSpA.
+A similar increase in risk of infection in subjects treated with COSENTYX was seen in placebo-controlled trials in subjects with PsA, AS, nr-axSpA, and PMR.
 The incidence of some types of infections, including fungal infections, appeared to be dose-dependent in clinical trials [see Adverse Reactions (6.1)].
 
 In the postmarketing setting, serious bacterial, viral, and fungal opportunistic infections, and some fatal infections have been reported in patients receiving IL-17 inhibitors including COSENTYX.

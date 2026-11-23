@@ -445,3 +445,54 @@ Treatment of Adult Patients with Moderate to Severe Hidradenitis Suppurativa wit
 
 There were no clinical trials conducted with intravenous COSENTYX in adult subjects with moderate to severe HS.
 The effectiveness of intravenous COSENTYX in the treatment of adult patients with moderate to severe HS was extrapolated from the established effectiveness of subcutaneous COSENTYX in adult patients with moderate to severe HS based on pharmacokinetic exposure [see Clinical Pharmacology (12.3)].
+
+## 14.8 Clinical Trials in Adults with Polymyalgia Rheumatica
+
+The safety and efficacy of COSENTYX 150 mg was assessed in a randomized, double-blind, placebo-controlled Phase 3 trial (REPLENISH [NCT05767034]) in adult subjects with PMR.
+Subjects (N = 381) who had at least one episode of PMR relapse while attempting to taper glucocorticoids were randomized in a 1:1:1 ratio to one of the three treatment groups to receive either COSENTYX 150 mg, COSENTYX 300 mg, or placebo for 52 weeks.
+Each group followed a 24-week pre-specified prednisone taper regimen.
+Subjects were randomized to COSENTYX 150 mg or COSENTYX 300 mg received the dose by subcutaneous injection at Weeks 0, 1, 2, 3, and 4 followed by the same dose every 4 weeks thereafter.
+Although other doses have been studied, the recommended dosage of COSENTYX for PMR is 150 mg at Weeks 0, 1, 2, 3, and 4, then every 4 weeks thereafter.
+
+The primary efficacy endpoint was the proportion of subjects achieving sustained remission at Week 52.
+Sustained remission was defined as the achievement of remission no later than Week 12, absence of PMR disease flare, and no new diagnosis of giant cell arteritis (GCA) requiring escape or rescue treatment from Week 12 through Week 52.
+A key secondary endpoint was complete sustained remission at Week 52 defined as the achievement of sustained remission at Week 52 and normalization of erythrocyte sedimentation rate and CRP.
+
+Clinical Response
+
+Treatment with COSENTYX 150 mg showed superiority in achieving sustained remission at Week 52 compared to placebo (Table 16).
+
+Table 16: Clinical Response in the REPLENISH Study (Subcutaneous Treatment)
+
+|  | COSENTYX 150 mg N = 126 | Placebo N = 127 |
+| --- | --- | --- |
+| Sustained Remission at Week 52 |  |  |
+| Responders, n (%) | 51 (40.5) | 26 (20.5) |
+| Difference in proportions vs. placebo (95% CI) | 20.2 (9.4, 31.0) p<0.01 | N/A |
+| Components of Sustained Remission at Week 52 |  |  |
+| Remission at Week 12a, n (%) | 108 (85.7) | 99 (78.0) |
+| No recurrence of PMR disease flareb,c and no new diagnosis of GCAb,d, n (%) | 54 (42.9) | 31 (24.4) |
+| Complete Sustained Remission at Week 52 |  |  |
+| Responders, n (%) | 31 (24.6) | 6 (4.7) |
+| Difference in proportions vs. placebo (95% CI) | 19.8 (11.5, 28.1) p<0.01 | N/A |
+| Components of Complete Sustained Remission at Week 52 |  |  |
+| Sustained remission at Week 52, n (%) | 51 (40.5) | 26 (20.5) |
+| ESR normalizatione, n (%) | 85 (67.5) | 64 (50.4) |
+| CRP normalizationf, n (%) | 83 (65.9) | 58 (45.7) |
+| Abbreviations: CRP, C-reactive protein; ESR, erythrocyte sedimentation rate; GCA, giant cell arteritis; N/A, not applicable; PMR, polymyalgia rheumatica. aAbsence of PMR disease flare or new diagnosis of GCA requiring escape or rescue treatment. bRequiring escape or rescue treatment from Week 12 through Week 52. cDefined as absence of PMR signs or symptoms requiring escape or rescue treatment from Week 12 through Week 52. dOnly 1 subject in the placebo group had new diagnosis of GCA. eESR < 40 mm/hr without two consecutive elevations to ≥ 40 mm/hr from Week 12 through Week 52. fCRP < 10 mg/L without two consecutive elevations to ≥ 10 mg/L from Week 12 through Week 52. One subject in each COSENTYX group was randomized but not treated. Difference in proportions with 95% CI based on a logistic regression model. P-values are adjusted for multiplicity with overall alpha = 0.05 (two-sided). Subjects who discontinued study treatment or used prohibited medication were classified as non-responders. |  |  |
+
+The time to initiate escape or rescue treatment for PMR disease flare was longer in the COSENTYX 150 mg group compared to placebo.
+The median time to initiate escape or rescue treatment was 282 days versus 157 days in the COSENTYX 150 mg and placebo groups, respectively.
+A total of 75.6% of subjects in the placebo group required escape or rescue treatment for PMR compared with 51.6% of subjects in the COSENTYX 150 mg group.
+The risk of requiring escape or rescue treatment for PMR was significantly reduced by 50% in subjects who received COSENTYX 150 mg compared with subjects who received placebo (Hazard Ratio = 0.5, 95% CI: 0.4 to 0.7) (Figure 7).
+
+Figure 7: Kaplan-Meier Estimates of the Time to Initiate Escape or Rescue Treatment for PMR Disease Flare (Subcutaneous Treatment)
+
+Cumulative Glucocorticoid Dose
+
+The adjusted annual cumulative glucocorticoid dose through Week 52 was significantly lower in the COSENTYX 150 mg group compared to placebo.
+The mean adjusted annual cumulative glucocorticoid dose through Week 52 was 1683.2 mg versus 2093.0 mg in the COSENTYX 150 mg and placebo groups, respectively.
+
+Physical Function
+
+The change from baseline at Week 52 for the COSENTYX 150 mg group was significantly better than the placebo group for Functional Assessment of Chronic Illness Therapy-Fatigue (FACIT-Fatigue) and HAQ-DI scores.

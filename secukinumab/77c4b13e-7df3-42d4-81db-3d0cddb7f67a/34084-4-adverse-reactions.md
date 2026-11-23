@@ -143,6 +143,15 @@ Inflammatory Bowel Disease
 In the open-labeled portion of HS clinical trials, five (0.7%) IBD adverse reactions were reported, all of which were serious and led to withdrawal of trial drug, and occurred only in subjects treated with COSENTYX 300 mg every 2 weeks.
 There were no IBD cases in subjects treated with COSENTYX 300 mg every 4 weeks.
 
+Adverse Reactions from Clinical Trials in Adults with PMR
+
+COSENTYX was studied in one 52-week randomized, double-blind, placebo-controlled trial in which 126 adult subjects received COSENTYX 150 mg and 127 adult subjects received placebo in combination with a 24-week glucocorticoid taper.
+The overall safety profile observed in subjects with PMR treated with COSENTYX 150 mg was consistent with the known safety profile of COSENTYX.
+However, a fatal case of cryptococcal meningitis occurred in a subject treated with COSENTYX.
+In addition, in subjects with PMR, there was an increased proportion of subjects with urinary tract infections (UTI) in the COSENTYX 150 mg group compared to the placebo group (13% and 7%, respectively).
+One subject in the COSENTYX 150 mg group experienced a serious event of UTI.
+Cases of hypersensitivity reactions, including eczema, dermatitis, rash, and urticaria, were observed in subjects with PMR at a higher rate in the COSENTYX 150 mg group compared to the placebo group (14% and 9%, respectively).
+
 Adverse Reactions of Intravenous COSENTYX
 
 The safety of intravenous COSENTYX for the treatment of adult patients with active PsA, active AS, active nr-axSpA, and moderate to severe HS was extrapolated from the known safety of subcutaneous COSENTYX in adult patients with active PsA, active AS, active nr-axSpA, and moderate to severe HS based on pharmacokinetic exposure [see Clinical Pharmacology (12.3)].

@@ -89,8 +89,11 @@ The safety and effectiveness of intravenous COSENTYX in pediatric patients have 
 
 ## 8.5 Geriatric Use
 
-Of the 3,430 PsO subjects exposed to subcutaneous COSENTYX in clinical trials, a total of 230 (7%) were 65 years of age and older, and 32 (1%) subjects were 75 years of age and older.
+Of the 3,430 PsO subjects exposed to subcutaneous COSENTYX in clinical trials, a total of 230 (7%) were 65 years of age and older, and 32 (1%) were 75 years of age and older.
 Although no differences in safety or efficacy were observed between subjects 65 years of age and older and younger adult subjects, the number of subjects 65 years of age and older was not sufficient to determine whether they respond differently from younger adult subjects.
 
 Of the 1,060 subjects with HS exposed to subcutaneous COSENTYX in clinical trials, a total of 14 (1.3%) were 65 years of age and older.
 Clinical trials in HS did not include sufficient numbers of subjects 65 years of age and older to determine whether they respond differently from younger adult subjects.
+
+Of the 252 PMR subjects exposed to subcutaneous COSENTYX in the REPLENISH clinical trial, a total of 196 (78%) were 65 years of age or older, and 74 (29%) were 75 years of age or older.
+No overall differences in safety or efficacy of COSENTYX have been observed between subjects 65 years of age and older and younger adult subjects.
