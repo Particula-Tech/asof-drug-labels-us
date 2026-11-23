@@ -78,12 +78,13 @@ Behaviors of concern should be reported immediately to healthcare providers.
 
 ## 5.6 Increased Risk of Seizures and Other Adverse Reactions with Abrupt or Rapid Discontinuation
 
-Antiepileptic drugs should not be abruptly discontinued because of the possibility of increasing seizure frequency.
+NEURONTIN should not be discontinued abruptly.
 
-When NEURONTIN is being discontinued, the dose should be tapered over at least a one-week period.
-
-After discontinuation of short-term and long-term treatment with gabapentin, withdrawal symptoms have been observed in some patients [see Adverse Reactions (6.2) and Drug Abuse and Dependence (9.3)].
+After discontinuation or dose reduction of short-term and long-term treatment with gabapentin, withdrawal symptoms (e.g., seizures, insomnia, nausea, headache, anxiety) have been observed.
+In some patients, these symptoms occurred even when NEURONTIN was tapered over weeks or months [see Adverse Reactions (6.2) and Drug Abuse and Dependence (9.3)].
 Suicidal behavior and ideation have also been reported in patients after discontinuation of NEURONTIN [see Warnings and Precautions (5.5)].
+
+If NEURONTIN is discontinued or the dose is reduced, it is recommended that this be done gradually [see Dosage and Administration (2.2)].
 
 ## 5.7 Status Epilepticus
 

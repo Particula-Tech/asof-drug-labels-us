@@ -170,5 +170,5 @@ Skin and Subcutaneous Tissue Disorders: angioedema [see Warnings and Precautions
 
 There are postmarketing reports of life-threatening or fatal respiratory depression in patients taking NEURONTIN with opioids or other CNS depressants, or in the setting of underlying respiratory impairment [see Warnings and Precautions (5.8)].
 
-There are postmarketing reports of withdrawal symptoms after discontinuation of gabapentin.
+There are postmarketing reports of withdrawal symptoms after discontinuation or dose reduction of gabapentin.
 Reported adverse reactions include, but are not limited to, seizures, depression, suicidal ideation and behavior, agitation, confusion, disorientation, psychotic symptoms, anxiety, insomnia, nausea, pain, sweating, tremor, headache, dizziness, and malaise [see Warnings and Precautions (5.6)].

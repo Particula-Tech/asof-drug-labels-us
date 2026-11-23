@@ -30,6 +30,11 @@ Advise patients of the need to be alert for the emergence or worsening of sympto
 Instruct patients to report behaviors of concern immediately to healthcare providers [see Warnings and Precautions (5.5)].
 Also, inform patients who plan to or have discontinued NEURONTIN that suicidal thoughts and behavior can appear even after the drug is stopped.
 
+Increased Risk of Seizures and Other Adverse Reactions with Abrupt or Rapid Discontinuation
+
+Advise patients to take NEURONTIN as prescribed.
+Abrupt or rapid discontinuation may result in symptoms such as seizures, insomnia, nausea, headache, anxiety, or sweating [see Warnings and Precautions (5.6) and Drug Abuse and Dependence (9.3)].
+
 Respiratory Depression
 
 Inform patients about the risk of respiratory depression.
@@ -46,10 +51,10 @@ To enroll, patients can call the toll-free number 1-888-233-2334 [see Use in Spe
 
 Distributed by: Viatris Specialty LLC Morgantown, WV 26505 U.S.A.
 
-© 2025 Viatris Inc.
+© 202X Viatris Inc.
 
 NEURONTIN is a registered trademark of UPJOHN US 1 LLC, a Viatris Company.
 
 The brands listed are trademarks of their respective owners.
 
-UPJ:NRTNCTOS:R2
+UPJ:NRTNCTOS:RX6

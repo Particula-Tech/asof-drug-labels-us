@@ -20,7 +20,9 @@ The abuse potential of gabapentin has not been evaluated in human studies.
 
 Physical dependence is a state that develops as a result of physiological adaptation in response to repeated drug use, manifested by withdrawal signs and symptoms after abrupt discontinuation or a significant dose reduction of a drug.
 
-After discontinuation of short-term and long-term treatment with gabapentin, withdrawal symptoms have been observed in some patients.
-Withdrawal symptoms may occur shortly after discontinuation, usually within 48 hours.
+Physical dependence can occur in patients treated with gabapentin.
+After discontinuation or dose reduction of short-term and long-term treatment with gabapentin, withdrawal symptoms have been observed.
+Withdrawal symptoms usually occur within 48 hours.
 In the postmarketing setting, reported adverse reactions have included, but not been limited to, seizures, depression, suicidal ideation and behavior, agitation, confusion, disorientation, psychotic symptoms, anxiety, insomnia, nausea, pain, sweating, tremor, headache, dizziness, and malaise.
 The dependence potential of gabapentin has not been evaluated in human studies.
+Discontinue NEURONTIN by gradual taper to reduce the risk of symptoms of withdrawal [see Dosage and Administration (2.2) and Warnings and Precautions (5.6)].
