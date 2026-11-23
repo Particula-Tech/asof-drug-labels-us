@@ -124,7 +124,7 @@ Table 5: Dose Adjustments for Non-Hematologic Toxicities in Pediatric Patients
 
 | Dose (maximum dose per day) |  |  |  |  |
 | --- | --- | --- | --- | --- |
-| 1.If a non-hematologic toxicity grade 2 occurs, consider interrupting dasatinib tablets if no recovery despite symptomatic therapy; once recovered to grade ≤1, resume at the original starting dose. Resume dasatinib tablets at a reduced dose for recurrent events. | Tablets | Original Starting Dose | One-LevelDose Reduction | Two-LevelDose Reduction |
+| 1.If a non-hematologic toxicity grade 2 occurs, consider interrupting dasatinib tablets if no recovery despite symptomatic therapy; once recovered to grade ≤1, resume at the original starting dose. Resume dasatinib tablets at a reduced dose for recurrent events. | Tablets | Original Starting Dose | One-Level Dose Reduction | Two-LevelDose Reduction |
 | 2. If a non-hematologic toxicity grade 3 occurs, stop dasatinib tablets until recovery to grade ≤1 and then resume at a reduced dose. | 40 mg 60 mg 70 mg 100 mg | 20 mg 40 mg 60 mg 80 mg | ** 20 mg 50 mg 70 mg |  |
 | 3. If direct bilirubin is >5 ULN or AST/ALT >15 ULN, interrupt dasatinib tablets until recovery to grade ≤1 and then resume dasatinib tablets at the original starting dose. Resume dasatinib tablets at a reduced dose for recurrent hepatotoxicity. |  |  |  |  |
 

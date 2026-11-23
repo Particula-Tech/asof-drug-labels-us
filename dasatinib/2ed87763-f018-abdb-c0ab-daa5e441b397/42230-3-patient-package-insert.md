@@ -27,7 +27,7 @@ Before taking dasatinib tablets, tell your healthcare provider about all of your
 - are lactose (milk sugar) intolerant
 - are pregnant or plan to become pregnant.
   Dasatinib can harm your unborn baby.
-  Females who can become pregnant:Males with female partners who can become pregnant:
+  Females who can become pregnant: Males with female partners who can become pregnant:
   - You should not become pregnant during treatment with dasatinib tablets.
   - You should use effective birth control (contraception) during treatment and for 30 days after your last dose of dasatinib tablets.
   - Talk to your healthcare provider right away if you become pregnant or think you may be pregnant during treatment with dasatinib tablets.
@@ -191,12 +191,12 @@ The tablet coating consists of hydroxypropyl cellulose, hypromellose, titanium d
 
 This Patient Information has been approved by the U.S. Food and Drug Administration.
 
-APOTEX INC. DASATINIB TABLETS 20 mg, 50 mg, 70 mg, 80 mg, 100 mg and 140 mg
+APOTEX INC. DASATINIB TABLETS 20 mg, 50 mg, 70 mg, 80 mg, 100 mg, and 140 mg
 
 | Manufactured by | Manufactured for |
 | --- | --- |
 | Apotex Inc. | Apotex Corp |
 | Toronto, Ontario | Weston, Florida |
-| Canada M9L 1T9 | USA, 33326 |
+| Canada M9L 1T9 | 33326 |
 
-Revised: September 2025 Revision 02
+Revised: November 2026 Revision 03

@@ -10,7 +10,7 @@ They are supplied as follows:
 
 - Bottles of 60s NDC 60505-3628-6
 
-Dasatinib 50 mg tablets are white to off-white, oval biconvex bevel-edged film-coated tablet.
+Dasatinib 50 mg tablets are white to off-white, oval biconvex bevelled-edged film-coated tablet.
 Engraved “APO” on one side, “DAS50” on the other side.
 They are supplied as follows:
 
@@ -28,7 +28,7 @@ They are supplied as follows:
 
 - Bottles of 30s NDC 60505-3816-3
 
-Dasatinib 100 mg tablets are white to off-white, oval biconvex bevel-edged film-coated tablet.
+Dasatinib 100 mg tablets are white to off-white, oval biconvex bevelled-edged film-coated tablet.
 Engraved “APO” on one side, ”DAS100” on the other side.
 They are supplied as follows:
 

@@ -96,7 +96,7 @@ Table 7: Adverse Reactions Reported in ≥10% of Adult Patients with Newly Diagn
 
 |  | Minimum of 1 Year Follow-up |  |  |  | Minimum of 5 Years Follow-up |  |
 | --- | --- | --- | --- | --- | --- | --- |
-|  | All Grades |  | Grade 3/4 |  | All Grades | Grade 3/4 |
+|  | All Grades |  | Grade3/4 |  | All Grades | Grade3/4 |
 | Adverse Reaction | Percent (%) of Patients |  |  |  |  |  |
 | Fluid retention | 19 |  | 1 | 38 |  | 5 |
 | Pleural effusion | 10 |  | 0 | 28 |  | 3 |
