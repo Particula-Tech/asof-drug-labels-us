@@ -198,7 +198,7 @@ The overall response rate in patients whose tumors tested as CTA 3+ was 18% whil
 
 The safety and efficacy of trastuzumab in combination with cisplatin and a fluoropyrimidine (capecitabine or 5-fluorouracil) were studied in patients previously untreated for metastatic gastric or gastroesophageal junction adenocarcinoma (ToGA).
 In this open-label, multi-center trial, 594 patients were randomized 1:1 to trastuzumab in combination with cisplatin and a fluoropyrimidine (FC+H) or chemotherapy alone (FC).
-Randomization was stratified by extent of disease (metastatic vs. locally advanced), primary site (gastric vs. gastroesophageal junction), tumor measurability (yes vs. no), ECOG performance status (0,1 vs. 2), and fluoropyrimidine (capecitabine vs. 5-fluorouracil).
+Randomization was stratified by extent of disease (metastatic vs. locally advanced), primary site (gastric vs. gastroesophageal junction), tumor measurability (yes vs. no), ECOG performance status (0, 1 vs. 2), and fluoropyrimidine (capecitabine vs. 5-fluorouracil).
 All patients were either HER2 gene amplified (FISH+) or HER2-overexpressing (IHC 3+).
 Patients were also required to have adequate cardiac function (e.g.
 LVEF > 50%).

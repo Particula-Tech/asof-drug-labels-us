@@ -18,16 +18,16 @@ Cardiac Monitoring
 Conduct thorough cardiac assessment, including history, physical examination, and determination of LVEF by echocardiogram or MUGA scan.
 The following schedule is recommended:
 
-- Baseline LVEF measurement immediately prior to initiation of KANJINTI
-- LVEF measurements every 3 months during and upon completion of KANJINTI
-- Repeat LVEF measurement at 4-week intervals if KANJINTI is withheld for significant left ventricular cardiac dysfunction [see Dosage and Administration (2.5)]
+- Baseline LVEF measurement immediately prior to initiation of KANJINTI.
+- LVEF measurements every 3 months during and upon completion of KANJINTI.
+- Repeat LVEF measurement at 4-week intervals if KANJINTI is withheld for significant left ventricular cardiac dysfunction [see Dosage and Administration (2.5)].
 - LVEF measurements every 6 months for at least 2 years following completion of KANJINTI as a component of adjuvant therapy.
 
 In NSABP B31, 15% (158/1031) of patients discontinued trastuzumab due to clinical evidence of myocardial dysfunction or significant decline in LVEF after a median follow-up duration of 8.7 years in the AC-TH (anthracycline, cyclophosphamide, paclitaxel, and trastuzumab) arm.
 In HERA (one-year trastuzumab treatment), the number of patients who discontinued trastuzumab due to cardiac toxicity at 12.6 months median duration of follow-up was 2.6% (44/1678).
 In BCIRG006, a total of 2.9% (31/1056) of patients in the TCH (docetaxel, carboplatin, trastuzumab) arm (1.5% during the chemotherapy phase and 1.4% during the monotherapy phase) and 5.7% (61/1068) of patients in the AC-TH arm (1.5% during the chemotherapy phase and 4.2% during the monotherapy phase) discontinued trastuzumab due to cardiac toxicity.
 
-Among 64 patients receiving adjuvant chemotherapy (NSABP B31 and NCCTG N9831) who developed congestive heart failure, one patient died of cardiomyopathy, one patient died suddenly without documented etiology and 33 patients were receiving cardiac medication at last follow-up.
+Among 64 patients receiving adjuvant chemotherapy (NSABP B31 and NCCTG N9831) who developed congestive heart failure, one patient died of cardiomyopathy, one patient died suddenly without documented etiology, and 33 patients were receiving cardiac medication at last follow-up.
 Approximately 24% of the surviving patients had recovery to a normal LVEF (defined as ≥ 50%) and no symptoms on continuing medical management at the time of last follow-up.
 Incidence of congestive heart failure (CHF) is presented in Table 1.
 The safety of continuation or resumption of trastuzumab products in patients with trastuzumab product-induced left ventricular cardiac dysfunction has not been studied.

@@ -9,10 +9,10 @@ Verify the pregnancy status of females of reproductive potential prior to the in
 ## 2.2 Patient Selection
 
 Select patients based on HER2 protein overexpression or HER2 gene amplification in tumor specimens [see Indications and Usage (1) and Clinical Studies (14)].
-Assessment of HER2 protein overexpression and HER2 gene amplification should be performed using FDA-approved tests specific for breast or gastric cancers by laboratories with demonstrated proficiency.
-Information on the FDA-approved tests for the detection of HER2 protein overexpression and HER2 gene amplification is available at: http://www.fda.gov/CompanionDiagnostics.
+Assessment of HER2 protein overexpression and HER2 gene amplification should be performed using FDA-authorized tests specific for breast or gastric cancers by laboratories with demonstrated proficiency.
+Information on the FDA-authorized tests for the detection of HER2 protein overexpression and HER2 gene amplification is available at: http://www.fda.gov/CompanionDiagnostics.
 
-Assessment of HER2 protein overexpression and HER2 gene amplification in metastatic gastric cancer should be performed using FDA-approved tests specifically for gastric cancers due to differences in gastric vs. breast histopathology, including incomplete membrane staining and more frequent heterogeneous expression of HER2 seen in gastric cancers.
+Assessment of HER2 protein overexpression and HER2 gene amplification in metastatic gastric cancer should be performed using FDA-authorized tests specifically for gastric cancers due to differences in gastric vs. breast histopathology, including incomplete membrane staining and more frequent heterogeneous expression of HER2 seen in gastric cancers.
 
 Improper assay performance, including use of suboptimally fixed tissue, failure to utilize specified reagents, deviation from specific assay instructions, and failure to include appropriate controls for assay validation, can lead to unreliable results.
 
@@ -53,10 +53,10 @@ Missed Dose
 
 If the patient has missed a dose of KANJINTI by one week or less, then the usual maintenance dose (weekly schedule: 2 mg/kg; once every three weeks schedule: 6 mg/kg) should be administered as soon as possible.
 Do not wait until the next planned cycle.
-Subsequent KANJINTI maintenance doses should be administered 7 days or 21 days later according to the weekly or once every three week schedules, respectively.
+Subsequent KANJINTI maintenance doses should be administered 7 days or 21 days later according to the weekly or once every three week schedule, respectively.
 
 If the patient has missed a dose of KANJINTI by more than one week, a re-loading dose of KANJINTI should be administered over approximately 90 minutes (weekly schedule: 4 mg/kg; once every three week schedule: 8 mg/kg) as soon as possible.
-Subsequent KANJINTI maintenance doses (weekly schedule: 2 mg/kg; three-weekly schedule 6 mg/kg) should be administered 7 days or 21 days later according to the weekly or once every three week schedules, respectively.
+Subsequent KANJINTI maintenance doses (weekly schedule: 2 mg/kg; three-weekly schedule: 6 mg/kg) should be administered 7 days or 21 days later according to the weekly or once every three week schedules, respectively.
 
 ## 2.5 Dosage Modifications for Adverse Reactions
 
@@ -64,8 +64,8 @@ Infusion Reactions
 
 [see Boxed Warning, Warnings and Precautions (5.2)]
 
-- Decrease the rate of infusion for mild or moderate infusion reactions
-- Interrupt the infusion in patients with dyspnea or clinically significant hypotension
+- Decrease the rate of infusion for mild or moderate infusion reactions.
+- Interrupt the infusion in patients with dyspnea or clinically significant hypotension.
 - Discontinue KANJINTI for severe or life-threatening infusion reactions.
 
 Cardiomyopathy
@@ -75,7 +75,7 @@ Cardiomyopathy
 Assess left ventricular ejection fraction (LVEF) prior to initiation of KANJINTI and at regular intervals during treatment.
 Withhold KANJINTI dosing for at least 4 weeks for either of the following:
 
-- ≥ 16% absolute decrease in LVEF from pre-treatment values
+- ≥ 16% absolute decrease in LVEF from pre-treatment values.
 - LVEF below institutional limits of normal and ≥ 10% absolute decrease in LVEF from pre-treatment values.
 
 KANJINTI may be resumed if, within 4–8 weeks, the LVEF returns to normal limits and the absolute decrease from baseline is ≤ 15%.

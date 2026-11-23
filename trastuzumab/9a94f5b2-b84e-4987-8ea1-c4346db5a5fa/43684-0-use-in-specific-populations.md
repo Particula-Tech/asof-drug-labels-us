@@ -24,7 +24,7 @@ Data
 Human Data
 
 In post-marketing reports and published literature, use of trastuzumab products during pregnancy resulted in cases of oligohydramnios and of oligohydramnios sequence.
-Fetal manifestations included pulmonary hypoplasia, skeletal abnormalities and neonatal death.
+Fetal manifestations included pulmonary hypoplasia, skeletal abnormalities, and neonatal death.
 These case reports described oligohydramnios in pregnant women who received trastuzumab either alone or in combination with chemotherapy.
 In most reported cases, amniotic fluid index increased after trastuzumab was stopped.
 In reported cases where trastuzumab therapy was resumed after amniotic index improved, oligohydramnios recurred.

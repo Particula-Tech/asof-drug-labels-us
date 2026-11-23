@@ -37,10 +37,10 @@ Adverse Reactions (≥ 1%) in HERA (All Grades)The incidence of Grade 3 or highe
 | Paresthesia | 2 | 0.6 |
 | Musculoskeletal |  |  |
 | Arthralgia | 8 | 6 |
-| Back Pain | 5 | 3 |
+| Back pain | 5 | 3 |
 | Myalgia | 4 | 1 |
-| Bone Pain | 3 | 2 |
-| Muscle Spasm | 3 | 0.2 |
+| Bone pain | 3 | 2 |
+| Muscle spasm | 3 | 0.2 |
 | Infections |  |  |
 | Nasopharyngitis | 8 | 3 |
 | Urinary tract infection | 3 | 0.8 |
@@ -92,7 +92,7 @@ NSABP B31 and NCCTG N9831
 The safety data from NSABP B31 and NCCTG N9831 were obtained from 3655 patients, of whom 2000 received trastuzumab; the median treatment duration was 51 weeks [see Clinical Studies (14.1)].
 
 In NSABP B31, only Grade 3–5 adverse events, treatment-related Grade 2 events, and Grade 2–5 dyspnea were collected during and for up to 3 months following protocol-specified treatment.
-The following non-cardiac adverse reactions of Grade 2–5 occurred at an incidence of at least 2% greater among patients receiving trastuzumab plus chemotherapy as compared to chemotherapy alone: fatigue (29.5% vs. 22.4%), infection (24% vs. 12.8%), hot flashes (17.1% vs. 15%), anemia (12.3% vs. 6.7%), dyspnea (11.8% vs. 4.6%), rash/desquamation (10.9% vs. 7.6%), leukopenia (10.5% vs. 8.4%), neutropenia (6.4% vs. 4.3%), headache (6.2% vs. 3.8%), pain (5.5% vs. 3%), edema (4.7% vs. 2.7%) and insomnia (4.3% vs. 1.5%).
+The following non-cardiac adverse reactions of Grade 2–5 occurred at an incidence of at least 2% greater among patients receiving trastuzumab plus chemotherapy as compared to chemotherapy alone: fatigue (29.5% vs. 22.4%), infection (24% vs. 12.8%), hot flashes (17.1% vs. 15%), anemia (12.3% vs. 6.7%), dyspnea (11.8% vs. 4.6%), rash/desquamation (10.9% vs. 7.6%), leukopenia (10.5% vs. 8.4%), neutropenia (6.4% vs. 4.3%), headache (6.2% vs. 3.8%), pain (5.5% vs. 3%), edema (4.7% vs. 2.7%), and insomnia (4.3% vs. 1.5%).
 The majority of these events were Grade 2 in severity.
 
 In NCCTG N9831, data collection was limited to the following investigator-attributed treatment-related adverse reactions: NCI-CTC Grade 4 and 5 hematologic toxicities, Grade 3-5 non-hematologic toxicities, selected Grade 2–5 toxicities associated with taxanes (myalgia, arthralgias, nail changes, motor neuropathy, sensory neuropathy) and Grade 1–5 cardiac toxicities occurring during chemotherapy and/or trastuzumab treatment.
@@ -279,7 +279,7 @@ In ToGA (metastatic gastric cancer) on the trastuzumab-containing arm as compare
 
 Infection
 
-The overall incidences of infection (46% vs. 30% [H0648g]), of selected NCI-CTC Grade 2–5 infection/febrile neutropenia (24.3% vs. 13.4% [NSABP B31]) and of selected Grade 3–5 infection/febrile neutropenia (2.9% vs. 1.4%) [NCCTG N9831]) were higher in patients receiving trastuzumab and chemotherapy compared with those receiving chemotherapy alone.
+The overall incidences of infection (46% vs. 30% [H0648g]), of selected NCI-CTC Grade 2–5 infection/febrile neutropenia (24.3% vs. 13.4% [NSABP B31]) and of selected Grade 3–5 infection/febrile neutropenia (2.9% vs. 1.4% [NCCTG N9831]) were higher in patients receiving trastuzumab and chemotherapy compared with those receiving chemotherapy alone.
 The most common site of infections in the adjuvant setting involved the upper respiratory tract, skin, and urinary tract.
 
 In BCIRG006, the overall incidence of infection was higher with the addition of trastuzumab to AC-T but not to TCH [44% (AC-TH), 37% (TCH), 38% (AC-T)].
