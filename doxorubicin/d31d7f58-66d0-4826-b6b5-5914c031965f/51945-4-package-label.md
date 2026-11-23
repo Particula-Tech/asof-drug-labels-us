@@ -2,9 +2,7 @@
 
 NDC 0069-5629-05
 
-Single-dose vial Rx only
-
-Discard unused portion
+Single-dose vial Rx only Discard unused portion
 
 DOXOrubicin Hydrochloride Injection
 
