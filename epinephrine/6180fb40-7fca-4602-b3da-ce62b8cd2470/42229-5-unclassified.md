@@ -37,10 +37,10 @@ Follow your State and local environmental regulations for disposal.
 For California Only: This product uses batteries containing Perchlorate Material - special handling may apply.
 See www.dtsc.ca.gov/hazardouswaste/perchlorate
 
-Manufactured for: kaleo, Inc. Richmond, VA 23219 USA
+Manufactured for: kaleo, Inc. Glen Allen, VA 23060 USA
 
 This product may be covered by one or more U.S. patents or pending patent applications; see www.kaleo.com for details.
-KALÉO® and AUVI-Q® are registered trademarks of kaleo, Inc. © 2025 kaleo, Inc.
+KALÉO® and AUVI-Q® are registered trademarks of kaleo, Inc. © 2026 kaleo, Inc.
 
 Rev.
 Apr 2025

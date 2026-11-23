@@ -36,8 +36,8 @@ Storage and Handling
 Epinephrine is light sensitive and should be stored in the outer case provided to protect it from light.
 Instruct patients that AUVI-Q must be used or properly disposed once the red safety guard is removed [see How Supplied/Storage and Handling (16)].
 
-Manufactured for: kaleo, Inc. Richmond, VA 23219 USA This product may be covered by one or more U.S. patents or pending patent applications; see www.kaleo.com for details.
-KALÉO® and AUVI-Q® are registered trademarks of kaleo, Inc. © 2025 kaleo, Inc.
+Manufactured for: kaleo, Inc. Glen Allen, VA 23060 USA This product may be covered by one or more U.S. patents or pending patent applications; see www.kaleo.com for details.
+KALÉO® and AUVI-Q® are registered trademarks of kaleo, Inc. © 2026 kaleo, Inc.
 
 *For California Only: This product uses batteries containing Perchlorate Material – special handling may apply.
 See www.dtsc.ca.gov/hazardouswaste/perchlorate
