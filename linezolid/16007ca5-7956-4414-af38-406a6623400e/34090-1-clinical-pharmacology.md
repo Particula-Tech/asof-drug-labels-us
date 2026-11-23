@@ -17,26 +17,12 @@ Plasma concentrations of linezolid at steady-state after oral doses of 600 mg gi
 Table 8.
 Mean (Standard Deviation) Pharmacokinetic Parameters of Linezolid in Adults
 
-| Dose of Linezolid | Cmaxmcg/mL | Cminmcg/mL | Tmaxhrs | AUCAUC for single dose = AUC0-∞; for multiple dose = AUC0-τmcg•h/mL | t1/2hrs | CL mL/min |
+| Dose of Linezolid | Cmaxmcg/mL | Cminmcg/mL | Tmaxhrs | AUCAUC for single dose = AUC0-∞; for multiple dose = AUC0-τmcg•h/mL | t1/2hrs | CLmL/min |
 | --- | --- | --- | --- | --- | --- | --- |
-| 400 mg tablet |  |  |  |  |  |  |
-| single doseData dose-normalized from 375 mg | 8.10 | --- | 1.52 | 55.10 | 5.20 | 146 |
-|  | (1.83) |  | (1.01) | (25.00) | (1.50) | (67) |
-| every 12 hours | 11.00 | 3.08 | 1.12 | 73.40 | 4.69 | 110 |
-|  | (4.37) | (2.25) | (0.47) | (33.50) | (1.70) | (49) |
-| 600 mg tablet |  |  |  |  |  |  |
-| single dose | 12.70 | --- | 1.28 | 91.40 | 4.26 | 127 |
-|  | (3.96) |  | (0.66) | (39.30) | (1.65) | (48) |
-| every 12 hours | 21.20 | 6.15 | 1.03 | 138.00 | 5.40 | 80 |
-|  | (5.78) | (2.94) | (0.62) | (42.10) | (2.06) | (29) |
-| 600 mg IV injectionData dose-normalized from 625 mg, intravenous dose was given as 0.5-hour infusion. Cmax = Maximum plasma concentration; Cmin = Minimum plasma concentration; Tmax = Time to Cmax; AUC = Area under concentration-time curve; t1/2 = Elimination half-life; CL = Systemic clearance |  |  |  |  |  |  |
-| single dose | 12.90 | --- | 0.50 | 80.20 | 4.40 | 138 |
-|  | (1.60) |  | (0.10) | (33.30) | (2.40) | (39) |
-| every 12 hours | 15.10 | 3.68 | 0.51 | 89.70 | 4.80 | 123 |
-|  | (2.52) | (2.36) | (0.03) | (31.00) | (1.70) | (40) |
-| 600 mg oral suspension |  |  |  |  |  |  |
-| single dose | 11.00 | --- | 0.97 | 80.80 | 4.60 | 141 |
-|  | (2.76) |  | (0.88) | (35.10) | (1.71) | (45) |
+| 400 mg tablet single doseData dose-normalized from 375 mg every 12 hours | 8.10 (1.83) 11.00 (4.37) | --- 3.08 (2.25) | 1.52 (1.01) 1.12 (0.47) | 55.10 (25.00) 73.40 (33.50) | 5.20 (1.50) 4.69 (1.70) | 146 (67) 110 (49) |
+| 600 mg tablet single dose every 12 hours | 12.70 (3.96) 21.20 (5.78) | --- 6.15 (2.94) | 1.28 (0.66) 1.03 (0.62) | 91.40 (39.30) 138.00 (42.10) | 4.26 (1.65) 5.40 (2.06) | 127 (48) 80(29) |
+| 600 mg IV injectionData dose-normalized from 625 mg, intravenous dose was given as 0.5-hour infusion. Cmax = Maximum plasma concentration; Cmin = Minimum plasma concentration; Tmax = Time to Cmax; AUC = Area under concentration-time curve; t1/2 = Elimination half-life; CL = Systemic clearance single dose every 12 hours | 12.90 (1.60) 15.10 (2.52) | --- 3.68 (2.36) | 0.50(0.10) 0.51 (0.03) | 80.20 (33.30) 89.70 (31.00) | 4.40 (2.40) 4.80 (1.70) | 138 (39)123 (40) |
+| 600 mg oral suspension single dose | 11.00 (2.76) | --- | 0.97 (0.88) | 80.80 (35.10) | 4.60 (1.71) | 141 (45) |
 
 Figure 1.
 Plasma Concentrations of Linezolid in Adults at Steady-State Following Oral Dosing Every 12 Hours (Mean ± Standard Deviation, n=16)
@@ -101,15 +87,13 @@ Pediatric patients 12 years and older should receive 600 mg every 12 hours [see 
 Table 9.
 Pharmacokinetic Parameters of Linezolid in Pediatrics and Adults Following a Single Intravenous Infusion of 10 mg/kg or 600 mg Linezolid (Mean: (%CV); [Min, Max Values])
 
-| Age Group | Cmaxmcg/mL | Vss L/kg | AUCAUC = Single dose AUC0-∞ **In this data set, “pre-term” is defined as <34 weeks gestational age (Note: Only 1 patient enrolled was pre-term with a postnatal age between 1 week and 28 days); ***In this data set, “full-term” is defined as ≥34 weeks gestational age. mcg●h/mL | t1/2hrs | CL mL/min/kg |
+| Age Group | Cmaxmcg/mL | VssL/kg | AUCAUC = Single dose AUC0-∞**In this data set, “pre-term” is defined as <34 weeks gestational age (Note: Only 1 patient enrolled was pre-term with a postnatal age between 1 week and 28 days); ***In this data set, “full-term” is defined as ≥34 weeks gestational age.mcg•h/mL | t1/2hrs | CLmL/min/kg |
 | --- | --- | --- | --- | --- | --- |
-| Neonatal PatientsPre-term ˂ 1 week (N=9)Dose of 10 mg/kg | 12.7 (30%) [9.6, 22.2] | 0.81 (24%) [0.43, 1.05] | 108 (47%) [41, 191] | 5.6 (46%) [2.4, 9.8] | 2.0 (52%) [0.9, 4.0] |
-| Full-term*** < 1 week (N=10) | 11.5 (24%) [8.0, 18.3] | 0.78 (20%) [0.45, 0.96] | 55 (47%) [19, 103] | 3.0 (55%) [1.3, 6.1] | 3.8 (55%) [1.5, 8.8] |
-| Full-term*** ≥ 1 week to ≤ 28 days (N=10) | 12.9 (28%) [7.7, 21.6] | 0.66 (29%) [0.35, 1.06] | 34 (21%) [23, 50] | 1.5 (17%) [1.2, 1.9] | 5.1 (22%) [3.3, 7.2] |
-| Infant Patients > 28 days to < 3 Months (N=12) | 11.0 (27%) [7.2, 18.0] | 0.79 (26%) [0.42, 1.08] | 33 (26%) [17, 48] | 1.8 (28%) [1.2, 2.8] | 5.4 (32%) [3.5, 9.9] |
-| Pediatric Patients 3 months through 11 years (N=59) | 15.1 (30%) [6.8, 36.7] | 0.69 (28%) [0.31, 1.50] | 58 (54%) [19, 153] | 2.9 (53%) [0.9, 8.0] | 3.8 (53%) [1.0, 8.5] |
-| Adolescent Subjects and Patients 12 through 17 yearsDose of 600 mg or 10 mg/kg up to a maximum of 600 mg(N=36) | 16.7 (24%) [9.9, 28.9] | 0.61 (15%) [0.44, 0.79] | 95 (44%) [32, 178] | 4.1 (46%) [1.3, 8.1] | 2.1 (53%) [0.9, 5.2] |
-| Adult SubjectsDose normalized to 600 mg; Cmax =Maximum plasma concentration; Vss= Volume of distribution; AUC = Area under concentration-time curve; t1/2 =Apparent elimination half-life; CL = Systemic clearance normalized for body weight (N= 29) | 12.5 (21%) [8.2, 19.3] | 0.65 (16%) [0.45, 0.84] | 91 (33%) [53, 155] | 4.9 (35%) [1.8, 8.3] | 1.7 (34%) [0.9, 3.3] |
+| Neonatal PatientsPre-term**< 1 week (N=9)Dose of mg/kgFull-term***< 1 week (N=10)Full-term***≥ 1 week to ≤ 28 days(N=10) | 12.7 (30%) [9.6, 22.2]11.5 (24%) [8.0, 18.3]12.9 (28%) [7.7, 21.6] | 0.81 (24%)[0.43, 1.05]0.78 (20%)[0.45, 0.96]0.66 (29%)[0.35, 1.06] | 108 (47%)[41, 191]55 (47%)[19, 103] 34 (21%)[23, 50] | 5.6 (46%)[2.4, 9.8]3.0 (55%)[1.3, 6.1] 1.5 (17%)[1.2, 1.9] | 2.0 (52%)[0.9, 4.0]3.8 (55%)[1.5, 8.8]5.1 (22%)[3.3, 7.2] |
+| Infant Patients> 28 days to < 3 Months(N=12) | 11.0 (27%)[7.2, 18.0] | 0.79 (26%)[0.42, 1.08] | 33 (26%)[17, 48] | 1.8 (28%)[1.2, 2.8] | 5.4 (32%)[3.5, 9.9] |
+| Pediatric Patients3 months through 11 years(N=59) | 15.1 (30%)[6.8, 36.7] | 0.69 (28%)[0.31, 1.50] | 58 (54%)[19, 153] | 2.9 (53%)[0.9, 8.0] | 3.8 (53%)[1.0, 8.5] |
+| Adolescent Subjects and Patients 12 through 17 yearsDose of 600 mg or 10 mg/kg up to a maximum of 600 mg(N=36) | 16.7 (24%)[9.9, 28.9] | 0.61 (15%)[0.44, 0.79] | 95 (44%)[32, 178] | 4.1 (46%)[1.3, 8.1] | 2.1 (53%)[0.9, 5.2] |
+| Adult SubjectsDose normalized to 600 mg; Cmax = Maximum plasma concentration; Vss = Volume of distribution; AUC = Area under concentration-time curve; t1/2 = Apparent elimination half-life; CL = Systemic clearance normalized for body weight(N=29) | 12.5 (21%)[8.2, 19.3] | 0.65 (16%)[0.45, 0.84] | 91 (33%)[53, 155] | 4.9 (35%)[1.8, 8.3] | 1.7 (34%)[0.9, 3.3] |
 
 Gender
 
@@ -134,7 +118,7 @@ Approximately 30% of a dose was eliminated in a 3-hour hemodialysis session begi
 Table 10.
 Mean (Standard Deviation) AUCs and Elimination Half-lives of Linezolid and Metabolites A and B in Patients with Varying Degrees of Renal Impairment After a Single 600 mg Oral Dose of Linezolid
 
-| Parameter | Healthy SubjectsCLCR > 80 mL/min | Moderate Renal Impairment 30 < CLCR < 80 mL/min | Severe Renal Impairment 10 < CLCR < 30 mL/min |
+| Parameter | Healthy SubjectsCLCR > 80 mL/min | Moderate Renal Impairment 30 < CLCR < 80 mL/min | Severe Renal Impairment10 < CLCR < 30 mL/min |
 | --- | --- | --- | --- |
 | LINEZOLID |  |  |  |
 | AUC0-∞, mcg h/mL | 110 (22) | 128 (53) | 127 (66) |
@@ -149,7 +133,7 @@ Mean (Standard Deviation) AUCs and Elimination Half-lives of Linezolid and Metab
 Table 11.
 Mean (Standard Deviation) AUCs and Elimination Half-lives of Linezolid and Metabolites A and B in Subjects with End-Stage Renal Disease (ESRD) After the Administration of 600 mg Linezolid Every 12 Hours for 14.5 Days
 
-| Parameter | ESRD SubjectsBetween hemodialysis sessions. |
+| Parameter | ESRD Subjectsbetween hemodialysis sessions |
 | --- | --- |
 | LINEZOLID |  |
 | AUC0-12, mcg h/mL (after last dose) | 181 (52.3) |
