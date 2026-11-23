@@ -105,7 +105,7 @@ Budesonide delayed-release capsules may cause serious side effects, including:
 - oincrease the risk of making infections active again or making infections worse that have not been active (latent)
 - ohide (mask) some signs of infection
 - These infections can be mild, but can be severe and lead to death.
-  Your healthcare provide should check you closely for signs and symptoms of an infection while taking budesonide delayed-release capsules.
+  Your healthcare provider should check you closely for signs and symptoms of an infection while taking budesonide delayed-release capsules.
   Tell your healthcare provider right away about any signs or symptoms of a new or worsening infection while taking budesonide delayed-release capsules, including flu-like symptoms such as:
 
 | ofever | ocough |
@@ -168,7 +168,7 @@ The capsule shell contains: gelatin, iron oxide, and titanium dioxide.
 
 Manufactured for Padagis® Minneapolis, MN 55427
 
-Rev 06-24 5V000 RC PH8 2204932
+Rev 04-25 5V000 RC PH9
 
 For more information, go to www.padagis.com or call 1-866-634-9120.
 

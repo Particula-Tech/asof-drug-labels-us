@@ -22,6 +22,7 @@ Replacement of systemic corticosteroids with budesonide delayed-release capsules
 ## 5.3 Immunosuppression and Increased Risk of Infection
 
 Corticosteroids, including budesonide delayed-release capsules, suppress the immune system and increase the risk of infection with any pathogen, including viral, bacterial, fungal, protozoan, or helminthic pathogens.
+
 Corticosteroids can:
 
 - •Reduce resistance to new infections
@@ -37,18 +38,18 @@ Monitor patients for the development of infection and consider discontinuation o
 
 Tuberculosis
 
-If budesonide delayed-release capsules is used in patients with latent tuberculosis or tuberculin reactivity, reactivation of tuberculosis may occur.
+If budesonide delayed-release capsules are used in patients with latent tuberculosis or tuberculin reactivity, reactivation of tuberculosis may occur.
 Closely monitor such patients for reactivation.
-During prolonged budesonide delayed-release capsules therapy, patients with latent tuberculosis or tuberculin reactivity should receive chemoprophylaxis.
+During prolonged budesonide delayed-release capsule therapy, patients with latent tuberculosis or tuberculin reactivity should receive chemoprophylaxis.
 
 Varicella Zoster and Measles Viral Infections
 
 Varicella and measles can have a serious or even fatal course in non-immune pediatric and adult patients taking corticosteroids, including budesonide delayed-release capsules.
 In corticosteroid-treated patients who have not had these diseases or are non-immune, particular care should be taken to avoid exposure to varicella and measles:
 
-- •If an budesonide delayed-release capsules-treated patient is exposed to varicella, prophylaxis with varicella zoster immune globulin may be indicated.
+- •If an budesonide delayed-release capsule-treated patient is exposed to varicella, prophylaxis with varicella zoster immune globulin may be indicated.
   If varicella develops, treatment with antiviral agents may be considered.
-- •If an budesonide delayed-release capsules-treated patient is exposed to measles, prophylaxis with immunoglobulin may be indicated.
+- •If an budesonide delayed-release capsule-treated patient is exposed to measles, prophylaxis with immunoglobulin may be indicated.
 
 Hepatitis B Virus Reactivation
 
@@ -60,8 +61,8 @@ For patients who show evidence of hepatitis B infection, recommend consultation 
 
 Fungal Infections
 
-Corticosteroids, including budesonide delayed-release capsules, may exacerbate systemic fungal infections; therefore, avoid budesonide delayed-release capsules use in the presence of such infections.
-For patients on chronic budesonide delayed-release capsules therapy who develop systemic fungal infections, budesonide delayed-release capsules withdrawal or dosage reduction is recommended.
+Corticosteroids, including budesonide delayed-release capsules, may exacerbate systemic fungal infections; therefore, avoid budesonide delayed-release capsule use in the presence of such infections.
+For patients on chronic budesonide delayed-release capsule therapy who develop systemic fungal infections, budesonide delayed-release capsules withdrawal or dosage reduction is recommended.
 
 Amebiasis
 
@@ -79,7 +80,7 @@ Avoid corticosteroids, including budesonide delayed-release capsules, in patient
 
 Ocular Herpes Simplex
 
-Avoid corticosteroids, including budesonide delayed-release capsules, in patients with active ocular herpes simplex
+Avoid corticosteroids, including budesonide delayed-release capsules, in patients with active ocular herpes simplex.
 
 ## 5.4 Kaposi’s Sarcoma
 
