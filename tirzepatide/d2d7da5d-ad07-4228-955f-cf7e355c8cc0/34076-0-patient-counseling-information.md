@@ -42,14 +42,20 @@ Acute Gallbladder Disease
 Inform patients of the risk of acute gallbladder disease.
 Instruct patients to contact their healthcare provider for appropriate clinical follow-up if gallbladder disease is suspected [see Warnings and Precautions (5.8)].
 
+Unilateral Decreased or Loss of Vision: NAION
+
+Advise patients that a rare eye condition called NAION, which can cause acute, painless decreased vision including permanent vision loss, has been reported in patients treated with GLP-1 receptor agonists.
+Instruct patients to contact their healthcare provider immediately if they experience sudden onset of acute, painless, decreased vision; visual field deficits; or other visual disturbance in one eye.
+Inform patients who have had NAION that they are at increased risk of recurrence [see Warnings and Precautions (5.9)].
+
 Pulmonary Aspiration During General Anesthesia or Deep Sedation
 
 Inform patients that MOUNJARO may cause their stomach to empty more slowly which may lead to complications with anesthesia or deep sedation during planned surgeries or procedures.
-Instruct patients to inform healthcare providers prior to any planned surgeries or procedures if they are taking MOUNJARO [see Warnings and Precautions (5.9)].
+Instruct patients to inform healthcare providers prior to any planned surgeries or procedures if they are taking MOUNJARO [see Warnings and Precautions (5.10)].
 
 Never Share a MOUNJARO KwikPen Between Patients
 
-Advise patients that they must never share a MOUNJARO KwikPen with another person, even if the pen needle is changed, because doing so carries a risk for transmission of blood-borne pathogens [see Warnings and Precautions (5.10)].
+Advise patients that they must never share a MOUNJARO KwikPen with another person, even if the pen needle is changed, because doing so carries a risk for transmission of blood-borne pathogens [see Warnings and Precautions (5.11)].
 
 Pregnancy
 
@@ -82,4 +88,4 @@ All rights reserved.
 
 Pat.: www.lilly.com/patents
 
-MOU-0012-USPI-20260827
+MOU-0013-USPI-20261116
