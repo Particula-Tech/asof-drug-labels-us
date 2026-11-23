@@ -172,9 +172,7 @@ Pfizer Injectables
 
 NDC 0069-0358-20
 
-Single-dose vial Rx only
-
-Discard unused portion
+Single-dose vial Rx only Discard unused portion
 
 DOXOrubicin Hydrochloride Injection
 
@@ -203,9 +201,7 @@ Warning: Hazardous Drug
 
 # PRINCIPAL DISPLAY PANEL – 20 mg/10 mL Vial ONCO-TAIN® Label
 
-Single-dose vial NDC 0069-0277-02
-
-Discard unused portion Rx only
+Single-dose vial NDC 0069-0277-02 Discard unused portion Rx only
 
 DOXOrubicin Hydrochloride Injection
 
@@ -236,9 +232,7 @@ Warning: Hazardous Drug
 
 NDC 0069-0343-02
 
-Single-dose vial Rx only
-
-Discard unused portion
+Single-dose vial Rx only Discard unused portion
 
 DOXOrubicin Hydrochloride Injection
 
