@@ -119,8 +119,9 @@ Abbreviations: EEG, electroencephalogram; NOS, not otherwise specified.
 
 Table 4: Adverse Reactions in Controlled Clinical Studies of Monotherapy With Oxcarbazepine in Adults Previously Treated With Other Antiepileptic Drugs
 
-| Body System/Adverse Reaction | Oxcarbazepine2,400 mg/dayN=86% | Oxcarbazepine300 mg/dayN=86% |
+|  | Oxcarbazepine dosage (mg/day) |  |
 | --- | --- | --- |
+| Body System/Adverse Reaction | Oxcarbazepine2,400 mg/dayN=86% | Oxcarbazepine300 mg/dayN=86% |
 | Body as a Whole |  |  |
 | Fatigue | 21 | 5 |
 | Fever | 3 | 0 |
