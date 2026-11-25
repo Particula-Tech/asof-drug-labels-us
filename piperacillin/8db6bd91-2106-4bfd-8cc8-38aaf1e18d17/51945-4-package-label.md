@@ -23,7 +23,7 @@ Must not be used in series connections.
 Check for minute leaks and solution clarity.
 Each 50 mL contains: Piperacillin Sodium equivalent to 2 g Piperacillin and Tazobactam Sodium equivalent to 0.25 g Tazobactam in Water for Injection.
 Approximately 1 g Dextrose Hydrous added to adjust osmolality.
-Approximately 100 mg Sodium Citrate Dihydrate added as a buffer. pH adjusted with sodium bicarbonate and hydrochloric acid. pH 5.0 - 7.0 Each 50 mL also contains approximately 0.5 mg Edetate Disodium Dihydrate added as a metal chelator.
+Approximately 100 mg Sodium Citrate Dihydrate added as a buffer. pH adjusted with sodium bicarbonate and hydrochloric acid. pH 5.5 - 6.8 Each 50 mL also contains approximately 0.5 mg Edetate Disodium Dihydrate added as a metal chelator.
 
 Baxter Logo Manufactured by Baxter Healthcare Corporation Deerfield, IL 60015 USA
 
@@ -54,7 +54,7 @@ Must not be used in series connections.
 Check for minute leaks and solution clarity.
 Each 50 mL contains: Piperacillin Sodium equivalent to 3 g Piperacillin and Tazobactam Sodium equivalent to 0.375 g Tazobactam in Water for Injection.
 Approximately 350 mg Dextrose Hydrous added to adjust osmolality.
-Approximately 150 mg Sodium Citrate Dihydrate added as a buffer. pH adjusted with sodium bicarbonate and hydrochloric acid. pH 5.0 - 7.0 Each 50 mL also contains approximately 0.75 mg Edetate Disodium Dihydrate added as a metal chelator.
+Approximately 150 mg Sodium Citrate Dihydrate added as a buffer. pH adjusted with sodium bicarbonate and hydrochloric acid. pH 5.5 - 6.8 Each 50 mL also contains approximately 0.75 mg Edetate Disodium Dihydrate added as a metal chelator.
 
 Baxter Logo Manufactured by Baxter Healthcare Corporation Deerfield, IL 60015 USA
 
@@ -85,7 +85,7 @@ Must not be used in series connections.
 Check for minute leaks and solution clarity.
 Each 100 mL contains: Piperacillin Sodium equivalent to 4 g Piperacillin and Tazobactam Sodium equivalent to 0.5 g Tazobactam in Water for Injection.
 Approximately 2 g Dextrose Hydrous added to adjust osmolality.
-Approximately 200 mg Sodium Citrate Dihydrate added as a buffer. pH adjusted with sodium bicarbonate and hydrochloric acid. pH 5.0 - 7.0 Each 100 mL also contains approximately 1 mg Edetate Disodium Dihydrate added as a metal chelator.
+Approximately 200 mg Sodium Citrate Dihydrate added as a buffer. pH adjusted with sodium bicarbonate and hydrochloric acid. pH 5.5 - 6.8 Each 100 mL also contains approximately 1 mg Edetate Disodium Dihydrate added as a metal chelator.
 
 Baxter Logo Manufactured by Baxter Healthcare Corporation Deerfield, IL 60015 USA
 
@@ -127,7 +127,7 @@ Sterile Nonpyrogenic
 
 Each 50 mL contains: Piperacillin Sodium equivalent to 2 g Piperacillin and Tazobactam Sodium equivalent to 0.25 g Tazobactam in Water for Injection.
 Approximately 1 g Dextrose Hydrous added to adjust osmolality.
-Approximately 100 mg Sodium Citrate Dihydrate added as a buffer. pH adjusted with sodium bicarbonate and hydrochloric acid. pH 5.0 - 7.0
+Approximately 100 mg Sodium Citrate Dihydrate added as a buffer. pH adjusted with sodium bicarbonate and hydrochloric acid. pH 5.5 - 6.8
 
 Each 50 mL also contains approximately 0.5 mg Edetate Disodium Dihydrate added as a metal chelator.
 
@@ -175,7 +175,7 @@ Sterile Nonpyrogenic
 
 Each 50 mL contains: Piperacillin Sodium equivalent to 3 g Piperacillin and Tazobactam Sodium equivalent to 0.375 g Tazobactam in Water for Injection.
 Approximately 350 mg Dextrose Hydrous added to adjust osmolality.
-Approximately 150 mg Sodium Citrate Dihydrate added as a buffer. pH adjusted with sodium bicarbonate and hydrochloric acid. pH 5.0 - 7.0
+Approximately 150 mg Sodium Citrate Dihydrate added as a buffer. pH adjusted with sodium bicarbonate and hydrochloric acid. pH 5.5 - 6.8
 
 Each 50 mL also contains approximately 0.75 mg Edetate Disodium Dihydrate added as a metal chelator.
 
@@ -223,7 +223,7 @@ Sterile Nonpyrogenic
 
 Each 100 mL contains: Piperacillin Sodium equivalent to 4 g Piperacillin and Tazobactam Sodium equivalent to 0.5 g Tazobactam in Water for Injection.
 Approximately 2 g Dextrose Hydrous added to adjust osmolality.
-Approximately 200 mg Sodium Citrate Dihydrate added as a buffer. pH adjusted with sodium bicarbonate and hydrochloric acid. pH 5.0 - 7.0
+Approximately 200 mg Sodium Citrate Dihydrate added as a buffer. pH adjusted with sodium bicarbonate and hydrochloric acid. pH 5.5 - 6.8
 
 Each 100 mL also contains approximately 1 mg Edetate Disodium Dihydrate added as a metal chelator.
 
