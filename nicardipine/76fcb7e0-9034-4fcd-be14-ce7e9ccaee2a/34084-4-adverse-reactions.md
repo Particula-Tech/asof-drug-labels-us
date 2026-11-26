@@ -10,9 +10,9 @@ Adverse experiences were generally not serious and most were expected consequenc
 Adverse experiences occasionally required dosage adjustment.
 Therapy was discontinued in approximately 12% of patients, mainly due to hypotension, headache, and tachycardia.
 
-Table 2 shows percentage of patients with adverse reactions where the rate is >3% more common on nicardipine hydrochloride injection than placebo.
+Table 2 shows percentage of patients with adverse events where the rate is >3% more common on nicardipine hydrochloride injection than placebo.
 
-Table 2: Adverse Reactions
+Table 2: Adverse Events
 
 | Adverse Event | Nicardipine Hydrochloride Injection (n=144) | Placebo (n=100) |
 | --- | --- | --- |

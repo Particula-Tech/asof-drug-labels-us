@@ -13,14 +13,4 @@ There was no evidence of thyroid pathology in dogs treated with up to 25 mg nica
 
 There was no evidence of a mutagenic potential of nicardipine in a battery of genotoxicity tests conducted on microbial indicator organisms, in micronucleus tests in mice and hamsters, or in a sister chromatid exchange study in hamsters.
 
-No impairment of fertility was seen in male or female rats administered nicardipine at oral doses as high as 100 mg/kg/day (human equivalent dose about 16 mg/kg/day, 8 times the maximum recommended oral dose).
-
-## 13.3 Reproductive and Developmental Toxicology
-
-Embryotoxicity, but no teratogenicity, was seen at intravenous doses of 10 mg nicardipine/kg/day in rats and 1 mg/kg/day in rabbits.
-These doses in the rat and rabbit are equivalent to human intravenous doses of about 1.6 mg/kg/day and 0.32 mg/kg/day respectively.
-(The total daily human dose delivered by a continuous intravenous infusion ranges from 1.2 to 6 mg/kg/day, depending on duration at different infusion rates ranging from 3 to 15 mg/hr as individual patients are titrated for optimal results.)
-Nicardipine was also embryotoxic when administered orally to pregnant Japanese White rabbits, during organogenesis, at 150 mg/kg/day (a dose associated with marked body weight gain suppression in the treated doe), but not at 50 mg/kg/day (human equivalent dose about 16 mg/kg/day or about 8 times the maximum recommended human oral dose).
-No adverse effects on the fetus were observed when New Zealand albino rabbits were treated orally, during organogenesis, with up to 100 mg nicardipine/kg/day (a dose associated with significant mortality in the treated doe).
-In pregnant rats administered nicardipine orally at doses of up to 100 mg/kg/day (human equivalent dose about 16 mg/kg/day) there was no evidence of embryotoxicity or teratogenicity.
-However, dystocia, reduced birth weight, reduced neonatal survival and reduced neonatal weight gain were noted.
+No impairment of fertility was seen in male or female rats administered nicardipine at oral doses as high as 100 mg/kg/day (about 8 times the oral MRHD based on the body surface area (mg/m2)).

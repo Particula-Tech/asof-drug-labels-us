@@ -8,12 +8,12 @@ niCARdipine Hydrochloride Injection, USP is available in packages of 10 vials of
 
 ## 16.2 Storage and Handling
 
-Store at controlled room temperature 20° to 25°C (68° to 77°F), refer to USP Controlled Room Temperature.
+Store at controlled room temperature 20º to 25ºC (68º to 77ºF), refer to USP Controlled Room Temperature.
 
-Freezing does not adversely affect the product, but avoid exposure to elevated temperatures.
+Store vials in carton until ready to use.
+Discard unused portion.
+
 Protect from light.
 Store vials in carton until used.
 
-AMERICAN REGENT, INC. SHIRLEY, NY 11967
-
-RQ1087-B
+Manufactured by: AMERICAN REGENT, INC. SHIRLEY, NY 11967 USA RQ1087-C
