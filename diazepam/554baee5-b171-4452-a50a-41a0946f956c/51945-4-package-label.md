@@ -37,23 +37,3 @@ Rx only
 Roche
 
 10185529
-
-# PRINCIPAL DISPLAY PANEL - 10 mg Tablet Bottle Label
-
-NDC 0140-0006-01
-
-Valium® (diazepam)
-
-CIV
-
-10 mg
-
-Each tablet contains 10 mg diazepam.
-
-Rx only
-
-100 tablets
-
-Roche
-
-10185530
