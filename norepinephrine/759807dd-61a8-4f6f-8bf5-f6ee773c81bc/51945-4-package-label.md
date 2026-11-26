@@ -9,7 +9,7 @@ Norepinephrine in 0.9% Sodium Chloride Injection
 Keep in sealed overwrap until time of use.
 For Intravenous Infusion Only.
 
-LONG GROVE PHARMACEUTICALS™
+LONG GROVE™ PHARMACEUTICALS
 
 # Principal Display Panel – 8 mg Overwrap Label
 
@@ -22,7 +22,7 @@ Norepinephrine in 0.9% Sodium Chloride Injection
 Keep in sealed overwrap until time of use.
 For Intravenous Infusion Only.
 
-LONG GROVE PHARMACEUTICALS™
+LONG GROVE™ PHARMACEUTICALS
 
 # Principal Display Panel – 16 mg Overwrap Label
 
@@ -35,7 +35,7 @@ Norepinephrine in 0.9% Sodium Chloride Injection
 Keep in sealed overwrap until time of use.
 For Intravenous Infusion Only.
 
-LONG GROVE PHARMACEUTICALS™
+LONG GROVE™ PHARMACEUTICALS
 
 # Principal Display Panel – 32 mg Overwrap Label
 
@@ -50,4 +50,4 @@ WARNING: check concentration and infusion rate
 Keep in sealed overwrap until time of use.
 For Intravenous Infusion Only.
 
-LONG GROVE PHARMACEUTICALS™
+LONG GROVE™ PHARMACEUTICALS
