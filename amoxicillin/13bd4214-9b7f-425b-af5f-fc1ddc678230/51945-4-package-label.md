@@ -24,13 +24,17 @@ Capsules, USP
 
 500 mg
 
+Rx Only
+
 100 Capsules
 
 SANDOZ
 
 # 500 mg Tablet Label
 
-NDC 0781-5060-20 Rx Only
+NDC 0781-5060-01
+
+Rx Only
 
 Amoxicillin
 
@@ -44,7 +48,7 @@ SANDOZ
 
 # 875 mg Tablet Label
 
-NDC 0781-5061-20
+NDC 0781-5061-01
 
 Amoxicillin
 
@@ -54,7 +58,7 @@ Tablets, USP
 
 Rx Only
 
-20 Tablets
+100 Tablets
 
 SANDOZ
 
