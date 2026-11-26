@@ -115,7 +115,7 @@ Infections due to Gram-positive Bacteria
 
 A safety and efficacy study provided experience on the use of linezolid in pediatric patients for the treatment of nosocomial pneumonia, complicated skin and skin structure infections, and other infections due to Gram-positive bacterial pathogens, including methicillin-resistant and -susceptible Staphylococcus aureus and vancomycin-resistant Enterococcus faecium.
 Pediatric patients ranging in age from birth through 11 years with infections caused by the documented or suspected Gram-positive bacteria were enrolled in a randomized, open-label, comparator-controlled trial.
-One group of patients received linezolid 10 mg/kg every 8 hours intravenously followed by linezolid for oral suspension 10 mg/kg every 8 hours.
+One group of patients received linezolid 10 mg/kg every 8 hours intravenously followed by Linezolid for Oral Suspension 10 mg/kg every 8 hours.
 A second group received vancomycin 10 to 15 mg/kg intravenously every 6 to 24 hours, depending on age and renal clearance.
 Patients who had confirmed VRE infections were placed in a third arm of the study and received linezolid 10 mg/kg every 8 hours intravenously and/or orally.
 All patients were treated for a total of 10 to 28 days and could receive concomitant Gram-negative antibacterial drugs if clinically indicated.

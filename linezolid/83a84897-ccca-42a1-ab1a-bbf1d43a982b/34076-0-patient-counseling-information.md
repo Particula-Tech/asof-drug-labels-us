@@ -45,10 +45,10 @@ Advise patients at risk for hyponatremia to inform their physician if they exper
 
 Phenylketonuria
 
-Advise patients with phenylketonuria (PKU) that each 5 mL of the 100 mg/5 mL linezolid for Oral Suspension contains 20 mg phenylalanine.
+Advise patients with phenylketonuria (PKU) that each 5 mL of the 100 mg/5 mL Linezolid for Oral Suspension contains 20 mg phenylalanine.
 The other linezolid formulations do not contain phenylalanine.
 Phenylalanine can be harmful to patients with phenylketonuria.
-Contact your physician or pharmacist when prescribed with linezolid for Oral Suspension [see Warnings and Precautions (5.12)].
+Contact your physician or pharmacist when prescribed with Linezolid for Oral Suspension [see Warnings and Precautions (5.12)].
 
 Antibacterial Resistance
 

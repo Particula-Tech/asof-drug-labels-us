@@ -25,7 +25,9 @@ Spontaneous reports of serotonin syndrome including fatal cases associated with 
 
 Commonly used serotonergic agents include serotonin reuptake inhibitors, serotonin-norepinephrine reuptake inhibitors,‎ tricyclic antidepressants, buspirone, serotonin 5‑HT1 receptor agonists (triptans), and opioids, including meperidine.
 
-Symptoms associated with serotonin syndrome may include hyperthermia, diaphoresis, agitation, hyperreflexia, clonus, pyrexia, opsoclonus, muscle ‎rigidity, tremor, and hypertonia.‎ Monitor patients for the emergence of serotonin syndrome with the concomitant use of Linezolid for Oral Suspension ‎and ‎serotonergic agents or with use of Linezolid for Oral Suspension in patients with carcinoid syndrome.
+Symptoms associated with serotonin syndrome may include hyperthermia, diaphoresis, agitation, hyperreflexia, clonus, pyrexia, opsoclonus, muscle ‎rigidity, tremor, and hypertonia.‎
+
+Monitor patients for the emergence of serotonin syndrome with the concomitant use of Linezolid for Oral Suspension ‎and ‎serotonergic agents or with use of Linezolid for Oral Suspension in patients with carcinoid syndrome.
 If signs or symptoms of ‎serotonin syndrome occur, consider discontinuing Linezolid for Oral Suspension ‎and/or concomitant serotonergic agents as ‎clinically appropriate and initiate supportive treatment.
 Inform patients of the increased risk of serotonin ‎syndrome when Linezolid for Oral Suspension ‎is used concomitantly with serotonergic agents.‎
 
