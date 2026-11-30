@@ -2,8 +2,8 @@
 
 CLARINEX Tablets:
 
-- Embossed “C5”, light blue, film-coated tablets that are packaged in high-density polyethylene plastic bottles of 100 (NDC 78206-119-01).
 - Embossed with elongated letters “S” and “P”, light blue, film-coated tablets that are packaged in high-density polyethylene plastic bottles of 100 (NDC 78206-188-01).
+- Embossed “C5” on one side and plain on the other, light blue, round biconvex film-coated tablets that are packaged in high-density polyethylene plastic bottles of 100 (NDC 78206-192-01).
 
 Storage
 
