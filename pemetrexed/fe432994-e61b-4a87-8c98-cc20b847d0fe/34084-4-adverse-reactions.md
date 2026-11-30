@@ -465,7 +465,7 @@ Blood and Lymphatic System — immune-mediated hemolytic anemia
 
 Gastrointestinal — colitis, pancreatitis
 
-GeneralDisorders and Administration Site Conditions — edema
+General Disorders and Administration Site Conditions — edema
 
 Injury, poisoning, and procedural complications — radiation recall
 
