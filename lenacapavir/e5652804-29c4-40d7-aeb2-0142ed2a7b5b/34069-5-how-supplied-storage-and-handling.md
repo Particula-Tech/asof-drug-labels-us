@@ -1,7 +1,7 @@
 # 16 HOW SUPPLIED/STORAGE AND HANDLING
 
 SUNLENCA tablets, 300 mg are beige, capsule-shaped, and film-coated with "GSI" debossed on one side and "62L" on the other side.
-SUNLENCA tablets are available in a bottle and blister packs, packaged as follows:
+SUNLENCA tablets are available in a bottle and a blister pack, packaged as follows:
 
 Bottle
 
@@ -11,32 +11,21 @@ Bottle
 
 Keep bottle tightly closed.
 
-Blister Packs
+Blister Pack
 
-- SUNLENCA 4-Tablets™ blister pack contains 4 tablets (NDC 61958-3001-1)
-- SUNLENCA 5-Tablets™ blister pack contains 5 tablets (NDC 61958-3001-2)
+- SUNLENCA 5-Tablets™ blister pack contains 5 tablets (NDC 61958-3001-2).
+  Within the blister pack, tablets are packaged in a clear blister film sealed to a foil lidding material.
+  The blister card is fitted between two paperboard cards, and packaged with silica gel desiccant in a sealed child-resistant flexible laminated pouch.
 
-Within the blister packs, tablets are packaged in a clear blister film sealed to a foil lidding material.
-The blister card is fitted between two paperboard cards, and packaged with silica gel desiccant in a sealed child-resistant flexible laminated pouch.
-
-Store bottle and blister packs at 20 °C – 25 °C (68 °F – 77 °F), excursions permitted to 15 °C – 30 °C (59 °F – 86 °F) (see USP Controlled Room Temperature).
+Store bottle and blister pack at 20 °C – 25 °C (68 °F – 77 °F), excursions permitted to 15 °C – 30 °C (59 °F – 86 °F) (see USP Controlled Room Temperature).
 
 Dispense and store only in original bottle or blister pack.
 
-SUNLENCA injection is packaged in one of two different injection kits containing the following:
-
-Vial Access Device Injection Kit (NDC 61958-3002-1):
+SUNLENCA injection is packaged in a dosing kit (NDC 61958-3005-1) containing:
 
 - 2 single-dose clear glass vials, each containing sufficient volume to allow withdrawal of 463.5 mg/1.5 mL (309 mg/mL) of lenacapavir.
   The injection solution is sterile, preservative-free, clear, and yellow with no visible particles.
-  Vials are sealed with a stopper and aluminium overseal with flip-off cap.
-- 2 vial access devices, 2 disposable syringes, and 2 injection safety needles for subcutaneous injection (22-gauge, ½ inch).
-
-Withdrawal Needle Injection Kit (NDC 61958-3005-1):
-
-- 2 single-dose clear glass vials, each containing sufficient volume to allow withdrawal of 463.5 mg/1.5 mL (309 mg/mL) of lenacapavir.
-  The injection solution is sterile, preservative-free, clear, and yellow with no visible particles.
-  Vials are sealed with a stopper and aluminium overseal with flip-off cap.
+  Vials are sealed with a stopper and aluminum overseal with flip-off cap.
 - 2 disposable syringes, 2 withdrawal needles (18-gauge, 1.5 inch; may be supplied with or without a safety shield), and 2 injection safety needles for subcutaneous injection (22-gauge, ½ inch).
 
 The vial stoppers are not made with natural rubber latex.

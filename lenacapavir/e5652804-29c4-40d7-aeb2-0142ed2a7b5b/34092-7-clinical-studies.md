@@ -23,7 +23,7 @@ The mean baseline CD4+ cell count was 161 cells/mm3 (range: 6 to 827).
 75% of participants had CD4+ cell counts below 200 cells/mm3.
 The mean number of years since participants first started HIV treatment was 24 years (range: 7 to 33); the mean number of antiretroviral agents in failing regimens at baseline was 4 (range: 1 to 7).
 The percentage of participants in the randomized cohort with known resistance to at least 2 agents from the NRTI, NNRTI, PI and INSTI classes was 97%, 94%, 78% and 75%, respectively.
-In cohort 1, 53% of participants had no fully active agents, 31% had 1 fully active agent, and 17% had 2 or more fully active agents within their initial failing regimen, including 6% of participants were who were receiving fostemsavir, which was an investigational agent at the start of the CAPELLA trial.
+In cohort 1, 53% of participants had no fully active agents, 31% had 1 fully active agent, and 17% had 2 or more fully active agents within their initial failing regimen, including 6% of participants who were receiving fostemsavir, which was an investigational agent at the start of the CAPELLA trial.
 
 Participants in cohort 2 initiated SUNLENCA and an OBR on Day 1.
 
@@ -93,7 +93,7 @@ Table 15 Virologic Outcomes (HIV-1 RNA < 50 copies/mL) by Baseline Covariates at
 | With DTG, without DRV | 83% (5/6) | 83% (5/6) |
 | Without DTG, with DRV | 78% (7/9) | 89% (8/9) |
 | Without DTG or DRV | 78% (7/9) | 78% (7/9) |
-| ARV = antiretroviral; DRV=darunavir; DTG=dolutegravir; INSTI = integrase strand-transfer inhibitor; OBR = optimized background regimen; |  |  |
+| ARV = antiretroviral; DRV=darunavir; DTG=dolutegravir; INSTI = integrase strand-transfer inhibitor; OBR = optimized background regimen |  |  |
 
 In cohort 1, at Weeks 26 and 52, the mean change from baseline in CD4+ cell count was 81 cells/mm3 (range: -101 to 522) and 82 cells/mm3 (range: -194 to 467), respectively.
 

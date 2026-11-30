@@ -66,7 +66,7 @@ For PK parameter estimates of SUNLENCA tablets following oral administration as 
 
 Specific Populations
 
-There were no clinically significant differences in the pharmacokinetics of lenacapavir based on age (18 to 78 years), sex, ethnicity (hispanic or non-hispanic), race (white, black, asian or other), body weight (41.4 to 164 kg), severe renal impairment (creatinine clearance of 15 to less than 30 mL per minute, estimated by Cockroft-Gault method), or moderate hepatic impairment (Child-Pugh Class B). The effect of end-stage renal disease (including dialysis), or severe hepatic impairment (Child-Pugh Class C), on the pharmacokinetics of lenacapavir is unknown.
+There were no clinically significant differences in the pharmacokinetics of lenacapavir based on age (18 to 78 years), sex, ethnicity (Hispanic or non-Hispanic), race (White, Black, Asian or other), body weight (41.4 to 164 kg), severe renal impairment (creatinine clearance of 15 to less than 30 mL per minute, estimated by Cockroft-Gault method), or moderate hepatic impairment (Child-Pugh Class B). The effect of end-stage renal disease (including dialysis), or severe hepatic impairment (Child-Pugh Class C), on the pharmacokinetics of lenacapavir is unknown.
 As lenacapavir is greater than 98.5% protein bound, dialysis is not expected to alter exposures of lenacapavir [see Use in Specific Populations (8.6)].
 
 Pregnancy
