@@ -5,7 +5,11 @@
   "inn": "lithium",
   "labeler": "Glenmark Pharmaceuticals Inc., USA",
   "package_ndcs": [
-    "68462-223-01"
+    "68462-223-01",
+    "68462-223-15",
+    "68462-223-30",
+    "68462-223-60",
+    "68462-223-90"
   ],
   "products": [
     {

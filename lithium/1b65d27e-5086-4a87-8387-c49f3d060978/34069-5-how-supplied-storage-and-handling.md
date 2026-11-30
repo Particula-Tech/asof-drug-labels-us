@@ -2,7 +2,12 @@
 
 Lithium Carbonate Extended-Release Tablets, USP 300 mg, are supplied as light pink to pink colored circular, biconvex, coated tablets debossed with ‘223’ on one side and plain on the other side.
 
-- Bottle of 100 with child-resistant closure NDC 68462-223-01
+1. Bottles of 15 tablets with child-resistant closure NDC 68462-223-15
+2. Bottles of 30 tablets with child-resistant closure NDC 68462-223-30
+3. Bottles of 60 tablets with child-resistant closure NDC 68462-223-60
+4. Bottles of 90 tablets with child-resistant closure NDC 68462-223-90
+
+Bottles of 100 tablets with child-resistant closure NDC 68462-223-01
 
 ## Storage Conditions
 
@@ -22,4 +27,4 @@ Questions?
 
 www.glenmarkpharma-us.com
 
-August 2025
+November 2026
