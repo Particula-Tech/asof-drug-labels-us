@@ -38,9 +38,6 @@ When appropriate, counsel pregnant women and women of childbearing potential abo
 
 Advise women of childbearing potential who are not planning a pregnancy to use effective contraception while using topiramate tablets, keeping in mind that there is a potential for decreased contraceptive efficacy when using estrogen-containing or progestin-only contraceptives with topiramate [see Drug Interactions (7.4)].
 
-Encourage pregnant women using topiramate tablets, to enroll in the North American Antiepileptic Drug (NAAED) Pregnancy Registry.
-The registry is collecting information about the safety of antiepileptic drugs during pregnancy [see Use in Specific Populations (8.1)].
-
 Decrease in Bone Mineral Density
 
 Inform the patient or caregiver that long-term treatment with topiramate tablets can decrease bone formation and increase bone resorption in children [see Warnings and Precautions (5.9)].
@@ -87,4 +84,4 @@ Distributed by: Aurobindo Pharma USA, Inc. 279 Princeton-Hightstown Road East Wi
 
 Manufactured by: Aurobindo Pharma Limited Hyderabad-500 032, India
 
-Revised: 03/2026
+Revised: 09/2026
