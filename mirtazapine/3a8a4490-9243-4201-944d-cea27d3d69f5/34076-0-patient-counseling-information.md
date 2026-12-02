@@ -46,7 +46,6 @@ Advise patients to notify their healthcare provider if they develop an allergic 
 Pregnancy
 
 - Advise patients to notify their physician if they become pregnant or intend to become pregnant during mirtazapine orally disintegrating tablets therapy.
-- Advise patients that there is a pregnancy exposure registry that monitors pregnancy outcomes in women exposed to mirtazapine orally disintegrating tablets during pregnancy [see Use in Specific Populations (8.1)].
 
 Lactation
 
@@ -63,4 +62,4 @@ Patients with Phenylketonuria
 
 Inform patients with phenylketonuria that mirtazapine orally disintegrating tablets contain phenylalanine [see Warnings and Precautions (5.16)].
 
-Distributed by: Aurobindo Pharma USA, Inc. 279 Princeton-Hightstown Road East Windsor, NJ 08520 Manufactured by: Aurobindo Pharma Limited Hyderabad-500 032, India Revised: 06/2025
+Distributed by: Aurobindo Pharma USA, Inc. 279 Princeton-Hightstown Road East Windsor, NJ 08520 Manufactured by: Aurobindo Pharma Limited Hyderabad-500 032, India Revised: 09/2026
