@@ -15,19 +15,9 @@ Keep container tightly closed.
 Protect from moisture.
 Dispense in a tight container as per USP, if product package is subdivided.
 
-Distributed by:
+Distributed by: Oceanside Pharmaceuticals, a division of Bausch Health US, LLC Bridgewater, NJ 08807 USA
 
-Oceanside Pharmaceuticals, a division of
-
-Bausch Health US, LLC
-
-Bridgewater, NJ 08807 USA
-
-Manufactured by:
-
-Bausch Health Companies Inc.
-
-Steinbach, MB R5G 1Z7, Canada
+Manufactured by: Bausch Health Companies Inc. Steinbach, MB R5G 1Z7, Canada
 
 © 2020 Bausch Health Companies Inc. or its affiliates
 

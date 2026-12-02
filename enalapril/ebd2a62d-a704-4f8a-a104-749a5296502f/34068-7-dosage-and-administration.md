@@ -28,7 +28,7 @@ The dosage may be titrated upward until blood pressure is controlled or to a max
 | Mild Impairment | ≤80 >30 mL/min | 5 mg |
 | Moderate to Severe Impairment | ≤30 mL/min | 2.5 mg |
 | Dialysis Patients¹ |  | 2.5 mg on dialysis days² |
-| *SeeWARNINGS, Anaphylactoid Reactions During Membrane Exposure.²Dosage on nondialysis days should be adjusted depending on the blood pressure response. |  |  |
+| *See WARNINGS, Anaphylactoid Reactions During Membrane Exposure.²Dosage on nondialysis days should be adjusted depending on the blood pressure response. |  |  |
 
 Heart Failure
 
