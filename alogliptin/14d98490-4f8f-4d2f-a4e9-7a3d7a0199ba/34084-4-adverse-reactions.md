@@ -122,19 +122,19 @@ Because these reactions are reported voluntarily from a population of uncertain 
 
 Alogliptin
 
-Gastrointestinal Disorders: acute pancreatitis, diarrhea, constipation, nausea, ileus
+Gastrointestinal: acute pancreatitis, diarrhea, constipation, nausea, ileus, vomiting
 
-Hepatobiliary Disorders: fulminant hepatic failure
+Hepatobiliary: fulminant hepatic failure
 
-Immune System Disorders: hypersensitivity reactions including anaphylaxis
+Immune System: hypersensitivity reactions including anaphylaxis, angioedema
 
 Investigations: hepatic enzyme elevations
 
-Musculoskeletal and Connective Tissue Disorders: severe and disabling arthralgia, rhabdomyolysis
+Musculoskeletal and Connective Tissue: severe and disabling arthralgia, rhabdomyolysis
 
-Renal and Urinary Disorders: tubulointerstitial nephritis
+Renal and Urinary: tubulointerstitial nephritis
 
-Skin and Subcutaneous Tissue Disorders: angioedema, rash, urticaria and severe cutaneous adverse reactions including Stevens-Johnson syndrome, bullous pemphigoid
+Skin and Subcutaneous Tissue: rash, urticaria and severe cutaneous adverse reactions including Stevens-Johnson syndrome, bullous pemphigoid
 
 Metformin
 

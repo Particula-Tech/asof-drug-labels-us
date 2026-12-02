@@ -27,4 +27,4 @@
 | What are the ingredients in alogliptin with metformin hydrochloride tablets? Active ingredients: alogliptin and metformin hydrochloride Inactive ingredients: crospovidone, magnesium stearate, mannitol, microcrystalline cellulose, and povidone; the tablets are film-coated with ferric oxide yellow, hypromellose 2910, talc, and titanium dioxide. |  |  |  |  |  |
 | Manufactured for Padagis®, Minneapolis, MN 55427 • www.padagis.com |  |  |  |  |  |
 | and PADAGIS are registered trademarks of Padagis US LLC. |  |  |  |  |  |
-|  | This Medication Guide has been approved by the U.S. Food and Drug Administration. |  |  | ALK334 R11 | August 2026 |
+|  | This Medication Guide has been approved by the U.S. Food and Drug Administration. |  |  | ALK334 R12 | November 2026 |
