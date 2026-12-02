@@ -6,5 +6,5 @@ Following multiple applications of CLINDAGEL less than 0.04% of the total dose w
 
 Microbiology: Although clindamycin phosphate is inactive invitro, rapid invitro hydrolysis converts this compound to clindamycin, which has antibacterial activity.
 Clindamycin inhibits bacteria protein synthesis at the ribosomal level by binding to the 50S ribosomal subunit and affecting the process of peptide chain initiation.
-In vitro studies indicated that clindamycin inhibited all tested Propionibacteriumacnes cultures at a minimum inhibitory concentration (MIC) of 0.4 mcg/mL.
+In vitro studies indicated that clindamycin inhibited all tested Propionibacterium acnes cultures at a minimum inhibitory concentration (MIC) of 0.4 mcg/mL.
 Cross-resistance has been demonstrated between clindamycin and erythromycin.
