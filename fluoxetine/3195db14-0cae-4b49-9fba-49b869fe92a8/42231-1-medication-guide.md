@@ -164,7 +164,6 @@ Get medical help right away if you have any of these symptoms:
 
 - high fever
 - uncontrolled muscle spasms
-
 - stiff muscles
 - rapid changes in heart rate or blood pressure
 - confusion
@@ -200,8 +199,6 @@ Before starting fluoxetine oral solution, tell your healthcare provider if you:
 - are pregnant or plan to become pregnant.
   Taking fluoxetine oral solution late in pregnancy may lead to an increased risk of certain problems in your newborn.
   Talk to your healthcare provider about the benefits and risks of treating depression during pregnancy.
-  - If you become pregnant while taking fluoxetine oral solution, talk to your healthcare provider about registering with the National Pregnancy Registry for Antidepressants.
-    You can register by calling 1-844-405-6185 or go to https://womensmentalhealth.org/clinical-and-research-programs/pregnancyregistry/antidepressants/.
 - are breast-feeding or plan to breast-feed.
   Fluoxetine may pass into your breast milk.
   Talk to your healthcare provider about the best way to feed your baby if taking fluoxetine oral solution.
@@ -276,7 +273,6 @@ For more information, ask your healthcare provider or pharmacist.
 
 CALL YOUR DOCTOR FOR MEDICAL ADVICE ABOUT SIDE EFFECTS.
 YOU MAY REPORT SIDE EFFECTS TO THE FDA AT 1-800-FDA-1088.
-
 How should I store fluoxetine oral solution?
 
 - Store fluoxetine oral solution at 20° to 25°C (68° to 77°F); excursions permitted to 15° to 30°C (59° to 86°F) [see USP Controlled Room Temperature].
@@ -284,38 +280,20 @@ How should I store fluoxetine oral solution?
 - Keep fluoxetine oral solution bottle closed tightly.
 
 Keep fluoxetine oral solution and all medicines out of the reach of children.
-
-General information about fluoxetine oral solution
-
-Medicines are sometimes prescribed for purposes other than those listed in a Medication Guide.
+General information about fluoxetine oral solution Medicines are sometimes prescribed for purposes other than those listed in a Medication Guide.
 Do not use fluoxetine oral solution for a condition for which it was not prescribed.
 Do not give fluoxetine oral solution to other people, even if they have the same condition.
 It may harm them.
-
 This Medication Guide summarizes the most important information about fluoxetine oral solution.
 If you would like more information, talk with your healthcare provider.
 You may ask your healthcare provider or pharmacist for information about fluoxetine oral solution that is written for healthcare professionals.
-
 For more information about fluoxetine oral solution, call Aurobindo Pharma USA, Inc. at 1-866-850-2876.
-
 What are the ingredients in fluoxetine oral solution?
 
-Active ingredient: fluoxetine hydrochloride
-
-Inactive ingredients in oral solution: alcohol 0.23%, sucrose, glycerin, benzoic acid, natural peppermint flavor, and purified water
-
-This Medication Guide has been approved by the U.S. Food and Drug Administration.
-
+Active ingredient: fluoxetine hydrochloride Inactive ingredients in oral solution: alcohol 0.23%, sucrose, glycerin, benzoic acid, natural peppermint flavor, and purified water This Medication Guide has been approved by the U.S. Food and Drug Administration.
 Symbyax® and Sarafem® are registered trademarks of Eli Lilly and Company.
 
 Mellaril® is a registered trademark of Novartis AG Corporation.
-
 Orap® is a registered trademark of Teva Pharmaceuticals USA.
-
 Coumadin® is a registered trademark of Bristol Myers Squibb.
-
-Jantoven® is a registered trademark of Upsher-Smith Laboratories Inc.
-
-Dispense with Medication Guide available at: www.aurobindousa.com/medication-guides
-
-Distributed by: Aurobindo Pharma USA, Inc. 279 Princeton-Hightstown Road East Windsor, NJ 08520 Manufactured by: Aurobindo Pharma Limited Hyderabad-500 032, India Revised: 08/2023
+Jantoven® is a registered trademark of Upsher-Smith Laboratories Inc. Distributed by: Aurobindo Pharma USA, Inc. 279 Princeton-Hightstown Road East Windsor, NJ 08520 Manufactured by: Aurobindo Pharma Limited Hyderabad-500 032, India Revised: 09/2026

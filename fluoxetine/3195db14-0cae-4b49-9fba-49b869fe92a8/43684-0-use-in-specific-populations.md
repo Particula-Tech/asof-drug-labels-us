@@ -2,12 +2,9 @@
 
 ## 8.1 Pregnancy
 
-Pregnancy Exposure Registry
+Risk Summary
 
-There is a pregnancy exposure registry that monitors pregnancy outcomes in women exposed to antidepressants during pregnancy.
-Healthcare providers are encouraged to register patients by calling the National Pregnancy Registry for Antidepressants at 1-844-405-6185 or visiting online at https://womensmentalhealth.org/clinical-and-research­programs/pregnancyregistry/antidepressants/.
-
-Risk Summary Based on data from published observational studies, exposure to SSRIs, particularly in the month before delivery, has been associated with a less than 2-fold increase in the risk of postpartum hemorrhage [see Warnings and Precautions (5.7) and Clinical Considerations].
+Based on data from published observational studies, exposure to SSRIs, particularly in the month before delivery, has been associated with a less than 2-fold increase in the risk of postpartum hemorrhage [see Warnings and Precautions (5.7) and Clinical Considerations].
 Available data from published epidemiologic studies and postmarketing reports over several decades have not established an increased risk of major birth defects or miscarriage.
 Some studies have reported an increased incidence of cardiovascular malformations; however, these studies results do not establish a causal relationship (see Data).
 There are risks associated with untreated depression in pregnancy and risks of persistent pulmonary hypertension of the newborn (PPHN) (see Data) and poor neonatal adaptation with exposure to selective serotonin reuptake inhibitors (SSRIs), including fluoxetine, during pregnancy (see Clinical Considerations).
