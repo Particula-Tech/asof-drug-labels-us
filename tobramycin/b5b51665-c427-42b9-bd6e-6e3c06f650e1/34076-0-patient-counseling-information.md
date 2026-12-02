@@ -78,7 +78,7 @@ Woodstock, Illinois 60098
 
 Printed in USA
 
-CTB-013-1022-02-SPL
+CTB-013-1022-02-SPL-1
 
 FDA-Approved Patient Labeling
 
