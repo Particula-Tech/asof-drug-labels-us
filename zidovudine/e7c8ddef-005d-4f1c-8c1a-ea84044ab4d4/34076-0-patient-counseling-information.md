@@ -47,10 +47,6 @@ Pregnancy
 
 Inform pregnant women considering the use of zidovudine tablets during pregnancy for prevention of HIV-1 transmission to their infants that transmission may still occur in some cases despite therapy.
 
-Pregnancy Registry
-
-Advise patients that there is a pregnancy exposure registry that monitors pregnancy outcomes in women exposed to zidovudine tablets during pregnancy [see Use in Specific Populations (8.1)].
-
 Lactation
 
 Instruct women with HIV-1 infection not to breastfeed because HIV-1 can be passed to the baby in the breast milk [see Use in Specific Populations (8.2)].
@@ -62,4 +58,4 @@ EPIVIR is registered trademarks of the ViiV Healthcare group of companies.
 
 Distributed by: Aurobindo Pharma USA, Inc. 279 Princeton-Hightstown Road East Windsor, NJ 08520
 
-Manufactured by: Aurobindo Pharma Limited Hyderabad–500 032, India Revised: 10/2021
+Manufactured by: Aurobindo Pharma Limited Hyderabad–500 032, India Revised: 09/2026
