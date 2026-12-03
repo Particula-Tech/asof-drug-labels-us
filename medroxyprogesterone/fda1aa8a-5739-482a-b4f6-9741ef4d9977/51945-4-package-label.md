@@ -6,7 +6,7 @@ NDC 0548-5400-00 Stock No. 5400
 
 MedroxyPROGESTERone ACETATE INJECTABLE SUSPENSION, USP
 
-150 mg (150 mg/mL)
+150 mg/mL
 
 Rx Only
 
@@ -19,6 +19,10 @@ When necessary, pH was adjusted with sodium hydroxide and/or hydrochloric acid.
 Usual Dosage: See package insert for complete product information.
 Store at 20°-25°C (68°-77°F), [See USP Controlled Room Temperature].
 Shake vigorously immediately before use.
+
+AMPHASTAR PHARMACEUTICALS, INC. Rancho Cucamonga, CA 91730, U.S.A.
+
+5654006H/2-24
 
 # 25-Pack Carton - Stock No. 5401
 
@@ -42,8 +46,12 @@ NDC 0548-5701-00
 
 MedroxyPROGESTERone ACETATE INJECTABLE SUSPENSION, USP
 
-150 mg (150 mg/mL) 1 mL Prefilled Syringe
+150 mg/mL 1 mL Prefilled Syringe
 
 Rx Only
 
 For Intramuscular Use Only Single Use Syringe
+
+AMPHASTAR PHARMACEUTICALS, INC. Rancho Cucamonga, CA 91730, U.S.A. Made in U.S.A.
+
+Stock No. 5701 5657016J/2-24
