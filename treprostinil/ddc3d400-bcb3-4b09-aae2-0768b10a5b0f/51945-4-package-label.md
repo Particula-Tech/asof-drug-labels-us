@@ -34,7 +34,9 @@ Institutional Kit
 
 FOR ORAL INHALATION ONLY KIT CONTAINS:
 
-16 cartridges, each containing 16 mcg per cartridge + 2 Inhalers
+16 cartridges, each containing 16 mcg per cartridge
+
++ 2 Inhalers
 
 This INSTITUTIONAL KIT is NOT intended for initial titration.
 
@@ -90,7 +92,9 @@ Institutional Kit
 
 FOR ORAL INHALATION ONLY KIT CONTAINS:
 
-16 cartridges, each containing 32 mcg per cartridge + 2 Inhalers
+16 cartridges, each containing 32 mcg per cartridge
+
++ 2 Inhalers
 
 This INSTITUTIONAL KIT is NOT intended for initial titration.
 
@@ -146,7 +150,9 @@ Institutional Kit
 
 FOR ORAL INHALATION ONLY KIT CONTAINS:
 
-16 cartridges, each containing 48 mcg per cartridge + 2 Inhalers
+16 cartridges, each containing 48 mcg per cartridge
+
++ 2 Inhalers
 
 This INSTITUTIONAL KIT is NOT intended for initial titration.
 
@@ -202,7 +208,9 @@ Institutional Kit
 
 FOR ORAL INHALATION ONLY KIT CONTAINS:
 
-16 cartridges, each containing 64 mcg per cartridge + 2 Inhalers
+16 cartridges, each containing 64 mcg per cartridge
+
++ 2 Inhalers
 
 This INSTITUTIONAL KIT is NOT intended for initial titration.
 
@@ -258,7 +266,9 @@ Institutional Kit
 
 FOR ORAL INHALATION ONLY KIT CONTAINS:
 
-16 cartridges, each containing 80 mcg per cartridge + 2 Inhalers
+16 cartridges, each containing 80 mcg per cartridge
+
++ 2 Inhalers
 
 This INSTITUTIONAL KIT is NOT intended for initial titration.
 
@@ -268,32 +278,6 @@ TYVASO DPI® (treprostinil) INHALATION POWDER
 
 BLISTER STORAGE Unopened Blister Cards/Strips: Store refrigerated at 2°C to 8°C (36°F to 46°F).
 Discard unopened blister strips stored at room temperature after 8 weeks.
-
-Opened Blister Strips: Store at 20°C to 25°C (68°F to 77°F) with excursions permitted to 15°C to 30°C (59°F to 86°F) [See USP Controlled Room Temperature].
-Discard opened blister strips holding unused cartridges 3 days after opening.
-
-INHALER STORAGE Store at 2°C to 25°C (36°F to 77°F) excursions permitted.
-May be stored refrigerated, but must be at room temperature before use.
-
-The inhaler can be used for up to 7 days from the date of first use.
-After 7 days of use, discard the used inhaler and replace with a new inhaler.
-
-# PRINCIPAL DISPLAY PANEL - 16 mcg 32 mcg Titration Kit
-
-NDC 66302-600-02 Rx ONLY
-
-Titration Kit
-
-FOR ORAL INHALATION ONLY KIT CONTAINS:
-
-112 cartridges, each containing 16 mcg per cartridge 84 cartridges, each containing 32 mcg per cartridge + 5 Inhalers
-
-TYVASO DPI™ (treprostinil) INHALATION POWDER
-
-16 mcg per cartridge 32 mcg per cartridge
-
-BLISTER STORAGE Unopened Blister Cards/Strips: Store refrigerated at 2°C to 8°C (36°F to 46°F).
-Discard unopened blister strips stored at room temperature after 5 weeks.
 
 Opened Blister Strips: Store at 20°C to 25°C (68°F to 77°F) with excursions permitted to 15°C to 30°C (59°F to 86°F) [See USP Controlled Room Temperature].
 Discard opened blister strips holding unused cartridges 3 days after opening.
@@ -544,6 +528,32 @@ TYVASO DPI® (treprostinil) INHALATION POWDER
 
 BLISTER STORAGE Unopened Blister Cards/Strips: Store refrigerated at 2°C to 8°C (36°F to 46°F).
 Discard unopened blister strips stored at room temperature after 8 weeks.
+
+Opened Blister Strips: Store at 20°C to 25°C (68°F to 77°F) with excursions permitted to 15°C to 30°C (59°F to 86°F) [See USP Controlled Room Temperature].
+Discard opened blister strips holding unused cartridges 3 days after opening.
+
+INHALER STORAGE Store at 2°C to 25°C (36°F to 77°F) excursions permitted.
+May be stored refrigerated, but must be at room temperature before use.
+
+The inhaler can be used for up to 7 days from the date of first use.
+After 7 days of use, discard the used inhaler and replace with a new inhaler.
+
+# PRINCIPAL DISPLAY PANEL - 16 mcg 32 mcg Titration Kit
+
+NDC 66302-600-02 Rx ONLY
+
+Titration Kit
+
+FOR ORAL INHALATION ONLY KIT CONTAINS:
+
+112 cartridges, each containing 16 mcg per cartridge 84 cartridges, each containing 32 mcg per cartridge + 5 Inhalers
+
+TYVASO DPI™ (treprostinil) INHALATION POWDER
+
+16 mcg per cartridge 32 mcg per cartridge
+
+BLISTER STORAGE Unopened Blister Cards/Strips: Store refrigerated at 2°C to 8°C (36°F to 46°F).
+Discard unopened blister strips stored at room temperature after 5 weeks.
 
 Opened Blister Strips: Store at 20°C to 25°C (68°F to 77°F) with excursions permitted to 15°C to 30°C (59°F to 86°F) [See USP Controlled Room Temperature].
 Discard opened blister strips holding unused cartridges 3 days after opening.
