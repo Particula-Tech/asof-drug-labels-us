@@ -9,12 +9,10 @@ Pregnancy Inform patients that rizatriptan benzoate tablets should not be used d
 Lactation Advise patients to notify their healthcare provider if they are breastfeeding or plan to breastfeed [see Use in Specific Populations (8.2)].
 Ability to Perform Complex Tasks Since migraines or treatment with rizatriptan benzoate tablets may cause somnolence and dizziness, instruct patients to evaluate their ability to perform complex tasks during migraine attacks and after administration of rizatriptan benzoate tablets, USP.
 Medication Overuse Headache Inform patients that use of acute migraine drugs for 10 or more days per month may lead to an exacerbation of headache, and encourage patients to record headache frequency and drug use (e.g., by keeping a headache diary) [see Warnings and Precautions (5.6)].
-Manufactured by: Alkem Laboratories Ltd., INDIA.
-Distributed by: Ascend Laboratories, LLC
+Manufactured by: Alkem Laboratories Ltd., Mumbai - 400 013, INDIA.
+Distributed by: Ascend Laboratories, LLC Bedminster, NJ 07921
 
-Parsippany, NJ 07054
-
-Revised: November, 2021
+Revised: March 2026
 
 Patient Information
 
@@ -26,10 +24,10 @@ What is rizatriptan benzoate, USP ?
 Rizatriptan benzoate tablets, USP is a prescription medicine that belongs to a class of medicines called Triptans.
 Rizatriptan benzoate tablets is available as a traditional tablet and as an orally disintegrating tablet.
 Rizatriptan benzoate tablet are used to treat migraine attacks with or without aura in adults and in children 6 to 17 years of age.
-Rizatriptan benzoate tablets is not to be used to prevent migraine attacks.
-Rizatriptan benzoate tablets is not for the treatment of hemiplegic or basilar migraines.
-It is not known if rizatriptan benzoate tablets is safe and effective for the treatment of cluster headaches.
-It is not known if taking more than 1 dose of rizatriptan benzoate tablet in 24 hours is safe and effective in children 6 to 17 years of age.
+Rizatriptan benzoatetablets is not to be used to prevent migraine attacks.
+Rizatriptan benzoatetablets is not for the treatment of hemiplegic or basilar migraines.
+It is not known if rizatriptan benzoatetablets is safe and effective for the treatment of cluster headaches.
+It is not known if taking more than 1 dose of rizatriptan benzoate tabletin 24 hours is safe and effective in children 6 to 17 years of age.
 It is not known if rizatriptan benzoate tablet is safe and effective in children under 6 years of age.
 Who should not take rizatriptan benzoate tablets?
 Do not take rizatriptan benzoate tablets if you:
@@ -47,7 +45,7 @@ Do not take rizatriptan benzoate tablets if you:
 
 Talk to your doctor before taking this medicine if you have any of the conditions listed above or if you are not sure if you take any of these medicines.
 What should I tell my doctor before taking rizatriptan benzoate tablets?
-Before you take rizatriptan benzoate tablets, tell your doctor if you:
+Before you take rizatriptan benzoate tablets,tell your doctor if you:
 
 - have or have had heart problems, high blood pressure, chest pain, or shortness of breath
 - have any risk factors for heart problems or blood vessel problems such as:
@@ -65,7 +63,7 @@ Before you take rizatriptan benzoate tablets, tell your doctor if you:
   It is not known if rizatriptan benzoate tablets will harm your unborn baby.
   If you become pregnant while taking rizatriptan benzoate tablets, talk to your healthcare provider.
 - are breastfeeding or plan to breastfeed.
-  It is not known if rizatriptan benzoate passes into your breast milk.
+  It is not known if rizatriptan benzoatepasses into your breast milk.
   Talk to your doctor about the best way to feed your baby if you take rizatriptan benzoate tablets.
 
 Tell your doctor about all the medicines you take, including prescription and nonprescription medicines, vitamins, and herbal supplements.
@@ -86,7 +84,7 @@ How should I take rizatriptan benzoate tablets?
 - If your headache comes back after your first rizatriptan benzoate tablets dose:
   - For adults: a second dose may be taken 2 hours after the first dose.
     Do not take more than 30 mg of rizatriptan benzoate tablets in a 24-hour period (for example, do not take more than 3 10-mg tablets in a 24-hour period).
-  - For children 6 to 17 years of age: It is not known if taking more than 1 dose of rizatriptan benzoate tablets in 24 hours is safe and effective.
+  - For children 6 to 17 years of age: It is not known if taking more than 1 dose of rizatriptan benzoatetablets in 24 hours is safe and effective.
     Talk to your doctor about what to do if your headache does not go away or comes back.
 - If you take too much rizatriptan benzoate tablets, call your doctor or go to the nearest hospital emergency room right away.
 
@@ -168,9 +166,7 @@ Active ingredient in rizatriptan benzoate tablets: rizatriptan benzoate.
 Inactive ingredients in rizatriptan benzoate tablets: lactose monohydrate, microcrystalline cellulose, pregelatinized starch (maize), and magnesium stearate.
 The brands listed are the trademarks of their respective owners.
 This Patient Information has been approved by the U.S. Food and Drug Administration.
-Manufactured by: Alkem Laboratories Ltd., INDIA.
-Distributed by: Ascend Laboratories, LLC
+Manufactured by: Alkem Laboratories Ltd., Mumbai - 400 013, INDIA.
+Distributed by: Ascend Laboratories, LLC Bedminster, NJ 07921
 
-Parsippany, NJ 07054
-
-Revised: November, 2021 PT 2719-05
+Revised: March 2026 PT 2719-06
