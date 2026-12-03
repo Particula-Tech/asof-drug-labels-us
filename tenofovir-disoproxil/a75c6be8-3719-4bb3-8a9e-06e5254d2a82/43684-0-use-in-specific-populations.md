@@ -2,9 +2,6 @@
 
 ## 8.1 Pregnancy
 
-Pregnancy Exposure Registry There is a pregnancy exposure registry that monitors pregnancy outcomes in women exposed to tenofovir disoproxil fumarate during pregnancy.
-Healthcare providers are encouraged to register patients by calling the Antiretroviral Pregnancy Registry (APR) at 1-800-258-4263.
-
 Risk Summary
 
 Available data from the APR show no increase in the overall risk of major birth defects with first trimester exposure for tenofovir disoproxil fumarate (TDF) (2.1%) compared with the background rate for major birth defects of 2.7% in a U.S. reference population of the Metropolitan Atlanta Congenital Defects Program (MACDP) (see Data).

@@ -1,8 +1,10 @@
 # Patient Information
 
-Tenofovir Disoproxil Fumarate Tablets
+Tenofovir Disoproxil Fumarate
 
-(ten OF oh vir DYE soe PROX il FUE ma rate)
+(ten of′ oh vir dye″ soe prox′ il fue′ ma rate)
+
+Tablets
 
 Read this Patient Information before you start taking tenofovir disoproxil fumarate tablets and each time you get a refill.
 There may be new information.
@@ -16,11 +18,11 @@ Tenofovir disoproxil fumarate tablets can cause serious side effects, including:
   Your healthcare provider will test you for HBV and HIV before starting treatment with tenofovir disoproxil fumarate tablets.
   If you have HBV infection and take tenofovir disoproxil fumarate tablets your HBV may get worse (flare-up) if you stop taking tenofovir disoproxil fumarate tablets.
   A “flare-up” is when your HBV infection suddenly returns in a worse way than before.
-- Do not run out of tenofovir disoproxil fumarate tablets.
-  Refill your prescription or talk to your healthcare provider before your tenofovir disoproxil fumarate tablets are all gone.
-- Do not stop taking tenofovir disoproxil fumarate tablets without first talking to your healthcare provider.
-- If you stop taking tenofovir disoproxil fumarate tablets, your healthcare provider will need to check your health often and do blood tests regularly to check your HBV infection.
-  Tell your healthcare provider about any new or unusual symptoms you may have after you stop taking tenofovir disoproxil fumarate tablets.
+  - Do not run out of tenofovir disoproxil fumarate tablets.
+    Refill your prescription or talk to your healthcare provider before your tenofovir disoproxil fumarate tablets are all gone.
+  - Do not stop taking tenofovir disoproxil fumarate tablets without first talking to your healthcare provider.
+  - If you stop taking tenofovir disoproxil fumarate tablets, your healthcare provider will need to check your health often and do blood tests regularly to check your HBV infection.
+    Tell your healthcare provider about any new or unusual symptoms you may have after you stop taking tenofovir disoproxil fumarate tablets.
 
 For more information about side effects, see “What are the possible side effects of tenofovir disoproxil fumarate tablets?”
 
@@ -43,12 +45,6 @@ Before you take tenofovir disoproxil fumarate tablets, tell your healthcare prov
 - have HIV infection
 - are pregnant or plan to become pregnant.
   Tell your healthcare provider if you become pregnant during treatment with tenofovir disoproxil fumarate tablets.
-
-Pregnancy Registry.
-There is a pregnancy registry for women who take tenofovir disoproxil fumarate tablets during pregnancy.
-The purpose of this registry is to collect information about the health of you and your baby.
-Talk to your healthcare provider about how you can take part in this registry.
-
 - are breastfeeding or plan to breastfeed.
   Tenofovir disoproxil fumarate can pass to your baby in your breast milk.
   - Do not breastfeed if you have HIV-1 because of the risk of passing HIV-1 to your baby.
@@ -161,4 +157,4 @@ All brands listed are the trademarks of their respective owners and are not trad
 
 This Patient Information has been approved by the U.S. Food and Drug Administration.
 
-Distributed by: Aurobindo Pharma USA, Inc. 279 Princeton-Hightstown Road East Windsor, NJ 08520 Manufactured by: Aurobindo Pharma Limited Hyderabad-500 032, India Revised: 06/2022
+Distributed by: Aurobindo Pharma USA, Inc. 279 Princeton-Hightstown Road East Windsor, NJ 08520 Manufactured by: Aurobindo Pharma Limited Hyderabad-500 032, India Revised: 09/2026

@@ -2,9 +2,7 @@
 
 Advise the patient to read the FDA-approved patient labeling (Patient Information).
 
-Severe Acute Exacerbation of Hepatitis B in Patients Infected with HBV
-
-Inform patients that severe acute exacerbations of hepatitis B have been reported in patients infected with hepatitis B virus (HBV) and have discontinued tenofovir disoproxil fumarate tablets.
+Severe Acute Exacerbation of Hepatitis B in Patients Infected with HBV Inform patients that severe acute exacerbations of hepatitis B have been reported in patients infected with hepatitis B virus (HBV) and have discontinued tenofovir disoproxil fumarate tablets.
 Advise patients not to discontinue tenofovir disoproxil fumarate tablets without first informing their healthcare provider.
 All patients should be tested for HBV infection before or when starting tenofovir disoproxil fumarate and those who are infected with HBV need close medical follow-up for several months after stopping tenofovir disoproxil fumarate tablets to monitor for exacerbations of hepatitis [see Warnings and Precautions (5.1)].
 
@@ -37,10 +35,6 @@ Advise patients that tenofovir disoproxil fumarate may interact with many drugs;
 Dosing Recommendations
 
 Inform patients that it is important to take tenofovir disoproxil fumarate tablets on a regular dosing schedule with or without food and to avoid missing doses as it can result in development of resistance [see Dosage and Administration (2)].
-
-Pregnancy Registry
-
-Inform patients that there is an antiretroviral pregnancy registry to monitor fetal outcomes of pregnant women exposed to tenofovir disoproxil fumarate [see Use in Specific Populations (8.1)].
 
 Lactation
 

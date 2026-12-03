@@ -266,11 +266,11 @@ Table 11 Change in Bone Mineral Density from Baseline in Pediatric Subjects 2 Ye
 | Lumbar spine | 6% | 4% | 18% | 7% |
 | Total body | 0% | 2% | 7% | 0% |
 | Baseline BMD Z-score (mean) |  |  |  |  |
-| Lumbar spine | − 0.43 | − 0.28 | +0.02 | - 0.29 |
-| Total body | − 0.20 | − 0.26 | +0.11 | - 0.05 |
+| Lumbar spine | −0.43 | −0.28 | +0.02 | -0.29 |
+| Total body | −0.20 | −0.26 | +0.11 | -0.05 |
 | Mean change in BMD Z-score |  |  |  |  |
-| Lumbar spine | - 0.05 | + 0.07 | - 0.12 | + 0.14 |
-| Total body | - 0.15 | + 0.06 | - 0.18 | + 0.22 |
+| Lumbar spine | -0.05 | +0.07 | -0.12 | +0.14 |
+| Total body | -0.15 | +0.06 | -0.18 | +0.22 |
 
 The effects of tenofovir disoproxil fumarate-associated changes in BMD and biochemical markers on long-term bone health and future fracture risk in pediatric patients 2 years and older are unknown.
 The long-term effect of lower spine and total body BMD on skeletal growth in pediatric patients 2 years and older, and in particular, the effects of long-duration exposure in younger children is unknown [see Warnings and Precautions (5.5)].
