@@ -2,8 +2,6 @@
 
 ## 8.1 Pregnancy
 
-Pregnancy Exposure Registry There is a pregnancy exposure registry that monitors pregnancy outcomes in women exposed to antidepressants during pregnancy.
-Healthcare providers are encouraged to advise patients to register by calling the National Pregnancy Registry for Antidepressants at 1-844-405-6185 or visiting online at https://womensmentalhealth.org/research/pregnancyregistry/antidepressants.
 Risk Summary Based on data from published observational studies, exposure to SSRIs, particularly in the month before delivery, has been associated with a less than 2-fold increase in the risk of postpartum hemorrhage [see Warnings and Precautions (5.4) and Clinical Considerations].
 Available data from published epidemiologic studies and postmarketing reports with citalopram use in pregnancy have not established an increased risk of major birth defects or miscarriage.
 Published studies demonstrated that citalopram levels in both cord blood and amniotic fluid are similar to those observed in maternal serum.
@@ -41,7 +39,7 @@ PPHN occurs in 1 to 2 per 1,000 live births in the general population and is ass
 
 Animal Data
 
-Citalopram was administered orally to pregnant rats during the period of organogenesis at doses of 32, 56, and 112 mg/kg/day, which are approximately 8, 14, and 27 times the Maximum Recommended Human Dose (MRHD) of 40 mg, based on mg/m2 body surface area.
+Citalopram was administered orally to pregnant rats during the period of organogenesis at doses of 32, 56, and 112 mg/kg/day, which are approximately 8, 14, and 27 times the Maximum Recommended Human Dose (MRHD) of 40 mg, based on mg/m2body surface area.
 Citalopram caused maternal toxicity of CNS clinical signs and decreased weight gain at 112 mg/kg/day, which is 27 times the MRHD.
 At this maternally toxic dose, citalopram decreased embryo/fetal growth and survival and increased fetal abnormalities (including cardiovascular and skeletal defects).
 The no observed adverse effect level (NOAEL) for maternal and embryofetal toxicity is 56 mg/kg/day, which is approximately 14 times the MRHD.
