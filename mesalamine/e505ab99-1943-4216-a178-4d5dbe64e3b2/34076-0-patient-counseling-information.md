@@ -33,10 +33,6 @@ Blood Disorders
 Inform elderly patients and those taking azathioprine or 6-mercaptopurine of the risk for blood disorders and the need for periodic monitoring of complete blood cell counts and platelet counts while on therapy.
 Advise patients to complete all blood tests ordered by their healthcare provider [see Drug Interactions (7.2), Use in Specific Populations (8.5)].
 
-Intracranial Hypertension
-
-Instruct patients to discontinue ROWASA and immediately report to their healthcare provider if unusual headache or visual disturbances occur [see Warnings and Precautions (5.9)].
-
 Administration
 
 Advise patients that ROWASA will cause staining of direct contact surfaces, including but not limited to fabrics, flooring, painted surfaces, marble, granite, vinyl, and enamel.
@@ -56,7 +52,7 @@ Instruct patients:
   If discolored urine is observed, advise patients to observe their urine flow.
   Report to the healthcare provider only if urine is discolored on leaving the body, before contact with any surface or water (e.g., in the toilet).
 
-IN-003606-X11
+IN-003606-X12
 
 Rev. x/202x
 

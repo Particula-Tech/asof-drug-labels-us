@@ -9,7 +9,6 @@ The following clinically significant adverse reactions are described elsewhere i
 - •Severe cutaneous adverse reactions [see Warnings and Precautions (5.5)]
 - •Photosensitivity [see Warnings and Precautions (5.6)]
 - •Nephrolithiasis [see Warnings and Precautions (5.7)]
-- •Intracranial Hypertension [see Warnings and Precautions (5.9)]
 
 ## 6.1 Clinical Trials Experience
 
