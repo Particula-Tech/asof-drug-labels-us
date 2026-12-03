@@ -13,13 +13,13 @@ The long-term effects of increased pigmentation are not known.
 Iris color change may not be noticeable for several months to years.
 Typically, the brown pigmentation around the pupil spreads concentrically towards the periphery of the iris and the entire iris or parts of the iris become more brownish.
 Neither nevi nor freckles of the iris appear to be affected by treatment.
-While treatment with travoprost ophthalmic solution 0.004% (ionic buffered solution) can be continued in patients who develop noticeably increased iris pigmentation, these patients should be examined regularly [see Patient Counseling Information (17)].
+While treatment with travoprost ophthalmic solution 0.004% (ionic buffered solution) can be continued in patients who develop noticeably increased iris pigmentation, these patients should be examined regularly.
 
 ## 5.2 Eyelash Changes
 
 Travoprost ophthalmic solution 0.004% (ionic buffered solution) may gradually change eyelashes and vellus hair in the treated eye.
 These changes include increased length, thickness, and number of lashes.
-Eyelash changes are usually reversible upon discontinuation of treatment [see Patient Counseling Information (17)].
+Eyelash changes are usually reversible upon discontinuation of treatment.
 
 ## 5.3 Intraocular Inflammation
 
@@ -32,14 +32,12 @@ Travoprost ophthalmic solution 0.004% (ionic buffered solution) should be used w
 
 ## 5.5 Angle-closure, Inflammatory or Neovascular Glaucoma
 
-Travoprost ophthalmic solution 0.004% (ionic buffered solution)
-
-has not been evaluated for the treatment of angle-closure, inflammatory or neovascular glaucoma.
+Travoprost ophthalmic solution 0.004% (ionic buffered solution) has not been evaluated for the treatment of angle-closure, inflammatory or neovascular glaucoma.
 
 ## 5.6 Bacterial Keratitis
 
 There have been reports of bacterial keratitis associated with the use of multiple-dose containers of topical ophthalmic products.
-These containers had been inadvertently contaminated by patients who, in most cases, had a concurrent corneal disease or a disruption of the ocular epithelial surface [see Patient Counseling Information (17)].
+These containers had been inadvertently contaminated by patients who, in most cases, had a concurrent corneal disease or a disruption of the ocular epithelial surface.
 
 ## 5.7 Use with Contact Lenses
 

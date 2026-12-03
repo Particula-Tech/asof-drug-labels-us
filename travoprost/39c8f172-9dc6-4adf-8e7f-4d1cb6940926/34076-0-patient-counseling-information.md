@@ -28,6 +28,6 @@ Use with Other Ophthalmic Drugs
 
 If more than one topical ophthalmic drug is being used, the drugs should be administered at least 5 minutes between applications.
 
-TIMOPTIC** is a registered trademark of Merck & Co., Inc.
+**TIMOPTIC is a registered trademark of Merck & Co., Inc.
 
 DROP-TAINER is a trademark of Alcon

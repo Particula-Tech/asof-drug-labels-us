@@ -20,15 +20,17 @@ Animal Data
 An embryo-fetal study was conducted in pregnant rats administered travoprost once daily by SC injection from gestation day (GD) 6 to 18, to target the period of organogenesis.
 At 10 mcg/kg (60 times the maximum recommended human ocular dose [MRHOD], based on estimated plasma C max), travoprost was teratogenic in rats, evidenced by an increase in the incidence of skeletal malformations as well as external and visceral malformations, including fused sternebrae, domed head and hydrocephaly.
 Travoprost caused post-implantation loss at 10 mcg/kg.
-The no observed adverse effect level (NOAEL) for post-implantation loss was 3 mcg/kg (18 times the MRHOD, based on estimated plasma C max). The maternal NOAEL was 10 mcg/kg.
+The no observed adverse effect level (NOAE-L) for post-implantation loss was 3 mcg/kg (18 times the MRHOD, based on estimated plasma C max). The maternal NOAEL was 10 mcg/kg.
 
 An embryo-fetal study was conducted in pregnant mice administered travoprost once daily by SC injection from GD 6 to 11, to target the period of organogenesis.
 At 1 mcg/kg (6 times the MRHOD, based on estimated plasma C max), travoprost caused postimplantation loss and decreased fetal weight.
-The no observed adverse effect level (NOAEL) for malformations was 0.3 mcg/kg (2 times the MRHOD, based on estimated plasma C max). The maternal NOAEL was 1 mcg/kg.
+The NOAEL for malformations was 0.3 mcg/kg (2 times the MRHOD, based on estimated plasma C max). The maternal NOAEL
+
+was 1 mcg/kg.
 
 Pre/postnatal studies were conducted in rats administered travoprost once daily by subcutaneous injection from GD 7 (early embryonic period) to postnatal Day 21 (end of lactation period).
 At doses of greater than or equal to 0.12 mcg/kg/day (0.7 times the MRHOD, based on estimated plasma C max), adverse pregnancy outcomes (embryo-fetal lethality, abortion, and early delivery), low-birth weight and developmental delays were observed.
-The NOAEL for adverse pregnancy outcomes, low-birth weight and developmental delay was 0.1 mcg/kg (0.6 times the MHROD, based on estimated plasma C max). The NOAEL for maternal toxicity was 0.72 mcg/kg (4 times the MHROD, based on estimated plasma C max).
+The NOAEL for adverse pregnancy outcomes, low-birth weight and developmental delay was 0.1 mcg/kg (0.6 times the MRHOD, based on estimated plasma C max). The NOAEL for maternal toxicity was 0.72 mcg/kg (4 times the MRHOD, based on estimated plasma C max).
 
 ## 8.2 Lactation
 
