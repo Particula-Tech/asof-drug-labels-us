@@ -143,7 +143,7 @@ In subjects receiving lamivudine monotherapy or combination therapy with lamivud
 
 Genotypic and Phenotypic Analysis of On-Therapy HIV-1 Isolates from Subjects with Virologic Failure
 
-Trial EPV20001: Fifty-three of 554 (10%) subjects enrolled in EPV20001 were identified as virological failures (plasma HIV-1 RNA level greater than or equal to 400 copies per mL) by Week 48.
+Trial EPV20001: Fifty-threeof 554 (10%) subjects enrolled in EPV20001 were identified as virological failures (plasma HIV-1 RNA level greater than or equal to 400 copies per mL) by Week 48.
 Twenty-eight subjects were randomized to the lamivudine once-daily treatment group and 25 to the lamivudine twice-daily treatment group.
 The median baseline plasma HIV-1 RNA levels of subjects in the lamivudine once-daily group and lamivudine twice-daily group were 4.9 log10 copies per mL and 4.6 log10 copies per mL, respectively.
 

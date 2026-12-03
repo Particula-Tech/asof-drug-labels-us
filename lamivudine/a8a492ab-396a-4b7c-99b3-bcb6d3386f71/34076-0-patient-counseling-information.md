@@ -11,7 +11,6 @@ Risk of Pancreatitis Advise parents or guardians to monitor pediatric patients f
 Immune Reconstitution Syndrome Advise patients to inform their healthcare provider immediately of any signs and symptoms of infection as inflammation from previous infection may occur soon after combination antiretroviral therapy, including when lamivudine is started [see Warnings and Precautions (5.4)].
 Lower Virologic Suppression Rates and Increased Risk of Viral Resistance with Oral Solution Advise patients that an all-tablet regimen should be used when possible due to an increased rate of treatment failure among pediatric subjects who received lamivudine oral solution concomitantly with other antiretroviral oral solutions [see Warnings and Precautions (5.5)].
 
-Pregnancy Registry Advise patients that there is a pregnancy exposure registry that monitors pregnancy outcomes in women exposed to lamivudine during pregnancy [see Use in Specific Populations (8.1)].
 Lactation Instruct women with HIV-1 infection not to breastfeed because HIV-1 can be passed to the baby in the breast milk [see Use in Specific Populations (8.2)].
 Missed Dosage Instruct patients that if they miss a dose of lamivudine, to take it as soon as they remember.
 Advise patients not to double their next dose or take more than the prescribed dose [see Dosage and Administration (2)].

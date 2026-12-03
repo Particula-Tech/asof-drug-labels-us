@@ -1,6 +1,6 @@
 # PATIENT INFORMATION
 
-Lamivudine Tablets USP (la miv' ue deen) What is the most important information I should know about lamivudine tablets?
+Lamivudine (la miv' ue deen) Tablets USP What is the most important information I should know about lamivudine tablets?
 
 Lamivudine tablets can cause serious side effects, including:
 
@@ -37,12 +37,6 @@ Before you take lamivudine tablets, tell your healthcare provider if you:
 - are pregnant or plan to become pregnant.
   Taking lamivudine tablets during pregnancy has not been associated with an increased risk of birth defects.
   Talk to your healthcare provider if you are pregnant or plan to become pregnant.
-
-Pregnancy Registry.
-There is a pregnancy registry for women who take antiretroviral medicines during pregnancy.
-The purpose of this registry is to collect information about the health of you and your baby.
-Talk to your healthcare provider about how you can take part in this registry.
-
 - are breastfeeding or plan to breastfeed.
   Do not breastfeed if you take lamivudine tablets.
   - You should not breastfeed if you have HIV-1 because of the risk of passing HIV-1 to your baby.
@@ -85,7 +79,7 @@ What are the possible side effects of lamivudine tablets?
   - feel dizzy or light-headed
   - have a fast or irregular heartbeat
 - Serious liver problems can happen in people who take lamivudine tablets.
-  In some cases these serious liver problems can lead to death.
+  In some cases, these serious liver problems can lead to death.
   Your liver may become large (hepatomegaly) and you may develop fat in your liver (steatosis).
   Call your healthcare provider right away if you get any of the following signs or symptoms of liver problems:
   - your skin or the white part of your eyes turns yellow (jaundice)
@@ -153,4 +147,4 @@ Inactive ingredients: hypromellose, magnesium stearate, microcrystalline cellulo
 This Patient Information has been approved by the U.S. Food and Drug Administration.
 
 The brands listed are trademarks of their respective owners and are not trademarks of the Aurobindo Pharma Limited.
-Distributed by: Aurobindo Pharma USA, Inc. 279 Princeton-Hightstown Road East Windsor, NJ 08520 Manufactured by: Aurobindo Pharma Limited Hyderabad-500 032, India Revised: 11/2021
+Distributed by: Aurobindo Pharma USA, Inc. 279 Princeton-Hightstown Road East Windsor, NJ 08520 Manufactured by: Aurobindo Pharma Limited Hyderabad-500 032, India Revised: 09/2026
