@@ -43,13 +43,14 @@ Pre- and postnatal development studies in rats at sacubitril doses up to 750 mg/
 
 Risk Summary
 
-There is no information regarding the presence of sacubitril/valsartan in human milk, the effects on the breastfed infant, or the effects on milk production.
-Sacubitril/valsartan is present in rat milk (see Data).
+Limited data from a published clinical lactation study involving five participants, taking 24/26 mg twice daily, showed that sacubitril and its active metabolite, sacubitrilat (LBQ657), are present in human milk.
+There is insufficient information regarding the presence of valsartan in human milk.
+There is insufficient information regarding the effects of sacubitril/valsartan on the breastfed infant, and no information on the effects on milk production.
+Valsartan is present in rat milk (see Data).
 Because of the potential for serious adverse reactions in breastfed infants from exposure to sacubitril/valsartan, advise a nursing woman that breastfeeding is not recommended during treatment with ENTRESTO.
 
 Data
 
-Following an oral dose (15 mg sacubitril/15 mg valsartan/kg) of [14C] ENTRESTO to lactating rats, transfer of LBQ657 into milk was observed.
 After a single oral administration of 3 mg/kg [14C] valsartan to lactating rats, transfer of valsartan into milk was observed.
 
 ## 8.4 Pediatric Use
@@ -57,7 +58,11 @@ After a single oral administration of 3 mg/kg [14C] valsartan to lactating rats,
 The safety and effectiveness of ENTRESTO have been established for the treatment of heart failure in pediatric patients 1 year to less than 18 years.
 Use of ENTRESTO was evaluated in a multinational, randomized, double-blind trial comparing ENTRESTO and enalapril in 375 patients aged 1 month to less than 18 years (ENTRESTO n = 187; Enalapril n = 188) (PANORAMA-HF) [see Clinical Studies (14.2)].
 The safety profile in pediatric patients (1 year to less than 18 years) receiving ENTRESTO was similar to that seen in adult patients.
+A total of 215 patients who completed PANORAMA-HF participated in an open-label extension study (PANORAMA-HF OLE) to evaluate long-term safety and tolerability of ENTRESTO in pediatric patients (age ≥6 years: n = 130; age 1 to <6 years: n = 85).
+The median duration of exposure was approximately 2.5 years overall and similar between the two age groups.
+Data from PANORAMA-HF OLE showed similar safety profile and no evidence of adverse effects on growth.
 
+The safety and effectiveness of ENTRESTO for the treatment of heart failure have not been established in pediatric patients less than 1 year of age.
 Limited safety and efficacy data in patients aged 1 month to less than 1 year were inadequate to support conclusions on safety and efficacy in this age group.
 
 Juvenile Animal Toxicity Data

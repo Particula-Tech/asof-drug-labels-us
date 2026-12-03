@@ -48,7 +48,7 @@ In PARAGON-HF, no new adverse reactions were identified.
 
 Pediatric Heart Failure
 
-The adverse reactions observed in pediatric patients 1 year to less than 18 years old who received treatment with ENTRESTO were consistent with those observed in adult patients.
+The adverse reactions observed in pediatric patients 1 year to less than 18 years old who received treatment with ENTRESTO were consistent with those observed in adult patients [see Use in Specific Populations (8.4)].
 
 Laboratory Abnormalities
 

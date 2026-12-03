@@ -23,22 +23,22 @@ Table 1: Recommended Dose and Titration for Pediatric Patients Using Tablets
 |  | Titration Step Dose (twice daily) |  |  |
 | --- | --- | --- | --- |
 | Weight (kg) | Starting | Second | Final |
-| Less than 40 kg† | 1.6 mg/kg | 2.3 mg/kg | 3.1 mg/kg |
-| At least 40 kg, less than 50 kg | 24 mg/26 mg | 49 mg/51 mg | 72 mg/78 mg‡ |
-| At least 50 kg | 49 mg/51 mg | 72 mg/78 mg‡ | 97 mg/103 mg |
-| †Use of the oral suspension or oral pellets (see Table 2) is recommended in these patients. Recommended mg/kg doses are of the combined amount of both sacubitril and valsartan [see Dosage and Administration (2.4, 2.5)]. ‡Doses of 72 mg/78 mg can be achieved using three 24 mg/26 mg tablets [see Dosage Forms and Strengths (3)]. |  |  |  |
+| Less than 40 kga | 1.6 mg/kg | 2.3 mg/kg | 3.1 mg/kg |
+| At least 40 kg, less than 50 kg | 24 mg/26 mg | 49 mg/51 mg | 72 mg/78 mgb |
+| At least 50 kg | 49 mg/51 mg | 72 mg/78 mgb | 97 mg/103 mg |
+| aUse of the oral suspension or oral pellets (see Table 2) is recommended in these patients. Recommended mg/kg doses are of the combined amount of both sacubitril and valsartan [see Dosage and Administration (2.4, 2.5)]. bDoses of 72 mg/78 mg can be achieved using three 24 mg/26 mg tablets [see Dosage Forms and Strengths (3)]. |  |  |  |
 
-Table 2: Recommended Dose and Titration for Pediatric Patients using ENTRESTO SPRINKLE†
+Table 2: Recommended Dose and Titration for Pediatric Patients using ENTRESTO SPRINKLEa
 
 |  | Titration Step Dose (twice daily) |  |  |
 | --- | --- | --- | --- |
-| Weight (kg)* | Starting | Second | Final |
-| Less than 13 (use oral suspension‡) | 1.6 mg/kg | 2.3 mg/kg | 3.1 mg/kg |
+| Weight (kg)b | Starting | Second | Final |
+| Less than 13 (use oral suspensionc) | 1.6 mg/kg | 2.3 mg/kg | 3.1 mg/kg |
 | 13 to less than 19 | 12 mg/12 mg (Two 6 mg/6 mg capsules) | 18 mg/18 mg (Three 6 mg/6 mg capsules) | 24 mg/24 mg (Four 6 mg/6 mg capsules) |
 | 19 to less than 26 | 18 mg/18 mg (Three 6 mg/6 mg capsules) | 24 mg/24 mg (Four 6 mg/6 mg capsules) | 30 mg/32 mg (Two 15 mg/16 mg capsules) |
 | 26 to less than 34 | 24 mg/24 mg (Four 6 mg/6 mg capsules) | 30 mg/32 mg (Two 15 mg/16 mg capsules) | 45 mg/48 mg (Three 15 mg/16 mg capsules) |
-| 34 to less than 50* | 30 mg/32 mg (Two 15 mg/16 mg capsules) | 45 mg/48 mg (Three 15 mg/16 mg capsules) | 60 mg/64 mg (Four 15 mg/16 mg capsules) |
-| †When using capsules, more than one capsule may be needed to achieve recommended doses. Oral pellets are contained within each capsule. Use the entire contents of the capsules to achieve the dose. ‡Recommended mg/kg doses are of the combined amount of sacubitril and valsartan [see Dosage and administration (2.4)]. *For patients 50 kg or more, see Table 1. |  |  |  |
+| 34 to less than 50b | 30 mg/32 mg (Two 15 mg/16 mg capsules) | 45 mg/48 mg (Three 15 mg/16 mg capsules) | 60 mg/64 mg (Four 15 mg/16 mg capsules) |
+| aWhen using capsules, more than one capsule may be needed to achieve recommended doses. Oral pellets are contained within each capsule. Use the entire contents of the capsules to achieve the dose. bFor patients 50 kg or more, see Table 1. cRecommended mg/kg doses are of the combined amount of sacubitril and valsartan [see Dosage and administration (2.4)]. |  |  |  |
 
 ## 2.4 Preparation of Oral Suspension Using Tablets
 

@@ -20,7 +20,7 @@ The median follow-up duration was 27 months and patients were treated for up to 
 The population was 66% Caucasian, 18% Asian, and 5% Black; the mean age was 64 years and 78% were male.
 At randomization, 70% of patients were NYHA Class II, 24% were NYHA Class III, and 0.7% were NYHA Class IV.
 The mean left ventricular ejection fraction was 29%.
-The underlying cause of heart failure was coronary artery disease in 60% of patients; 71% had a history of hypertension, 43% had a history of myocardial infarction, 37% had an eGFR less than 60 mL/min/1.73m2, and 35% had diabetes mellitus.
+The underlying cause of heart failure was coronary artery disease in 60% of patients; 71% had a history of hypertension, 43% had a history of myocardial infarction, 37% had an eGFR less than 60 mL/min/1.73 m2, and 35% had diabetes mellitus.
 Most patients were taking beta-blockers (94%), mineralocorticoid antagonists (58%), and diuretics (82%).
 Few patients had an implantable cardioverter-defibrillator (ICD) or cardiac resynchronization therapy-defibrillator (CRT-D) (15%).
 
@@ -38,11 +38,11 @@ Table 4: Treatment Effect for the Primary Composite Endpoint, Its Components, an
 | Primary composite endpoint of cardiovascular death or heart failure hospitalization | 914 (21.8) | 1,117 (26.5) | 0.80 (0.73, 0.87) | < 0.0001 |
 | Cardiovascular death as first event | 377 (9.0) | 459 (10.9) |  |  |
 | Heart failure hospitalization as first event | 537 (12.8) | 658 (15.6) |  |  |
-| Number of patients with events:* |  |  |  |  |
-| Cardiovascular death** | 558 (13.3) | 693 (16.5) | 0.80 (0.71, 0.89) |  |
+| Number of patients with events:a |  |  |  |  |
+| Cardiovascular deathb | 558 (13.3) | 693 (16.5) | 0.80 (0.71, 0.89) |  |
 | Heart failure hospitalizations | 537 (12.8) | 658 (15.6) | 0.79 (0.71, 0.89) |  |
 | All-cause mortality | 711 (17.0) | 835 (19.8) | 0.84 (0.76, 0.93) | 0.0009 |
-| *Analyses of the components of the primary composite endpoint were not prospectively planned to be adjusted for multiplicity. **Includes patients who had heart failure hospitalization prior to death. |  |  |  |  |
+| aAnalyses of the components of the primary composite endpoint were not prospectively planned to be adjusted for multiplicity. bIncludes patients who had heart failure hospitalization prior to death. |  |  |  |  |
 
 The Kaplan-Meier curves presented below (Figure 3) show time to first occurrence of the primary composite endpoint (3A), and time to occurrence of cardiovascular death at any time (3B) and first heart failure hospitalization (3C).
 
