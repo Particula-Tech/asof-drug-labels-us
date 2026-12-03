@@ -1,4 +1,4 @@
-| MEDICATION GUIDE Alogliptin Tablets |  |  |  |  |  |
+| MEDICATION GUIDE Alogliptin Tablets, for oral use |  |  |  |  |  |
 | --- | --- | --- | --- | --- | --- |
 | Read this Medication Guide carefully before you start taking alogliptin tablets and each time you get a refill. There may be new information. This information does not take the place of talking with your doctor about your medical condition or treatment. If you have any questions about alogliptin tablets, ask your doctor or pharmacist. |  |  |  |  |  |
 | What is the most important information I should know about alogliptin tablets? Serious side effects can happen to people taking alogliptin tablets, including: |  |  |  |  |  |
@@ -48,4 +48,4 @@
 | What are the ingredients in alogliptin tablets? Active ingredient: alogliptin Inactive ingredients: croscarmellose sodium, hydroxypropyl cellulose, mannitol, and microcrystalline cellulose. In addition, the film-coating contains the following inactive ingredients: ferric oxide (red or yellow), hypromellose, polyethylene glycol and titanium dioxide is marked with printing ink (Gray F1). |  |  |  |  |  |
 | Manufactured for Padagis®, Minneapolis, MN 55427 • www.padagis.com |  |  |  |  |  |
 | and PADAGIS are registered trademarks of Padagis US LLC. |  |  |  |  |  |
-| This Medication Guide has been approved by the U.S. Food and Drug Administration. |  |  |  | ALO332 R9 | April 2025 |
+| This Medication Guide has been approved by the U.S. Food and Drug Administration. |  |  |  | ALO332 R10 | November 2026 |

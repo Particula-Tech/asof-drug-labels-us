@@ -95,16 +95,16 @@ Worsening of chronic kidney disease stage was seen in 16.8% of patients treated 
 The following adverse reactions have been identified during the postmarketing use of alogliptin tablets.
 Because these reactions are reported voluntarily from a population of uncertain size, it is not always possible to reliably estimate their frequency or establish a causal relationship to drug exposure.
 
-Gastrointestinal Disorders: acute pancreatitis, diarrhea, constipation, nausea, ileus
+Gastrointestinal: acute pancreatitis, diarrhea, constipation, nausea, ileus, vomiting
 
-Hepatobiliary Disorders: fulminant hepatic failure
+Hepatobiliary: fulminant hepatic failure
 
-Immune System Disorders: hypersensitivity reactions including anaphylaxis
+Immune System: hypersensitivity reactions including anaphylaxis, angioedema
 
 Investigations: hepatic enzyme elevations
 
-Musculoskeletal and Connective Tissue Disorders: severe and disabling arthralgia, rhabdomyolysis
+Musculoskeletal and Connective Tissue: severe and disabling arthralgia, rhabdomyolysis
 
-Renal and Urinary Disorders: tubulointerstitial nephritis
+Renal and Urinary: tubulointerstitial nephritis
 
-Skin and Subcutaneous Tissue Disorders: angioedema, rash, urticaria and severe cutaneous adverse reactions including Stevens-Johnson syndrome, bullous pemphigoid
+Skin and Subcutaneous Tissue: rash, urticaria and severe cutaneous adverse reactions including Stevens-Johnson syndrome, bullous pemphigoid
