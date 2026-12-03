@@ -2,11 +2,11 @@
 
 ## 2.1 Hypertension
 
-Adults: The usual initial dosage is 25 mg to 100 mg once daily in a single dose.
+Adults:The usual initial dosage is 25 mg to 100 mg once daily in a single dose.
 Adjust dosage at weekly (or longer) intervals until optimum blood pressure reduction is achieved.
 Dosages above 400 mg per day have not been studied.
 
-Pediatric Hypertensive Patients 6 Years of age or older: The recommended starting dose of metoprolol succinate extended-release capsules is 1 mg/kg once daily, the maximum initial dose should not exceed 50 mg once daily.
+Pediatric Hypertensive Patients 6 Years of age or older:The recommended starting dose of metoprolol succinate extended-release capsules is 1 mg/kg once daily, the maximum initial dose should not exceed 50 mg once daily.
 Adjust dosage according to blood pressure response.
 Doses above 2 mg/kg (or in excess of 200 mg) once daily have not been studied in pediatric patients [see Clinical Pharmacology (12.3)].
 

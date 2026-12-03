@@ -4,9 +4,7 @@
 
 Risk Summary
 
-Available data from published observational studies have not demonstrated an association of adverse developmental outcomes with maternal use of metoprolol during pregnancy (see Data).
-Untreated hypertension and heart failure during pregnancy can lead to adverse outcomes for the mother and the fetus (see Clinical Considerations).
-In animal reproduction studies, metoprolol has been shown to increase post-implantation loss and decrease neonatal survival in rats at oral dosages of 500 mg/kg/day, approximately 24 times the daily dose of 200 mg in a 60-kg patient on a mg/m2 basis.
+Available data from published observational studies have not demonstrated an association of adverse developmental outcomes with maternal use of metoprolol during pregnancy (see Data).Untreated hypertension and heart failure during pregnancy can lead to adverse outcomes for the mother and the fetus (see Clinical Considerations).In animal reproduction studies, metoprolol has been shown to increase post-implantation loss and decrease neonatal survival in rats at oral dosages of 500 mg/kg/day, approximately 24 times the daily dose of 200 mg in a 60-kg patient on a mg/m 2basis.
 
 All pregnancies have a background risk of birth defect, loss, or other adverse outcomes.
 The estimated background risk of major birth defects and miscarriage for the indicated population is unknown.
@@ -21,7 +19,7 @@ Hypertension increases the fetal risk for intrauterine growth restriction and in
 Pregnant women with hypertension should be carefully monitored and managed accordingly.
 
 Stroke volume and heart rate increase during pregnancy, increasing cardiac output, especially during the first trimester.
-There is a risk for preterm birth with pregnant women with chronic heart failure in 3rd trimester of pregnancy.
+There is a risk for preterm birth with pregnant women with chronic heart failure in 3 rdtrimester of pregnancy.
 
 Fetal/Neonatal adverse reactions
 
@@ -40,7 +38,7 @@ These observational studies cannot definitely establish or exclude any drug-asso
 
 Animal Data
 
-Metoprolol has been shown to increase post-implantation loss and decrease neonatal survival in rats at oral dosages of 500 mg/kg/day, i.e. 24 times, on a mg/m2 basis, the daily dose of 200 mg in a 60-kg patient.
+Metoprolol has been shown to increase post-implantation loss and decrease neonatal survival in rats at oral dosages of 500 mg/kg/day, i.e. 24 times, on a mg/m 2basis, the daily dose of 200 mg in a 60-kg patient.
 
 No fetal abnormalities were observed when pregnant rats received metoprolol orally up to a dose of 200 mg/kg/day, i.e. 10 times, the daily dose of 200 mg in a 60-kg patient.
 
@@ -50,8 +48,7 @@ Risk Summary
 
 Limited available data from published literature report that metoprolol is present in human milk.
 The estimated daily infant dose of metoprolol received from breastmilk range from 0.05 mg to less than 1 mg.
-The estimated relative infant dosage was 0.5% to 2% of the mother's weight-adjusted dosage (see Data).
-No adverse reactions of metoprolol on the breastfed infant have been identified.
+The estimated relative infant dosage was 0.5% to 2% of the mother's weight-adjusted dosage (see Data).No adverse reactions of metoprolol on the breastfed infant have been identified.
 There is no information regarding the effects of metoprolol on milk production.
 
 Clinical consideration
@@ -77,7 +74,7 @@ The average relative infant dosage was 0.5% of the mother's weight-adjusted dosa
 Risk Summary
 
 Based on the published literature, beta blockers (including metoprolol) may cause erectile dysfunction and inhibit sperm motility.
-In animal fertility studies, metoprolol has been associated with reversible adverse effects on spermatogenesis starting at oral dose level of 3.5 mg/kg in rats, which would correspond to a dose of 34 mg/day in humans in mg/m2 equivalent, although other studies have shown no effect of metoprolol on reproductive performance in male rats.
+In animal fertility studies, metoprolol has been associated with reversible adverse effects on spermatogenesis starting at oral dose level of 3.5 mg/kg in rats, which would correspond to a dose of 34 mg/day in humans in mg/m 2equivalent, although other studies have shown no effect of metoprolol on reproductive performance in male rats.
 
 No evidence of impaired fertility due to metoprolol was observed in rats [see Nonclinical Toxicology (13.1)].
 
@@ -87,9 +84,9 @@ One hundred forty-four hypertensive pediatric patients aged 6 to 16 years were r
 The study did not meet its primary endpoint (dose response for reduction in SBP).
 Some pre-specified secondary endpoints demonstrated effectiveness including:
 
-- •Dose-response for reduction in DBP,
-- •1 mg/kg vs. placebo for change in SBP, and
-- •2 mg/kg vs. placebo for change in SBP and DBP.
+- Dose-response for reduction in DBP,
+- 1 mg/kg vs. placebo for change in SBP, and
+- 2 mg/kg vs. placebo for change in SBP and DBP.
 
 The mean placebo corrected reductions in SBP ranged from 3 to 6 mmHg, and DBP from 1 to 5 mmHg.
 Mean reduction in heart rate ranged from 5 to 7 bpm but considerably greater reductions were seen in some individuals [see Dosage and Administration (2.1)].

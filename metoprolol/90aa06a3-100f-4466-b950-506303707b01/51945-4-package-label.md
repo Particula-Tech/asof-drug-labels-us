@@ -12,7 +12,7 @@ Rx only
 
 30 Capsules
 
-ohm®
+ohm ®
 
 # Package/Label Display Panel
 
@@ -28,7 +28,7 @@ Rx only
 
 30 Capsules
 
-ohm®
+ohm ®
 
 # Package/Label Display Panel
 
@@ -44,7 +44,7 @@ Rx only
 
 30 Capsules
 
-ohm®
+ohm ®
 
 # Package/Label Display Panel
 
@@ -60,4 +60,4 @@ Rx only
 
 30 Capsules
 
-ohm®
+ohm ®

@@ -1,6 +1,6 @@
 # 11 DESCRIPTION
 
-Metoprolol succinate, is a beta1-selective (cardioselective) adrenoceptor blocking agent, for oral administration, available as extended-release capsules.
+Metoprolol succinate, is a beta 1-selective (cardioselective) adrenoceptor blocking agent, for oral administration, available as extended-release capsules.
 Metoprolol succinate extended-release capsules have been formulated to provide a controlled and predictable release of metoprolol for once-daily administration.
 The extended-release capsules comprise a multiple unit system containing metoprolol succinate in a multitude of controlled release pellets.
 Each pellet acts as a separate drug delivery unit and is designed to deliver metoprolol continuously over the dosage interval.

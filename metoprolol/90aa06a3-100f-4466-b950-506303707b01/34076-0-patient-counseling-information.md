@@ -10,7 +10,7 @@ Advise patients (1) to avoid operating automobiles and machinery or engaging in 
 Advise patients who are breastfeeding to monitor the infant for bradycardia, dry mouth, skin or eyes, and diarrhea or constipation.
 [see Use in Specific Population (8.2)].
 
-PLENDIL® and TOPROL-XL® are trademarks of the AstraZeneca group of companies.
+PLENDIL ®and TOPROL-XL ®are trademarks of the AstraZeneca group of companies.
 
 Manufactured by:
 

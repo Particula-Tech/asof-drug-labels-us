@@ -15,6 +15,6 @@ Bradycardia: Evaluate the need for atropine, adrenergic-stimulating drugs or pac
 Hypotension: Treat underlying bradycardia.
 Consider intravenous vasopressor infusion, such as dopamine or norepinephrine.
 
-Heart failure and shock: May be treated when appropriate with suitable volume expansion, injection of glucagon (if necessary, followed by an intravenous infusion of glucagon), intravenous administration of adrenergic drugs such as dobutamine, with α1 receptor agonistic drugs added in presence of vasodilation.
+Heart failure and shock: May be treated when appropriate with suitable volume expansion, injection of glucagon (if necessary, followed by an intravenous infusion of glucagon), intravenous administration of adrenergic drugs such as dobutamine, with α 1receptor agonistic drugs added in presence of vasodilation.
 
 Bronchospasm: Can usually be reversed by bronchodilators.

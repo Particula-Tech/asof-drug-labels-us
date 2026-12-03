@@ -11,16 +11,15 @@ Because coronary artery disease is common and may be unrecognized, avoid abruptl
 ## 5.2 Heart Failure
 
 Worsening cardiac failure may occur during up-titration of metoprolol succinate.
-If such symptoms occur, increase diuretics and restore clinical stability before advancing the dose of metoprolol succinate [see Dosage and Administration (2)].
-It may be necessary to lower the dose of metoprolol succinate or temporarily discontinue it.
+If such symptoms occur, increase diuretics and restore clinical stability before advancing the dose of metoprolol succinate [see Dosage and Administration (2)].It may be necessary to lower the dose of metoprolol succinate or temporarily discontinue it.
 Such episodes do not preclude subsequent successful titration of metoprolol succinate.
 
 ## 5.3 Bronchospastic Disease
 
 PATIENTS WITH BRONCHOSPASTIC DISEASES SHOULD, IN GENERAL, NOT RECEIVE BETA-BLOCKERS.
-Because of its relative beta1 cardio-selectivity, however, metoprolol succinate may be used in patients with bronchospastic disease who do not respond to, or cannot tolerate, other antihypertensive treatment.
-Because beta1-selectivity is not absolute, use the lowest possible dose of metoprolol succinate.
-Bronchodilators, including beta2-agonists, should be readily available or administered concomitantly [see Dosage and Administration (2)].
+Because of its relative beta 1cardio-selectivity, however, metoprolol succinate may be used in patients with bronchospastic disease who do not respond to, or cannot tolerate, other antihypertensive treatment.
+Because beta 1-selectivity is not absolute, use the lowest possible dose of metoprolol succinate.
+Bronchodilators, including beta 2-agonists, should be readily available or administered concomitantly [see Dosage and Administration (2)].
 
 ## 5.4 Pheochromocytoma
 
