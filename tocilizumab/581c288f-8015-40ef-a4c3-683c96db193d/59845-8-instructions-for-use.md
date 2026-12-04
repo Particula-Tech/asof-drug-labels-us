@@ -33,7 +33,7 @@ Parts of your Prefilled Syringe (See Figure A).
 
 Preparing for the Injection
 
-|  | 1. Gather the supplies for the injection.a. Prepare a clean, flat surface, such as a table or countertop, in a well-lit area.b. Take the carton containing the preﬁlled syringe out of the refrigerator.c. Make sure you have the following supplies (see Figure B):-Carton containing AVTOZMA preﬁlled syringe Not included in the carton:- Cotton ball or gauze- Adhesive bandage- FDA-cleared sharps disposal container- Alcohol swab |
+|  | 1. Gather the supplies for the injection.a. Prepare a clean, flat surface, such as a table or countertop, in a well-lit area.b. Take the carton containing the preﬁlled syringe out of the refrigerator.c. Make sure you have the following supplies (see Figure B): -Carton containing AVTOZMA preﬁlled syringe Not included in the carton:- Cotton ball or gauze- Adhesive bandage- FDA-cleared sharps disposal container- Alcohol swab |
 | --- | --- |
 | Figure B |  |
 |  | 2. Inspect the carton (see Figure C).a. Look at the carton and make sure you have the correct medicine and dose strength. (AVTOZMA)b. Check the expiration (EXP) date on the carton to make sure the date has not passed. Do not use the prefilled syringe if the expiration (EXP) date has passed.Do not use the prefilled syringe if the carton looks like it has been opened or damaged if you are opening the carton for the first time and check to make sure that it is properly sealed. |
@@ -74,7 +74,7 @@ After the Injection
 | 15. Record your injection.a.Write the date, time, and speciﬁc part of your body where you injected yourself. |  |
 
 This Instructions for Use has been approved by the U.S. Food and Drug Administration.
-Issued: 9/2026
+Revised: 9/2026
 
 Manufactured by: CELLTRION, Inc., 23, Academy-ro, Yeonsu-gu, Incheon, 22014, Republic of Korea US License Number 1996
 
@@ -115,7 +115,7 @@ Parts of your AVTOZMA prefilled autoinjector (See Figure A).
 
 Preparing for the Injection
 
-|  | 1. Gather the supplies for the injection.a. Prepare a clean, flat surface, such as a table or countertop, in a well-lit area.b. Take the carton containing the prefilled autoinjector out of the refrigerator.c. Make sure you have the following supplies (see Figure B):-Carton containing AVTOZMA preﬁlled autoinjector Not included in the carton:- Cotton ball or gauze- Adhesive bandage- FDA-cleared Sharps disposal container- Alcohol swab |
+|  | 1. Gather the supplies for the injection.a. Prepare a clean, flat surface, such as a table or countertop, in a well-lit area.b. Take the carton containing the prefilled autoinjector out of the refrigerator.c. Make sure you have the following supplies (see Figure B): -Carton containing AVTOZMA preﬁlled autoinjector Not included in the carton:- Cotton ball or gauze- Adhesive bandage- FDA-cleared Sharps disposal container- Alcohol swab |
 | --- | --- |
 | Figure B |  |
 |  | 2. Inspect the carton (see Figure C).a. Look at the carton and make sure you have the correct medicine and dose strength. (AVTOZMA)b. Check the expiration (EXP) date on the carton to make sure the date has not passed. Do not use the prefilled autoinjector if the expiration (EXP) date has passed.If you are opening the carton for the first time, check to make sure that it is properly sealed.Do not use the prefilled autoinjector if the carton looks like it has been opened or damaged. |
@@ -157,7 +157,7 @@ After the Injection
 | 15. Record your injection.a.Write the date, time, and speciﬁc part of your body where you injected yourself. |  |
 
 This Instructions for Use has been approved by the U.S. Food and Drug Administration.
-Issued: 9/2026
+Revised: 9/2026
 
 Manufactured by: CELLTRION, Inc., 23, Academy-ro, Yeonsu-gu, Incheon, 22014, Republic of Korea US License Number 1996
 
