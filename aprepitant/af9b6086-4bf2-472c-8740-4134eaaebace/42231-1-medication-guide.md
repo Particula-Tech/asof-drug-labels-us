@@ -1,4 +1,4 @@
-# Patient Information
+Patient Information
 
 APREPITANT CAPSULES
 
@@ -141,6 +141,8 @@ TORRENT PHARMA INC. Basking Ridge, NJ 07920
 
 Revised: 06/2022
 
+or
+
 Manufactured by:
 
 Torrent Pharmaceuticals LTD., Bharuch-392130, India.
@@ -149,4 +151,4 @@ Manufactured for:
 
 Torrent Pharma INC., Basking Ridge, NJ 07920.
 
-Revised: July 2025
+Revised: July 2026

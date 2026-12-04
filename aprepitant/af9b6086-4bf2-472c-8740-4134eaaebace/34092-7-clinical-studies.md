@@ -56,10 +56,10 @@ Table 14: Percent of Patients Receiving HEC Responding by Treatment Group and Ph
 | ENDPOINTS | Aprepitant Regimen (N=260)* % | Standard Therapy (N=261)* % | p-Value | Aprepitant Regimen (N=261)* % | Standard Therapy (N=263)* % | p-Value |
 | PRIMARY ENDPOINT |  |  |  |  |  |  |
 | Complete Response |  |  |  |  |  |  |
-| Overall † | 73 | 52 | <0.001 | 63 | 43 | <0.001 |
+| Overall† | 73 | 52 | <0.001 | 63 | 43 | <0.001 |
 | OTHER PRESPECIFIED ENDPOINTS |  |  |  |  |  |  |
 | Complete Response |  |  |  |  |  |  |
-| Acute phase ‡ Delayed phase § | 89 75 | 78 56 | <0.001 <0.001 | 83 68 | 68 47 | <0.001 <0.001 |
+| Acute phase‡ Delayed phase§ | 89 75 | 78 56 | <0.001 <0.001 | 83 68 | 68 47 | <0.001 <0.001 |
 | Complete Protection |  |  |  |  |  |  |
 | Overall Acute phase Delayed phase | 63 85 66 | 49 75 52 | 0.001 NS¶ <0.001 | 56 80 61 | 41 65 44 | <0.001 <0.001 <0.001 |
 | No Emesis |  |  |  |  |  |  |
@@ -304,7 +304,7 @@ Table 20: Response Rates for Select Efficacy Endpoints (Modified-Intention-to-Tr
 | No Vomiting 0 to 24 hours (Superiority) (no emetic episodes) |  |  |  |  |
 | Aprepitant 40 mg | 246/293 (84.0) | 12.6% | 2.1 | P<0.001† |
 | Ondansetron | 200/280 (71.4) |  |  |  |
-| Complete Response (Non-inferiority: If LB ‡ >0.65) (no emesis and no rescue therapy, 0 to 24 hours) |  |  |  |  |
+| Complete Response (Non-inferiority: If LB‡ >0.65) (no emesis and no rescue therapy, 0 to 24 hours) |  |  |  |  |
 | Aprepitant 40 mg | 187/293 (63.8) | 8.8% | 1.4 | LB=1.02 |
 | Ondansetron | 154/280 (55.0) |  |  |  |
 | Complete Response (Superiority: If LB >1.0) (no emesis and no rescue therapy, 0 to 24 hours) |  |  |  |  |

@@ -1,6 +1,6 @@
 # 5 WARNINGS AND PRECAUTIONS
 
-## 5.1 Clinically Significant CYP3A4
+## 5.1 Clinically Significant CYP3A4 Drug Interactions
 
 Aprepitant is a substrate, a weak-to-moderate (dose-dependent) inhibitor, and an inducer of CYP3A4.
 

@@ -28,7 +28,7 @@ Table 5: Most Common Adverse Reactions in Patients Receiving HEC and MEC from a 
 | white blood cell count decreased | 4% | 3% |
 | dehydration | 3% | 2% |
 | alanine aminotransferase increased | 3% | 2% |
-| *Reported in ≥3% of patients treated with the Aprepitant regimen and at a greater incidence than standard therapy. † Aprepitant regimen ‡ Standard therapy |  |  |
+| *Reported in ≥3% of patients treated with the Aprepitant regimen and at a greater incidence than standard therapy. † Aprepitant regimen‡ Standard therapy |  |  |
 
 In a pooled analysis of the HEC and MEC studies, less common adverse reactions reported in patients with the aprepitant regimen are listed in Table 6.
 
@@ -66,7 +66,7 @@ In Cycle 1, the most common adverse reactions reported in pediatric patients tre
 
 Table 7: Most Common Adverse Reactions in Aprepitant-Treated Pediatric Patients in HEC and MEC Pooled Studies 5 and 6*
 
-|  | Aprepitant and ondansetron (N=184) | Ondansetron (N=168) |
+|  | Aprepitant and ondansetron† (N=184) | Ondansetron‡ (N=168) |
 | --- | --- | --- |
 | neutropenia | 13% | 11% |
 | headache | 9% | 5% |
@@ -77,7 +77,7 @@ Table 7: Most Common Adverse Reactions in Aprepitant-Treated Pediatric Patients 
 | hemoglobin decreased | 5% | 4% |
 | dizziness | 5% | 1% |
 | hiccups | 4% | 1% |
-| * Reported in ≥3% of patients treated with the aprepitant regimen and at a greater incidence than control regimen. †Aprepitant regimen |  |  |
+| * Reported in ≥3% of patients treated with the aprepitant regimen and at a greater incidence than control regimen.†Aprepitant regimen |  |  |
 | ‡ Control regimen |  |  |
 
 Forty-nine patients were treated with ifosfamide chemotherapy in each arm.

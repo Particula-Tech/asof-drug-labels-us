@@ -16,9 +16,7 @@ Warfarin: Instruct patients on chronic warfarin therapy to follow instructions f
 Hormonal Contraceptives: Advise patients that administration of aprepitant may reduce the efficacy of hormonal contraceptives.
 Instruct patients to use effective alternative or back-up methods of contraception (such as condoms and spermicides) during treatment with aprepitant and for 1 month following the last dose of aprepitant [see Warnings and Precautions (5.3), Use in Specific Populations (8.3)].
 
-Manufactured by:
-
-PHARMATHEN INTERNATION S.A., Rodopi 69300, GREECE (GRC)
+Manufactured by:PHARMATHEN INTERNATION S.A., Rodopi 69300, GREECE (GRC)
 
 Manufactured For:
 
@@ -28,6 +26,8 @@ Revised: 06/2022
 
 2823402/3
 
+or
+
 Manufactured by:
 
 Torrent Pharmaceuticals LTD., Bharuch-392130, India.
@@ -36,4 +36,4 @@ Manufactured for:
 
 Torrent Pharma INC., Basking Ridge, NJ 07920.
 
-8101457 Revised: July 2025
+8112122 Revised: July 2026

@@ -1,6 +1,6 @@
 # 12 CLINICAL PHARMACOLOGY
 
-## 12.1 MECHANISM OF ACTION
+## 12.1 Mechanism of Action
 
 Aprepitant is a selective high-affinity antagonist of human substance P/neurokinin 1 (NK1) receptors.
 Aprepitant has little or no affinity for serotonin (5-HT3), dopamine, and corticosteroid receptors, the targets of existing therapies for chemotherapy-induced nausea and vomiting (CINV) and postoperative nausea and vomiting (PONV).
@@ -9,7 +9,7 @@ Aprepitant has been shown in animal models to inhibit emesis induced by cytotoxi
 Animal and human Positron Emission Tomography (PET) studies with aprepitant have shown that it crosses the blood brain barrier and occupies brain NK1 receptors.
 Animal and human studies show that aprepitant augments the antiemetic activity of the 5-HT3-receptor antagonist ondansetron and the corticosteroid dexamethasone and inhibits both the acute and delayed phases of cisplatin-induced emesis.
 
-## 12.2 PHARMACODYNAMICS
+## 12.2 Pharmacodynamics
 
 NK1Receptor Occupancy
 
