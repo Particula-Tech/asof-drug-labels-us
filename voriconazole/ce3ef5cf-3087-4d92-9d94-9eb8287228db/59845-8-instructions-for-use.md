@@ -6,7 +6,7 @@ This information does not take the place of talking with your healthcare provide
 
 Important information:
 
-- •Follow your healthcare provider's instructions for the dose of VFEND to take.
+- •Follow your healthcare provider’s instructions for the dose of VFEND to take.
 - •Ask your healthcare provider or pharmacist if you are not sure how to take VFEND.
 - •VFEND for oral suspension is a liquid form of VFEND.
   Your pharmacist will mix (reconstitute) the medicine before it is dispensed to you.
@@ -41,7 +41,7 @@ How should I store VFEND oral suspension?
   Throw away (discard) any unused VFEND after the expiration date.
 - •Keep VFEND and all medicines out of the reach of children.
 
-This product's labeling may have been updated.
+This product’s labeling may have been updated.
 For the most recent prescribing information, please visit www.pfizer.com.
 
 This Instructions for Use has been approved by the U.S. Food and Drug Administration.

@@ -16,7 +16,7 @@ Cardiac Electrophysiology
 
 A placebo-controlled, randomized, crossover study to evaluate the effect on the QT interval of healthy male and female subjects was conducted with three single oral doses of voriconazole and ketoconazole.
 Serial ECGs and plasma samples were obtained at specified intervals over a 24-hour post dose observation period.
-The placebo-adjusted mean maximum increases in QTc from baseline after 800, 1200, and 1600 mg of voriconazole and after ketoconazole 800 mg were all <10 msec.
+The placebo‑adjusted mean maximum increases in QTc from baseline after 800, 1200, and 1600 mg of voriconazole and after ketoconazole 800 mg were all <10 msec.
 Females exhibited a greater increase in QTc than males, although all mean changes were <10 msec.
 Age was not found to affect the magnitude of increase in QTc.
 No subject in any group had an increase in QTc of ≥60 msec from baseline.
@@ -51,7 +51,7 @@ The pharmacokinetic properties of voriconazole are similar following administrat
 Based on a population pharmacokinetic analysis of pooled data in healthy subjects (N=207), the oral bioavailability of voriconazole is estimated to be 96% (CV 13%).
 Bioequivalence was established between the 200 mg tablet and the 40 mg/mL oral suspension when administered as a 400 mg every 12 hours loading dose followed by a 200 mg every 12 hours maintenance dose.
 
-Maximum plasma concentrations (Cmax) are achieved 1–2 hours after dosing.
+Maximum plasma concentrations (Cmax) are achieved 1-2 hours after dosing.
 When multiple doses of voriconazole are administered with high-fat meals, the mean Cmax and AUCτ are reduced by 34% and 24%, respectively when administered as a tablet and by 58% and 37% respectively when administered as the oral suspension [see Dosage and Administration (2)].
 
 In healthy subjects, the absorption of voriconazole is not affected by coadministration of oral ranitidine, cimetidine, or omeprazole, drugs that are known to increase gastric pH.
@@ -59,7 +59,7 @@ In healthy subjects, the absorption of voriconazole is not affected by coadminis
 Distribution
 
 The volume of distribution at steady state for voriconazole is estimated to be 4.6 L/kg, suggesting extensive distribution into tissues.
-Plasma protein binding is estimated to be 58% and was shown to be independent of plasma concentrations achieved following single and multiple oral doses of 200 mg or 300 mg (approximate range: 0.9–15 µg/mL).
+Plasma protein binding is estimated to be 58% and was shown to be independent of plasma concentrations achieved following single and multiple oral doses of 200 mg or 300 mg (approximate range: 0.9-15 µg/mL).
 Varying degrees of hepatic and renal impairment do not affect the protein binding of voriconazole.
 
 Elimination
@@ -86,7 +86,7 @@ Specific Populations
 
 Male and Female Patients
 
-In a multiple oral dose study, the mean Cmax and AUCτ for healthy young females were 83% and 113% higher, respectively, than in healthy young males (18–45 years), after tablet dosing.
+In a multiple oral dose study, the mean Cmax and AUCτ for healthy young females were 83% and 113% higher, respectively, than in healthy young males (18-45 years), after tablet dosing.
 In the same study, no significant differences in the mean Cmax and AUCτ were observed between healthy elderly males and healthy elderly females (>65 years).
 In a similar study, after dosing with the oral suspension, the mean AUC for healthy young females was 45% higher than in healthy young males whereas the mean Cmax was comparable between genders.
 The steady state trough voriconazole concentrations (Cmin) seen in females were 100% and 91% higher than in males receiving the tablet and the oral suspension, respectively.
@@ -97,8 +97,8 @@ Therefore, no dosage adjustment based on gender is necessary.
 
 Geriatric Patients
 
-In an oral multiple dose study the mean Cmax and AUCτ in healthy elderly males (≥65 years) were 61% and 86% higher, respectively, than in young males (18–45 years).
-No significant differences in the mean Cmax and AUCτ were observed between healthy elderly females (≥65 years) and healthy young females (18–45 years).
+In an oral multiple dose study the mean Cmax and AUCτ in healthy elderly males (≥65 years) were 61% and 86% higher, respectively, than in young males (18-45 years).
+No significant differences in the mean Cmax and AUCτ were observed between healthy elderly females (≥65 years) and healthy young females (18-45 years).
 
 In the clinical program, no dosage adjustment was made on the basis of age.
 An analysis of pharmacokinetic data obtained from 552 patients from 10 voriconazole clinical trials showed that the median voriconazole plasma concentrations in the elderly patients (>65 years) were approximately 80% to 90% higher than those in the younger patients (≤65 years) after either IV or oral administration.
@@ -117,7 +117,7 @@ An 8 mg/kg intravenous dose will provide voriconazole exposure approximately 2-f
 Voriconazole exposures in the majority of pediatric patients aged 12 to less than 17 years were comparable to those in adults receiving the same dosing regimens.
 However, lower voriconazole exposure was observed in some pediatric patients aged 12 to less than 17 years with low body weight compared to adults [see Dosage and Administration (2.4)].
 
-Limited voriconazole trough plasma samples were collected in pediatric patients aged 2 to less than 18 years with IA or invasive candidiasis including candidemia, and EC in two prospective, open-label, non-comparative, multicenter clinical studies.
+Limited voriconazole trough plasma samples were collected in pediatric patients aged 2 to less than 18 years with IA or invasive candidiasis including candidemia, and EC in two prospective, open-label, non‑comparative, multicenter clinical studies.
 In eleven pediatric patients aged 2 to less than 12 years and aged 12 to 14 years, with body weight less than 50 kg, who received 9 mg/kg intravenously every 12 hours as a loading dose on the first day of treatment, followed by 8 mg/kg every 12 hours as an intravenous maintenance dose, or 9 mg/kg every 12 hours as an oral maintenance dose, the mean trough concentration of voriconazole was 3.6 mcg/mL (range 0.3 to 10.7 mcg/mL).
 In four pediatric patients aged 2 to less than 12 years and aged 12 to 14 years, with body weight less than 50 kg, who received 4 mg/kg intravenously every 12 hours, the mean trough concentration of voriconazole was 0.9 mcg/mL (range 0.3 to 1.6 mcg/mL) [see Clinical Studies (14.5)].
 
@@ -136,9 +136,9 @@ Patients with Renal Impairment
 In a single oral dose (200 mg) study in 24 subjects with normal renal function and mild to severe renal impairment, systemic exposure (AUC) and peak plasma concentration (Cmax) of voriconazole were not significantly affected by renal impairment.
 Therefore, no adjustment is necessary for oral dosing in patients with mild to severe renal impairment.
 
-In a multiple dose study of IV voriconazole (6 mg/kg IV loading dose × 2, then 3 mg/kg IV × 5.5 days) in 7 patients with moderate renal dysfunction (creatinine clearance 30–50 mL/min), the systemic exposure (AUC) and peak plasma concentrations (Cmax) were not significantly different from those in 6 subjects with normal renal function.
+In a multiple dose study of IV voriconazole (6 mg/kg IV loading dose × 2, then 3 mg/kg IV × 5.5 days) in 7 patients with moderate renal dysfunction (creatinine clearance 30-50 mL/min), the systemic exposure (AUC) and peak plasma concentrations (Cmax) were not significantly different from those in 6 subjects with normal renal function.
 
-However, in patients with moderate renal dysfunction (creatinine clearance 30–50 mL/min), accumulation of the intravenous vehicle, SBECD, occurs.
+However, in patients with moderate renal dysfunction (creatinine clearance 30-50 mL/min), accumulation of the intravenous vehicle, SBECD, occurs.
 The mean systemic exposure (AUC) and peak plasma concentrations (Cmax) of SBECD were increased 4-fold and almost 50%, respectively, in the moderately impaired group compared to the normal control group.
 
 A pharmacokinetic study in subjects with renal failure undergoing hemodialysis showed that voriconazole is dialyzed with clearance of 121 mL/min.
@@ -165,18 +165,18 @@ Doubling the dose of voriconazole to 400 mg every 12 hours does not restore adeq
 Ritonavir (potent CYP450 inducer; CYP3A4 inhibitor and substrate)–The effect of the coadministration of voriconazole and ritonavir (400 mg and 100 mg) was investigated in two separate studies.
 High-dose ritonavir (400 mg every 12 hours for 9 days) decreased the steady state Cmax and AUCτ of oral voriconazole (400 mg every 12 hours for 1 day, then 200 mg every 12 hours for 8 days) by an average of 66% and 82%, respectively, in healthy subjects.
 Low-dose ritonavir (100 mg every 12 hours for 9 days) decreased the steady state Cmax and AUCτ of oral voriconazole (400 mg every 12 hours for 1 day, then 200 mg every 12 hours for 8 days) by an average of 24% and 39%, respectively, in healthy subjects.
-Although repeat oral administration of voriconazole did not have a significant effect on steady state Cmax and AUCτ of high-dose ritonavir in healthy subjects, steady state Cmax and AUCτ of low-dose ritonavir decreased slightly by 24% and 14% respectively, when administered concomitantly with oral voriconazole in healthy subjects [see Contraindications (4)].
+Although repeat oral administration of voriconazole did not have a significant effect on steady state Cmax and AUCτ of high-dose ritonavir in healthy subjects, steady state Cmax and AUCτ of low‑dose ritonavir decreased slightly by 24% and 14% respectively, when administered concomitantly with oral voriconazole in healthy subjects [see Contraindications (4)].
 
-St. John's Wort (CYP450 inducer; P-gp inducer)–In an independent published study in healthy volunteers who were given multiple oral doses of St. John's Wort (300 mg LI 160 extract three times daily for 15 days) followed by a single 400 mg oral dose of voriconazole, a 59% decrease in mean voriconazole AUC0–∞ was observed.
-In contrast, coadministration of single oral doses of St. John's Wort and voriconazole had no appreciable effect on voriconazole AUC0–∞.
-Long-term use of St. John's Wort could lead to reduced voriconazole exposure [see Contraindications (4)].
+St. John’s Wort (CYP450 inducer; P-gp inducer)–In an independent published study in healthy volunteers who were given multiple oral doses of St. John’s Wort (300 mg LI 160 extract three times daily for 15 days) followed by a single 400 mg oral dose of voriconazole, a 59% decrease in mean voriconazole AUC0-∞ was observed.
+In contrast, coadministration of single oral doses of St. John’s Wort and voriconazole had no appreciable effect on voriconazole AUC0-∞.
+Long-term use of St. John’s Wort could lead to reduced voriconazole exposure [see Contraindications (4)].
 
 Significant drug interactions that may require voriconazole dosage adjustment, or frequent monitoring of voriconazole-related adverse reactions/toxicity:
 
 Fluconazole (CYP2C9, CYP2C19 and CYP3A4 inhibitor): Concurrent administration of oral voriconazole (400 mg every 12 hours for 1 day, then 200 mg every 12 hours for 2.5 days) and oral fluconazole (400 mg on day 1, then 200 mg every 24 hours for 4 days) to 6 healthy male subjects resulted in an increase in Cmax and AUCτ of voriconazole by an average of 57% (90% CI: 20%, 107%) and 79% (90% CI: 40%, 128%), respectively.
 In a follow-on clinical study involving 8 healthy male subjects, reduced dosing and/or frequency of voriconazole and fluconazole did not eliminate or diminish this effect [see Drug Interactions (7)].
 
-Letermovir (CYP2C9/2C19 inducer)–Coadministration of oral letermovir with oral voriconazole decreased the steady state Cmax and AUC0–12 of voriconazole by an average of 39% and 44%, respectively [see Drug Interactions (7)].
+Letermovir (CYP2C9/2C19 inducer)–Coadministration of oral letermovir with oral voriconazole decreased the steady state Cmax and AUC0-12 of voriconazole by an average of 39% and 44%, respectively [see Drug Interactions (7)].
 
 Minor or no significant pharmacokinetic interactions that do not require dosage adjustment:
 
@@ -196,21 +196,21 @@ Therefore, there is potential for voriconazole and its major metabolite to incre
 
 The systemic exposure of the following drug is significantly increased by coadministration of voriconazole and their use is contraindicated:
 
-Sirolimus (CYP3A4 substrate)–Repeat dose administration of oral voriconazole (400 mg every 12 hours for 1 day, then 200 mg every 12 hours for 8 days) increased the Cmax and AUC of sirolimus (2 mg single dose) an average of 7-fold (90% CI: 5.7, 7.5) and 11-fold (90% CI: 9.9, 12.6), respectively, in healthy male subjects [see Contraindications (4)].
+Sirolimus (CYP3A4 substrate)–Repeat dose administration of oral voriconazole (400 mg every 12 hours for 1 day, then 200 mg every 12 hours for 8 days) increased the Cmax and AUC of sirolimus (2 mg single dose) an average of 7-fold (90% CI: 5.7, 7.5) and 11‑fold (90% CI: 9.9, 12.6), respectively, in healthy male subjects [see Contraindications (4)].
 
 Coadministration of voriconazole with the following agents results in increased exposure to these drugs.
 Therefore, careful monitoring and/or dosage adjustment of these drugs is needed:
 
-Alfentanil (CYP3A4 substrate)–Coadministration of multiple doses of oral voriconazole (400 mg every 12 hours on day 1, 200 mg every 12 hours on day 2) with a single 20 mcg/kg intravenous dose of alfentanil with concomitant naloxone resulted in a 6-fold increase in mean alfentanil AUC0–∞ and a 4-fold prolongation of mean alfentanil elimination half-life, compared to when alfentanil was given alone [see Drug Interactions (7)].
+Alfentanil (CYP3A4 substrate)–Coadministration of multiple doses of oral voriconazole (400 mg every 12 hours on day 1, 200 mg every 12 hours on day 2) with a single 20 mcg/kg intravenous dose of alfentanil with concomitant naloxone resulted in a 6-fold increase in mean alfentanil AUC0-∞ and a 4-fold prolongation of mean alfentanil elimination half-life, compared to when alfentanil was given alone [see Drug Interactions (7)].
 
-Fentanyl (CYP3A4 substrate): In an independent published study, concomitant use of voriconazole (400 mg every 12 hours on Day 1, then 200 mg every 12 hours on Day 2) with a single intravenous dose of fentanyl (5 µg/kg) resulted in an increase in the mean AUC0–∞ of fentanyl by 1.4-fold (range 0.81- to 2.04-fold) [see Drug Interactions (7)].
+Fentanyl (CYP3A4 substrate): In an independent published study, concomitant use of voriconazole (400 mg every 12 hours on Day 1, then 200 mg every 12 hours on Day 2) with a single intravenous dose of fentanyl (5 µg/kg) resulted in an increase in the mean AUC0-∞ of fentanyl by 1.4-fold (range 0.81- to 2.04-fold) [see Drug Interactions (7)].
 
 Oxycodone (CYP3A4 substrate): In an independent published study, coadministration of multiple doses of oral voriconazole (400 mg every 12 hours, on Day 1 followed by five doses of 200 mg every 12 hours on Days 2 to 4) with a single 10 mg oral dose of oxycodone on Day 3 resulted in an increase in the mean Cmax and AUC0–∞ of oxycodone by 1.7-fold (range 1.4- to 2.2-fold) and 3.6-fold (range 2.7- to 5.6-fold), respectively.
 The mean elimination half-life of oxycodone was also increased by 2.0-fold (range 1.4- to 2.5-fold) [see Drug Interactions (7)].
 
 Cyclosporine (CYP3A4 substrate)–In stable renal transplant recipients receiving chronic cyclosporine therapy, concomitant administration of oral voriconazole (200 mg every 12 hours for 8 days) increased cyclosporine Cmax and AUCτ an average of 1.1 times (90% CI: 0.9, 1.41) and 1.7 times (90% CI: 1.5, 2.0), respectively, as compared to when cyclosporine was administered without voriconazole [see Drug Interactions (7)].
 
-Methadone (CYP3A4, CYP2C19, CYP2C9 substrate)–Repeat dose administration of oral voriconazole (400 mg every 12 hours for 1 day, then 200 mg every 12 hours for 4 days) increased the Cmax and AUCτ of pharmacologically active Rmethadone by 31% (90% CI: 22%, 40%) and 47% (90% CI: 38%, 57%), respectively, in subjects receiving a methadone maintenance dose (30–100 mg every 24 hours).
+Methadone (CYP3A4, CYP2C19, CYP2C9 substrate)–Repeat dose administration of oral voriconazole (400 mg every 12 hours for 1 day, then 200 mg every 12 hours for 4 days) increased the Cmax and AUCτ of pharmacologically active Rmethadone by 31% (90% CI: 22%, 40%) and 47% (90% CI: 38%, 57%), respectively, in subjects receiving a methadone maintenance dose (30-100 mg every 24 hours).
 The Cmax and AUC of (S)-methadone increased by 65% (90% CI: 53%, 79%) and 103% (90% CI: 85%, 124%), respectively [see Drug Interactions (7)].
 
 Tacrolimus (CYP3A4 substrate)–Repeat oral dose administration of voriconazole (400 mg every 12 hours × 1 day, then 200 mg every 12 hours × 6 days) increased tacrolimus (0.1 mg/kg single dose) Cmax and AUCτ in healthy subjects by an average of 2-fold (90% CI: 1.9, 2.5) and 3-fold (90% CI: 2.7, 3.8), respectively [see Drug Interactions (7)].
@@ -244,7 +244,7 @@ Efavirenz, a non-nucleoside reverse transcriptase inhibitor (CYP450 inducer; CYP
 Steady state efavirenz (400 mg PO every 24 hours) decreased the steady state Cmax and AUCτ of voriconazole (400 mg PO every 12 hours for 1 day, then 200 mg PO every 12 hours for 8 days) by an average of 61% and 77%, respectively, in healthy male subjects.
 Voriconazole at steady state (400 mg PO every 12 hours for 1 day, then 200 mg every 12 hours for 8 days) increased the steady state Cmax and AUCτ of efavirenz (400 mg PO every 24 hours for 9 days) by an average of 38% and 44%, respectively, in healthy subjects.
 
-The pharmacokinetics of adjusted doses of voriconazole and efavirenz were studied in healthy male subjects following administration of voriconazole (400 mg PO every 12 hours on Days 2 to 7) with efavirenz (300 mg PO every 24 hours on Days 1–7), relative to steady state administration of voriconazole (400 mg for 1 day, then 200 mg PO every 12 hours for 2 days) or efavirenz (600 mg every 24 hours for 9 days).
+The pharmacokinetics of adjusted doses of voriconazole and efavirenz were studied in healthy male subjects following administration of voriconazole (400 mg PO every 12 hours on Days 2 to 7) with efavirenz (300 mg PO every 24 hours on Days 1-7), relative to steady state administration of voriconazole (400 mg for 1 day, then 200 mg PO every 12 hours for 2 days) or efavirenz (600 mg every 24 hours for 9 days).
 Coadministration of voriconazole 400 mg every 12 hours with efavirenz 300 mg every 24 hours, decreased voriconazole AUCτ by 7% (90% CI: -23%, 13%) and increased Cmax by 23% (90% CI: -1%, 53%); efavirenz AUCτ was increased by 17% (90% CI: 6%, 29%) and Cmax was equivalent [see Dosage and Administration (2.7), Contraindications (4), and Drug Interactions (7)].
 
 Phenytoin (CYP2C9 substrate and potent CYP450 inducer)–Repeat dose administration of phenytoin (300 mg once daily) decreased the steady state Cmax and AUCτ of orally administered voriconazole (200 mg every 12 hours × 14 days) by an average of 50% and 70%, respectively, in healthy subjects.
@@ -306,7 +306,7 @@ For specific information regarding susceptibility test interpretive criteria and
 ## 12.5 Pharmacogenomics
 
 CYP2C19, significantly involved in the metabolism of voriconazole, exhibits genetic polymorphism.
-Approximately 15–20% of Asian populations may be expected to be poor metabolizers.
-For Caucasians and Blacks, the prevalence of poor metabolizers is 3–5%.
+Approximately 15-20% of Asian populations may be expected to be poor metabolizers.
+For Caucasians and Blacks, the prevalence of poor metabolizers is 3-5%.
 Studies conducted in Caucasian and Japanese healthy subjects have shown that poor metabolizers have, on average, 4-fold higher voriconazole exposure (AUCτ) than their homozygous extensive metabolizer counterparts.
 Subjects who are heterozygous extensive metabolizers have, on average, 2-fold higher voriconazole exposure than their homozygous extensive metabolizer counterparts [see Clinical Pharmacology (12.3)].

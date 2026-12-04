@@ -9,15 +9,16 @@
     2. •Ergot alkaloids (e.g., ergotamine, dihydroergotamine)
     3. •Finerenone
     4. •Ivabradine
-    5. •Lurasidone
-    6. •Naloxegol
-    7. •Pimozide
-    8. •Quinidine
-    9. •Rifabutin [see Clinical Pharmacology (12.3)]
-    10. •Sirolimus [see Clinical Pharmacology (12.3)]
-    11. •Tolvaptan
-    12. •Venetoclax: Coadministration at initiation and during the ramp-up phase is contraindicated in patients with chronic lymphocytic leukemia (CLL) or small lymphocytic lymphoma (SLL) due to the potential for increased risk of tumor lysis syndrome [see Drug Interactions (7)].
-    13. •Voclosporin
+    5. •Lonafarnib
+    6. •Lurasidone
+    7. •Naloxegol
+    8. •Pimozide
+    9. •Quinidine
+    10. •Rifabutin [see Clinical Pharmacology (12.3)]
+    11. •Sirolimus [see Clinical Pharmacology (12.3)]
+    12. •Tolvaptan
+    13. •Venetoclax: Coadministration at initiation and during the ramp-up phase is contraindicated in patients with chronic lymphocytic leukemia (CLL) or small lymphocytic lymphoma (SLL) due to the potential for increased risk of tumor lysis syndrome [see Drug Interactions (7)].
+    14. •Voclosporin
   - 2.Concomitant use of VFEND is contraindicated with drugs and herbal products that induce CYP2C19, CYP2C9, and/or CYP3A4 and for which significantly reduced voriconazole plasma concentrations may be associated with loss of efficacy [see Drug Interactions (7)]:
     1. •Carbamazepine
     2. •Efavirenz Concomitant use with efavirenz dosages of 400 mg every 24 hours or higher is contraindicated [see Clinical Pharmacology (12.3)].

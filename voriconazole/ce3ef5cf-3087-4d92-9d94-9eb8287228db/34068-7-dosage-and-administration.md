@@ -51,7 +51,7 @@ Table 1: Recommended Dosing Regimen (Adults)
 | --- | --- | --- | --- | --- |
 | Infection | Loading Dose | Maintenance DoseIncrease dose when VFEND is coadministered with phenytoin or efavirenz (7); Decrease dose in patients with hepatic impairment (2.5),In healthy volunteer studies, the 200 mg oral every 12 hours dose provided an exposure (AUCτ) similar to a 3 mg/kg intravenous infusion every 12 hours dose; the 300 mg oral every 12 hours dose provided an exposure (AUCτ) similar to a 4 mg/kg intravenous infusion every 12 hours dose (12). |  |  |
 | Invasive AspergillosisIn a clinical study of IA, the median duration of intravenous VFEND therapy was 10 days (range 2 to 85 days). The median duration of oral VFEND therapy was 76 days (range 2 to 232 days) (14.1). | 6 mg/kg every 12 hours for the first 24 hours | 4 mg/kg every 12 hours | 200 mg every 12 hours | 5 mL every 12 hours |
-| Candidemia in nonneutropenic patients and other deep tissue Candida infections | 6 mg/kg every 12 hours for the first 24 hours | 3–4 mg/kg every 12 hoursIn clinical trials, patients with candidemia received 3 mg/kg intravenous infusion every 12 hours as primary therapy, while patients with other deep tissue Candida infections received 4 mg/kg every 12 hours as salvage therapy. Appropriate dose should be based on the severity and nature of the infection. | 200 mg every 12 hours | 5 mL every 12 hours |
+| Candidemia in nonneutropenic patients and other deep tissue Candida infections | 6 mg/kg every 12 hours for the first 24 hours | 3-4 mg/kg every 12 hoursIn clinical trials, patients with candidemia received 3 mg/kg intravenous infusion every 12 hours as primary therapy, while patients with other deep tissue Candida infections received 4 mg/kg every 12 hours as salvage therapy. Appropriate dose should be based on the severity and nature of the infection. | 200 mg every 12 hours | 5 mL every 12 hours |
 | Esophageal Candidiasis | Not EvaluatedNot evaluated in patients with EC. | Not Evaluated | 200 mg every 12 hours | 5 mL every 12 hours |
 | Scedosporiosis and Fusariosis | 6 mg/kg every 12 hours for the first 24 hours | 4 mg/kg every 12 hours | 200 mg every 12 hours | 5 mL every 12 hours |
 
@@ -79,7 +79,7 @@ Table 2: Recommended Dosing Regimen for Pediatric Patients 2 to less than 12 yea
 
 Initiate therapy with an intravenous infusion regimen.
 Consider an oral regimen only after there is a significant clinical improvement.
-Note that an 8 mg/kg intravenous dose will provide voriconazole exposure approximately 2-fold higher than a 9 mg/kg oral dose.
+Note that an 8 mg/kg intravenous dose will provide voriconazole exposure approximately 2‑fold higher than a 9 mg/kg oral dose.
 
 The oral dose recommendation for children is based on studies in which VFEND was administered as the powder for oral suspension formulation.
 Bioequivalence between the VFEND powder for oral suspension and VFEND tablets has not been investigated in a pediatric population.
@@ -106,7 +106,7 @@ Adults
 
 The maintenance dose of VFEND should be reduced in adult patients with mild to moderate hepatic impairment, Child-Pugh Class A and B. There are no PK data to allow for dosage adjustment recommendations in patients with severe hepatic impairment (Child-Pugh Class C).
 
-Duration of therapy should be based on the severity of the patient's underlying disease, recovery from immunosuppression, and clinical response.
+Duration of therapy should be based on the severity of the patient’s underlying disease, recovery from immunosuppression, and clinical response.
 
 Adult patients with baseline liver function tests (ALT, AST) of up to 5 times the upper limit of normal (ULN) were included in the clinical program.
 Dose adjustments are not necessary for adult patients with this degree of abnormal liver function, but continued monitoring of liver function tests for further elevations is recommended [see Warnings and Precautions (5.1)].
@@ -159,7 +159,7 @@ Dilution
 VFEND must be infused over 1 to 3 hours, at a concentration of 5 mg/mL or less.
 Therefore, the required volume of the 10 mg/mL VFEND concentrate should be further diluted as follows (appropriate diluents listed below):
 
-1. 1.Calculate the volume of 10 mg/mL VFEND concentrate required based on the patient's weight (see Table 3).
+1. 1.Calculate the volume of 10 mg/mL VFEND concentrate required based on the patient’s weight (see Table 3).
 2. 2.In order to allow the required volume of VFEND concentrate to be added, withdraw and discard at least an equal volume of diluent from the infusion bag or bottle to be used.
    The volume of diluent remaining in the bag or bottle should be such that when the 10 mg/mL VFEND concentrate is added, the final concentration is not less than 0.5 mg/mL nor greater than 5 mg/mL.
 3. 3.Using a suitable size syringe and aseptic technique, withdraw the required volume of VFEND concentrate from the appropriate number of vials and add to the infusion bag or bottle.

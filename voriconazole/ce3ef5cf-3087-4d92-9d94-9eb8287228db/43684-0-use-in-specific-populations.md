@@ -13,17 +13,17 @@ Rats exposed to voriconazole from implantation to weaning experienced increased 
 If this drug is used during pregnancy, or if the patient becomes pregnant while taking this drug, inform the patient of the potential hazard to the fetus [see Warnings and Precautions (5.9)].
 
 The background risk of major birth defects and miscarriage for the indicated populations is unknown.
-In the U.S. general population, the estimated background risk of major birth defects and miscarriage in clinically recognized pregnancies is 2–4% and 15–20% respectively.
+In the U.S. general population, the estimated background risk of major birth defects and miscarriage in clinically recognized pregnancies is 2-4% and 15-20% respectively.
 
 Data
 
 Animal Data
 
-Voriconazole was administered orally to pregnant rats during organogenesis (gestation days 6–17) at 10, 30, and 60 mg/kg/day..Voriconazole was associated with increased incidences of the malformations hydroureter and hydronephrosis at 10 mg/kg/day or greater, approximately 0.3 times the recommended human dose (RMD) based on body surface area comparisons, and cleft palate at 60 mg/kg, approximately 2 times the RMD based on body surface area comparisons.
+Voriconazole was administered orally to pregnant rats during organogenesis (gestation days 6-17) at 10, 30, and 60 mg/kg/day..Voriconazole was associated with increased incidences of the malformations hydroureter and hydronephrosis at 10 mg/kg/day or greater, approximately 0.3 times the recommended human dose (RMD) based on body surface area comparisons, and cleft palate at 60 mg/kg, approximately 2 times the RMD based on body surface area comparisons.
 Reduced ossification of sacral and caudal vertebrae, skull, pubic, and hyoid bone, supernumerary ribs, anomalies of the sternebrae, and dilatation of the ureter/renal pelvis were also observed at doses of 10 mg/kg or greater.
 There was no evidence of maternal toxicity at any dose.
 
-Voriconazole was administered orally to pregnant rabbits during the period of organogenesis (gestation days 7–19) at 10, 40, and 100 mg/kg/day.
+Voriconazole was administered orally to pregnant rabbits during the period of organogenesis (gestation days 7-19) at 10, 40, and 100 mg/kg/day.
 Voriconazole was associated with increased post-implantation loss and decreased fetal body weight, in association with maternal toxicity (decreased body weight gain and food consumption) at 100 mg/kg/day (6 times the RMD based on body surface area comparisons).
 Fetal skeletal variations (increases in the incidence of cervical rib and extra sternebral ossification sites) were observed at 100 mg/kg/day.
 
@@ -35,7 +35,7 @@ Voriconazole prolonged the duration of gestation and labor and produced dystocia
 Risk Summary
 
 No data are available regarding the presence of voriconazole in human milk, the effects of voriconazole on the breastfed infant, or the effects on milk production.
-The developmental and health benefits of breastfeeding should be considered along with the mother's clinical need for VFEND and any potential adverse effects on the breastfed child from VFEND or from the underlying maternal condition.
+The developmental and health benefits of breastfeeding should be considered along with the mother’s clinical need for VFEND and any potential adverse effects on the breastfed child from VFEND or from the underlying maternal condition.
 
 ## 8.3 Females and Males of Reproductive Potential
 

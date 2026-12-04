@@ -53,7 +53,7 @@ VFEND has been associated with photosensitivity skin reaction.
 Patients, including pediatric patients, should avoid exposure to direct sunlight during VFEND treatment and should use measures such as protective clothing and sunscreen with high sun protection factor (SPF).
 If phototoxic reactions occur, the patient should be referred to a dermatologist and VFEND discontinuation should be considered.
 If VFEND is continued despite the occurrence of phototoxicity-related lesions, dermatologic evaluation should be performed on a systematic and regular basis to allow early detection and management of premalignant lesions.
-Squamous cell carcinoma of the skin (including cutaneous SCC in situ, or Bowen's disease) and melanoma have been reported during long-term VFEND therapy in patients with photosensitivity skin reactions.
+Squamous cell carcinoma of the skin (including cutaneous SCC in situ, or Bowen’s disease) and melanoma have been reported during long-term VFEND therapy in patients with photosensitivity skin reactions.
 If a patient develops a skin lesion consistent with premalignant skin lesions, squamous cell carcinoma or melanoma, VFEND should be discontinued.
 In addition, VFEND has been associated with photosensitivity related skin reactions such as pseudoporphyria, cheilitis, and cutaneous lupus erythematosus, as well as increased risk of skin toxicity with concomitant use of methotrexate, a drug associated with ultraviolet (UV) reactivation.
 There is the potential for this risk to be observed with other drugs associated with UV reactivation.
@@ -77,10 +77,10 @@ Reversible cases of azole-induced adrenal insufficiency have been reported in pa
 Adrenal insufficiency has been reported in patients receiving azoles with or without concomitant corticosteroids.
 In patients receiving azoles without corticosteroids adrenal insufficiency is related to direct inhibition of steroidogenesis by azoles.
 In patients taking corticosteroids, voriconazole associated CYP3A4 inhibition of their metabolism may lead to corticosteroid excess and adrenal suppression [see Drug Interactions (7) and Clinical Pharmacology (12.3)].
-Cushing's syndrome with and without subsequent adrenal insufficiency has also been reported in patients receiving VFEND concomitantly with corticosteroids.
+Cushing’s syndrome with and without subsequent adrenal insufficiency has also been reported in patients receiving VFEND concomitantly with corticosteroids.
 
 Patients receiving VFEND and corticosteroids (via all routes of administration) should be carefully monitored for adrenal dysfunction both during and after VFEND treatment.
-Patients should be instructed to seek immediate medical care if they develop signs and symptoms of Cushing's syndrome or adrenal insufficiency.
+Patients should be instructed to seek immediate medical care if they develop signs and symptoms of Cushing’s syndrome or adrenal insufficiency.
 
 ## 5.9 Embryo-Fetal Toxicity
 
