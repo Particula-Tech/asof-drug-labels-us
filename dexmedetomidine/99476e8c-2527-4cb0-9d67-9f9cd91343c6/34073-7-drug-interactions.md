@@ -2,11 +2,14 @@
 
 ## 7.1 Drugs that Prolong the QT Interval
 
-Concomitant use of drugs that prolong the QT interval may add to the QT-prolonging effects of IGALMI and increase the risk of cardiac arrhythmia.
-Avoid the use of IGALMI in combination with other drugs known to prolong the QT interval [see Warnings and Precautions (5.2)].
+Avoid concomitant use of IGALMI with other drugs known to prolong the QTc interval.
+Concomitant use of IGALMI with other products that prolong the QTc interval may result in additive QTc prolongation and increase the risk of cardiac arrhythmia [see Warnings and Precautions (5.2) and Clinical Pharmacology (12.2)].
 
 ## 7.2 Anesthetics, Sedatives, Hypnotics, and Opioids
 
-Concomitant use of IGALMI with anesthetics, sedatives, hypnotics, or opioids is likely to lead to enhanced CNS depressant effects.
-Specific studies with another dexmedetomidine product given intravenously have confirmed these effects with sevoflurane, isoflurane, propofol, alfentanil, and midazolam.
-Due to possible enhanced CNS effects when given concomitantly with IGALMI, consider a reduction in dosage of IGALMI or the concomitant anesthetic, sedative, hypnotic, or opioid.
+In the healthcare supervised setting, consider reducing the dosage of IGALMI or the concomitant anesthetic, sedative, hypnotic, or opioid, and monitor for central nervous system (CNS) depression [see Dosage and Administration (2.2)].
+
+In the unsupervised setting, avoid concomitant use of IGALMI with sedative, hypnotic, or opioid.
+[see Dosage and Administration (2.3) and Patient Counseling Information (17)].
+
+Due to additive pharmacologic effects, concomitant use of IGALMI with anesthetics, sedatives, hypnotics, or opioids may increase the risk of CNS depression, including sedation and somnolence.

@@ -1,29 +1,31 @@
 # 16 HOW SUPPLIED/STORAGE AND HANDLING
 
-How Supplied
+## 16.1 How Supplied
 
-Unsupervised Setting
+IGALMI (dexmedetomidine) sublingual film is supplied as a blue, rectangular sublingual film containing two darker blue spots.
+The film for use in the unsupervised setting is also imprinted with “D12” in black.
+Films are packaged individually in heat-sealed foil pouches.
 
-IGALMI (dexmedetomidine) sublingual film for the unsupervised setting is supplied as a blue rectangular sublingual film, containing on its surface two darker blue spots, and black imprinting D12 in a dose strengths of 120 mcg.
+IGALMI is available in configurations intended for use in either the unsupervised setting or the healthcare supervised setting.
+The available strengths and package configurations for each setting are provided in Table 7 (Healthcare Supervised) and Table 8 (Unsupervised).
 
-IGALMI is packaged as individual films in heat-sealed child resistant foil pouches in 10-count films per carton
+Table 7: IGALMI Sublingual Film Packaging Configurations – Healthcare Supervised Setting
 
-- 120 mcg 10-count NDA #81092-0120-1
+| Strength | Film Description | Package Configuration | NDC |
+| --- | --- | --- | --- |
+| 120 mcg | Blue rectangular film with two darker blue spots | Carton of 10 individual foil-pouch films | 81092-1120-1 |
+| 120 mcg | Blue rectangular film with two darker blue spots | Carton of 30 individual foil-pouch films | 81092-1120-3 |
+| 180 mcg | Blue rectangular film with two darker blue spots | Carton of 10 individual foil-pouch films | 81092-1180-1 |
+| 180 mcg | Blue rectangular film with two darker blue spots | Carton of 30 individual foil-pouch films | 81092-1180-3 |
 
-Healthcare Supervised setting
+Table 8: IGALMI Sublingual Film Packaging Configurations – Unsupervised Setting
 
-IGALMI (dexmedetomidine) sublingual film for the healthcare supervised setting is supplied as a blue rectangular sublingual film, containing on its surface two darker blue spots in dose strengths of 120 mcg and 180 mcg and is packaged as individual films in heat-sealed foil pouches in 10-count and 30-count films per carton.
-The NDC number for each packaging configuration is:
+| Strength | Film Description | Package Configuration | NDC |
+| --- | --- | --- | --- |
+| 120 mcg | Blue rectangular film with two darker blue spots and black imprint “D12” | Carton of 10 individual foil-pouch films, child-resistant | 81092-0120-1 |
 
-- 120 mcg 10-count NDC # 81092-1120-1
-- 120 mcg 30-count NDC # 81092-1120-3
-- 180 mcg 10-count NDC # 81092-1180-1
-- 180 mcg 30-count NDC # 81092-1180-3
+## 16.2 Storage and Handling
 
-Storage and Handling
-
-Store at controlled room temperature, 20°C to 25°C (68°F to 77°F).
-Excursions permitted from 15°C to 30°C (59°F to 86°F).
-See USP Controlled Room Temperature.
+Store IGALMI at 20°C to 25°C (68°F to 77°F); excursions permitted between 15°C and 30°C (59°F and 86°F) [see USP Controlled Room Temperature].
 
 Keep IGALMI in the foil pouch until ready to administer.
