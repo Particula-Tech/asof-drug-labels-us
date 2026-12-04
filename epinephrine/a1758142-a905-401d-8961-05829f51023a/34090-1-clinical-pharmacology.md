@@ -29,7 +29,8 @@ Results following one dose of all epinephrine products demonstrated an increase 
 The median/mean increase in SBP and PR for neffy were within the range of both epinephrine injection treatments during the first 10 minutes post-dose.
 Thereafter, the median/mean SBP and PR responses for neffy were higher than both epinephrine injection treatments through 60 minutes post-dose.
 
-Figure 2: Median Pulse Rate (PR) and Systolic Blood Pressure (SBP) Change from Baseline Following One Dose of Epinephrine in Healthy Subjects [Study 1]
+| Figure 2: Median Pulse Rate (PR) and Systolic Blood Pressure (SBP) Change from Baseline Following One Dose of Epinephrine in Healthy Subjects [Study 1] |  |
+| --- | --- |
 
 Results following two nasal doses of neffy (in the same naris or opposite nares) in comparison to two intramuscular doses of epinephrine injection (using an auto-injector) showed a similar trend in median/mean SBP and PR responses.
 

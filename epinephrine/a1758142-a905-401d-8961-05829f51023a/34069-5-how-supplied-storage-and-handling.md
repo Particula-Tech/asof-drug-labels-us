@@ -6,10 +6,10 @@ Neffy (epinephrine nasal spray) is available in 1 mg and 2 mg strengths as descr
 
 Table 4: Neffy Strengths and Package Configurations
 
-| Strength | Package Configuration | NDC |
+| Strength | Package Configuration (Contents in a Carton) | NDC |
 | --- | --- | --- |
-| 1 mg/0.1 mL | Carton containing two (2) blister packages each with a single-dose nasal spray for 1 time use | NDC 82580-010-02 |
-| 2 mg/0.1 mL | Carton containing two (2) blister packages each with a single-dose nasal spray for 1 time use | NDC 82580-020-02 |
+| 1 mg/0.1 mL | two (2) blister packages each with a single-dose nasal sprayone neffy carry case | NDC 82580-010-02 |
+| 2 mg/0.1 mL | two (2) blister packages each with a single-dose nasal sprayone neffy carry case | NDC 82580-020-02 |
 
 Storage and Handling
 
