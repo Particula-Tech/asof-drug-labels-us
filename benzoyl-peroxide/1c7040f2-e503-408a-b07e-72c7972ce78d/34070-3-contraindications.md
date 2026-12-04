@@ -1,10 +1,7 @@
 # 4 CONTRAINDICATIONS
 
-## 4.1 Hypersensitivity
+Clindamycin phosphate and benzoyl peroxide gel is contraindicated in patients:
 
-Clindamycin Phosphate and Benzoyl Peroxide Gel, 1.2%/5% is contraindicated in those individuals who have shown hypersensitivity to clindamycin, benzoyl peroxide, any components of the formulation, or lincomycin.
-Anaphylaxis, as well as allergic reactions leading to hospitalization, has been reported in postmarketing use with clindamycin phosphate and benzoyl peroxide gel, 1.2%/5% [see Adverse Reactions (6.2)].
-
-## 4.2 Colitis/Enteritis
-
-Clindamycin Phosphate and Benzoyl Peroxide Gel, 1.2%/5% is contraindicated in those individuals with a history of regional enteritis, ulcerative colitis, pseudomembranous colitis, or antibiotic-associated colitis [see Warnings and Precautions (5.1)].
+- •Who have demonstrated hypersensitivity to clindamycin, benzoyl peroxide, any components of clindamycin phosphate and benzoyl peroxide gel, or lincomycin.
+  Anaphylaxis, as well as other allergic reactions leading to hospitalization, have been reported in postmarketing use with clindamycin phosphate and benzoyl peroxide gel [see Adverse Reactions (6.2)].
+- •With a history of regional enteritis, ulcerative colitis, pseudomembranous colitis, or antibiotic-associated colitis [see Warnings and Precautions (5.1)].

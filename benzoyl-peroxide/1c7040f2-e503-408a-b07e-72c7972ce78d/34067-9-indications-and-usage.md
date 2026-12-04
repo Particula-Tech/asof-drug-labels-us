@@ -1,9 +1,7 @@
 # 1 INDICATIONS AND USAGE
 
-## 1.1 Indication
+Clindamycin phosphate and benzoyl peroxide gel is indicated for the topical treatment of inflammatory acne vulgaris in patients 12 years and older.
 
-Clindamycin Phosphate and Benzoyl Peroxide Gel, 1.2%/5% is indicated for the topical treatment of inflammatory acne vulgaris in patients 12 years and older.
+Limitations of Use
 
-## 1.2 Limitations of Use
-
-Clindamycin Phosphate and Benzoyl Peroxide Gel, 1.2%/5% has not been demonstrated to have any additional benefit when compared with benzoyl peroxide alone in the same vehicle when used for the treatment of non-inflammatory acne.
+When compared with the use of benzoyl peroxide alone in the same vehicle, clindamycin phosphate and benzoyl peroxide gel has not demonstrated any additional benefit for the treatment of non-inflammatory acne vulgaris.
