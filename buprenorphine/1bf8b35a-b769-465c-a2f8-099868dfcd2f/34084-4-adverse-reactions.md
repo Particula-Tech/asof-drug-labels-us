@@ -118,3 +118,5 @@ Hypoglycemia: Cases of hypoglycemia have been reported in patients taking opioid
 Most reports were in patients with at least one predisposing risk factor (e.g., diabetes).
 
 Opioid-Induced Esophageal Dysfunction (OIED): Cases of OIED have been reported in patients taking opioids and may occur more frequently in patients taking higher doses of opioids, and/or in patients taking opioids longer term.
+
+Urinary Retention: Cases of urinary retention have been reported with buprenorphine, including cases requiring bladder catheterization.

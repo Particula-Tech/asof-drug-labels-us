@@ -31,6 +31,6 @@ Distributed by: Hikma Pharmaceuticals USA Inc.
 
 Berkeley Heights, NJ 07922
 
-C50000231/13b
+C50000231/13c
 
-Revised January 2026
+Revised November 2026
