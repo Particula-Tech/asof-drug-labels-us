@@ -74,7 +74,7 @@ No conclusion can be made based on these findings due to the small number of sam
 
 Drug-Drug Interactions
 
-Table 5: Effect of Coadministered Drugs on the Pharmacokinetics of Pravastatin
+Table 3: Effect of Coadministered Drugs on the Pharmacokinetics of Pravastatin
 
 | Coadministered Drug and Dosing Regimen | Dose (mg) | Change in AUC | Change in Cmax |
 | --- | --- | --- | --- |
@@ -102,12 +102,12 @@ Table 5: Effect of Coadministered Drugs on the Pharmacokinetics of Pravastatin
 | Grapefruit juice | 40 mg single dose | ↓1.8% | ↑3.7% |
 | BID = twice daily; OD = once daily; QID = four times daily |  |  |  |
 
-Table 6: Effect of Pravastatin on the Pharmacokinetics of Coadministered Drugs
+Table 4: Effect of Pravastatin on the Pharmacokinetics of Coadministered Drugs
 
-| Pravastatin Dosing Regimen | Name and Dose | Change in AUC | Change in Cmax |  |  |  |  |
-| --- | --- | --- | --- | --- | --- | --- | --- |
-| 20 mg BID for 6 days | Warfarin 5 mg OD for 6 days Change in mean prothrombin time | ↑17% ↑0.4 sec | ↑15% |  |  |  |  |
-| 20 mg OD for 9 days | Digoxin 0.2 mg OD for 9 days | ↑4.6% | ↑5.3% |  |  |  |  |
-| 20 mg BID for 4 weeks 10 mg BID for 4 weeks 5 mg BID for 4 weeks | Antipyrine 1.2 g single dose | ↑3% ↑1.6% ↑ Less than 1% | Not Reported |  |  |  |  |
-| 20 mg OD for 4 days | Kaletra 400 mg/100 mg BID for 14 days | No change | No change |  |  |  |  |
-| BID = twice daily; OD = once daily |  |  |  |  |  |  |  |
+| Pravastatin Dosing Regimen | Name and Dose | Change in AUC | Change in Cmax |
+| --- | --- | --- | --- |
+| 20 mg BID for 6 days | Warfarin 5 mg OD for 6 days Change in mean prothrombin time | ↑17% ↑0.4 sec | ↑15% |
+| 20 mg OD for 9 days | Digoxin 0.2 mg OD for 9 days | ↑4.6% | ↑5.3% |
+| 20 mg BID for 4 weeks 10 mg BID for 4 weeks 5 mg BID for 4 weeks | Antipyrine 1.2 g single dose | ↑3% ↑1.6% ↑ Less than 1% | Not Reported |
+| 20 mg OD for 4 days | Kaletra 400 mg/100 mg BID for 14 days | No change | No change |
+| BID = twice daily; OD = once daily |  |  |  |

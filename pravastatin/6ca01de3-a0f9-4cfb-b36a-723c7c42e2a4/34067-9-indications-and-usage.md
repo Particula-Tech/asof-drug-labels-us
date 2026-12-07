@@ -6,5 +6,5 @@
    3. 3.As an adjunct to diet to reduce LDL-C in adults with primary hyperlipidemia.
    4. 4.As an adjunct to diet to reduce LDL-C in pediatric patients ages 8 years and older with heterozygous familial hypercholesterolemia (HeFH).
    5. 5.As an adjunct to diet for the treatment of adults with:
-      1. •Primary dysbetalipoproteinemia.
-      2. •Hypertriglyceridemia.
+      1. 1.Primary dysbetalipoproteinemia.
+      2. 2.Hypertriglyceridemia.

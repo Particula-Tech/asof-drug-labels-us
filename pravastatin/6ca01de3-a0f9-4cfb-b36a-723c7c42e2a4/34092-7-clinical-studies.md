@@ -21,7 +21,7 @@ Treatment with pravastatin sodium significantly reduced the risk for total morta
 The risk reduction due to treatment with pravastatin sodium on CHD mortality was consistent regardless of age.
 Pravastatin sodium significantly reduced the risk for total mortality (by reducing CHD death) and CHD events (CHD mortality or nonfatal MI) in patients who qualified with a history of either MI or hospitalization for unstable angina pectoris.
 
-Table 7: LIPID - Primary and Secondary Endpoints
+Table 5: LIPID - Primary and Secondary Endpoints
 
 | Event | Pravastatin Sodium 40 mg (N=4512) | Placebo (N=4502) | Risk Reduction | p-value |
 | --- | --- | --- | --- | --- |
@@ -44,17 +44,17 @@ At baseline, 84% of patients were receiving aspirin and 82% were taking antihype
 Median (25th, 75th percentile) percent changes from baseline after 6 months of pravastatin treatment in Total-C, LDL-C, TG, and HDL-C were −22 (−28.4, −14.9), −32.4 (−39.9, −23.7), −11 (−26.5, 8.6), and 5.1 (−2.9, 12.7), respectively.
 Treatment with pravastatin sodium significantly reduced the rate of first recurrent coronary events (either CHD death or nonfatal MI), the risk of undergoing revascularization procedures (PTCA, CABG), and the risk for stroke or TIA (see Table 8).
 
-Table 8: CARE - Primary and Secondary Endpoints
+Table 6: CARE - Primary and Secondary Endpoints
 
-| Event | Pravastatin Sodium 40 mg (N=2081) | Placebo (N=2078) | Risk Reduction | p-value |  |  |  |  |  |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-|  | Number (%) of Subjects |  |  |  |  |  |  |  |  |
-| Primary Endpoint |  |  |  |  |  |  |  |  |  |
-| CHD mortality or nonfatal MIa | 212 (10.2) | 274 (13.2) | 24% | 0.003 |  |  |  |  |  |
-| Secondary Endpoints |  |  |  |  |  |  |  |  |  |
-| Myocardial revascularization procedures (CABG or PTCA) | 294 (14.1) | 391 (18.8) | 27% | <0.001 |  |  |  |  |  |
-| Stroke or TIA | 93 (4.5) | 124 (6) | 26% | 0.029 |  |  |  |  |  |
-| a The risk reduction due to treatment with pravastatin sodium was consistent in both sexes. |  |  |  |  |  |  |  |  |  |
+| Event | Pravastatin Sodium 40 mg (N=2081) | Placebo (N=2078) | Risk Reduction | p-value |
+| --- | --- | --- | --- | --- |
+|  | Number (%) of Subjects |  |  |  |
+| Primary Endpoint |  |  |  |  |
+| CHD mortality or nonfatal MIa | 212 (10.2) | 274 (13.2) | 24% | 0.003 |
+| Secondary Endpoints |  |  |  |  |
+| Myocardial revascularization procedures (CABG or PTCA) | 294 (14.1) | 391 (18.8) | 27% | <0.001 |
+| Stroke or TIA | 93 (4.5) | 124 (6) | 26% | 0.029 |
+| a The risk reduction due to treatment with pravastatin sodium was consistent in both sexes. |  |  |  |  |
 
 Primary Hyperlipidemia
 
@@ -64,26 +64,26 @@ In a pooled analysis of 2 multicenter, double-blind, placebo-controlled studies 
 The 25th and 75th percentile changes from baseline in LDL-C for pravastatin sodium 80 mg were −43% and −30%.
 The efficacy results of the individual studies were consistent with the pooled data (see Table 9).
 
-Table 9: Primary Hyperlipidemia Trials: Dose Response of Pravastatin Sodium Once Daily Administration
+Table 7: Primary Hyperlipidemia Trials: Dose Response of Pravastatin Sodium Once Daily Administration
 
-| Dose | Total-C | LDL-C | HDL-C | TG |  |  |  |  |  |  |  |  |  |  |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-|  | Mean Percent Changes From Baseline After 8 Weeksa |  |  |  |  |  |  |  |  |  |  |  |  |  |
-| Placebo (N=36) | −3% | −4% | +1% | −4% |  |  |  |  |  |  |  |  |  |  |
-| 10 mg (N=18) | −16% | −22% | +7% | −15% |  |  |  |  |  |  |  |  |  |  |
-| 20 mg (N=19) | −24% | −32% | +2% | −11% |  |  |  |  |  |  |  |  |  |  |
-| 40 mg (N=18) | −25% | −34% | +12% | −24% |  |  |  |  |  |  |  |  |  |  |
-|  | Mean Percent Changes From Baseline After 6 Weeksb |  |  |  |  |  |  |  |  |  |  |  |  |  |
-| Placebo (N=162) | 0% | −1% | −1% | +1% |  |  |  |  |  |  |  |  |  |  |
-| 80 mg (N=277) | −27% | −37% | +3% | −19% |  |  |  |  |  |  |  |  |  |  |
-| a A multicenter, double-blind, placebo-controlled study. b Pooled analysis of 2 multicenter, double-blind, placebo-controlled studies. |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+| Dose | Total-C | LDL-C | HDL-C | TG |
+| --- | --- | --- | --- | --- |
+|  | Mean Percent Changes From Baseline After 8 Weeksa |  |  |  |
+| Placebo (N=36) | −3% | −4% | +1% | −4% |
+| 10 mg (N=18) | −16% | −22% | +7% | −15% |
+| 20 mg (N=19) | −24% | −32% | +2% | −11% |
+| 40 mg (N=18) | −25% | −34% | +12% | −24% |
+|  | Mean Percent Changes From Baseline After 6 Weeksb |  |  |  |
+| Placebo (N=162) | 0% | −1% | −1% | +1% |
+| 80 mg (N=277) | −27% | −37% | +3% | −19% |
+| a A multicenter, double-blind, placebo-controlled study. b Pooled analysis of 2 multicenter, double-blind, placebo-controlled studies. |  |  |  |  |
 
 Hypertriglyceridemia
 
 The response to pravastatin sodium in patients with hypertriglyceridemia (baseline TG >200 mg/dL and LDL-C <160 mg/dL) was evaluated in a subset of 429 patients from the CARE study.
 For pravastatin-treated subjects, the median (min, max) baseline TG level was 246 (200.5, 349.5) mg/dL (see Table 10).
 
-Table 10: Patients with Hypertriglyceridemia Median (25th, 75th percentile) % Change from Baseline
+Table 8: Patients with Hypertriglyceridemia Median (25th, 75th percentile) % Change from Baseline
 
 |  | Pravastatin 40 mg (N=429) | Placebo (N=430) |
 | --- | --- | --- |
@@ -97,7 +97,7 @@ Dysbetalipoproteinemia
 
 The response to pravastatin sodium in two double-blind crossover studies of 46 patients with genotype E2/E2 and dysbetalipoproteinemia is shown in Table 11.
 
-Table 11: Patients with Dysbetalipoproteinemia Median (min, max) % Change from Baseline
+Table 9: Patients with Dysbetalipoproteinemia Median (min, max) % Change from Baseline
 
 |  | Median (min, max) at Baseline (mg/dL) | Median % Change (min, max) Pravastatin 40 mg (N=20) |
 | --- | --- | --- |
@@ -128,15 +128,15 @@ The mean baseline LDL-C value was 239 mg/dL and 237 mg/dL in the pravastatin (ra
 Pravastatin sodium significantly decreased plasma levels of LDL-C, Total-C, and ApoB in both pediatric age groups (see Table 12).
 The effect of pravastatin sodium treatment in the 2 age groups was similar.
 
-Table 12: Lipid-Lowering Effects of Pravastatin Sodium in Pediatric Patients with Heterozygous Familial Hypercholesterolemia: Least-Squares Mean % Change from Baseline at Month 24 (Last Observation Carried Forward: Intent-to-Treat)a
+Table 10: Lipid-Lowering Effects of Pravastatin Sodium in Pediatric Patients with Heterozygous Familial Hypercholesterolemia: Least-Squares Mean % Change from Baseline at Month 24 (Last Observation Carried Forward: Intent-to-Treat)a
 
-|  | Pravastatin 20 mg (Aged 8 to 13 years) N=65 | Pravastatin 40 mg (Aged 14 to 18 years) N=41 | Combined Pravastatin (Aged 8 to 18 years) N=106 | Combined Placebo (Aged 8 to 18 years) N=108 | 95% CI of the Difference Between Combined Pravastatin and Placebo |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| LDL-C | −26.04b | −21.07b | −24.07b | −1.52 | (−26.74, −18.86) |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
-| TC | −20.75b | −13.08b | −17.72b | −0.65 | (−20.40, −13.83) |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
-| HDL-C | 1.04 | 13.71 | 5.97 | 3.13 | (−1.71, 7.43) |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
-| TG | −9.58 | −0.30 | −5.88 | −3.27 | (−13.95, 10.01) |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
-| ApoB (N) | −23.16b (61) | −18.08b (39) | −21.11b (100) | −0.97 (106) | (−24.29, −16.18) |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
-| a The above least-squares mean values were calculated based on log-transformed lipid values. b Significant at p≤0.0001 when compared with placebo. |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+|  | Pravastatin 20 mg (Aged 8 to 13 years) N=65 | Pravastatin 40 mg (Aged 14 to 18 years) N=41 | Combined Pravastatin (Aged 8 to 18 years) N=106 | Combined Placebo (Aged 8 to 18 years) N=108 | 95% CI of the Difference Between Combined Pravastatin and Placebo |
+| --- | --- | --- | --- | --- | --- |
+| LDL-C | −26.04b | −21.07b | −24.07b | −1.52 | (−26.74, −18.86) |
+| TC | −20.75b | −13.08b | −17.72b | −0.65 | (−20.40, −13.83) |
+| HDL-C | 1.04 | 13.71 | 5.97 | 3.13 | (−1.71, 7.43) |
+| TG | −9.58 | −0.30 | −5.88 | −3.27 | (−13.95, 10.01) |
+| ApoB (N) | −23.16b (61) | −18.08b (39) | −21.11b (100) | −0.97 (106) | (−24.29, −16.18) |
+| a The above least-squares mean values were calculated based on log-transformed lipid values. b Significant at p≤0.0001 when compared with placebo. |  |  |  |  |  |
 
 The mean achieved LDL-C was 186 mg/dL (range: 67 to 363 mg/dL) in the pravastatin sodium group k to 236 mg/dL (range: 105 to 438 mg/dL) in the placebo group.

@@ -9,7 +9,8 @@
 - Risk factors for myopathy include age 65 years or greater, uncontrolled hypothyroidism, renal impairment, concomitant use with certain other drugs (including other lipid-lowering therapies), and higher pravastatin sodium dosage [see Drug Interactions (7.1)].
 - Steps to Prevent or Reduce the Risk of Myopathy and Rhabdomyolysis
 - Pravastatin sodium is not recommended in patients taking gemfibrozil [see Drug Interactions (7)].
-  There are pravastatin sodium dosage restrictions for patients taking cyclosporin and select macrolide antibiotics [see Dosage and Administration (2.5)].
+  There are pravastatin sodium dosage restrictions for patients taking cyclosporin and select macrolide antibiotics [see Dosage and Administration (Error!
+  Hyperlink reference not valid.)].
   The following drugs when used concomitantly with pravastatin sodium may also increase the risk of myopathy and rhabdomyolysis: niacin, fibrates, and colchicine [see Drug Interactions (7)].
 - Discontinue pravastatin sodium if markedly elevated CK levels occur or myopathy is diagnosed or suspected.
   Muscle symptoms and CK increases may resolve if pravastatin sodium is discontinued.
