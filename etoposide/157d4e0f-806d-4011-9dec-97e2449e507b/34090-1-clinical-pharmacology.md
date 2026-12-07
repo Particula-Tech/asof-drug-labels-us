@@ -11,33 +11,33 @@ The predominant macromolecular effect of etoposide appears to be the induction o
 ## Pharmacokinetics
 
 On intravenous administration, the disposition of etoposide is best described as a biphasic process with a distribution half-life of about 1.5 hours and terminal elimination half-life ranging from 4 to 11 hours.
-Total body clearance values range from 33 to 48 mL/min or 16 to 36 mL/min/m2 and, like the terminal elimination half-life, are independent of dose over a range of 100 to 600 mg/m2.
+Total body clearance values range from 33 to 48 mL/min or 16 to 36 mL/min/m 2and, like the terminal elimination half-life, are independent of dose over a range of 100 to 600 mg/m 2.
 Over the same dose range, the areas under the plasma concentration vs. time curves (AUC) and the maximum plasma concentration (Cmax) values increase linearly with dose.
-Etoposide does not accumulate in the plasma following daily administration of 100 mg/m2 for 4 to 5 days.
+Etoposide does not accumulate in the plasma following daily administration of 100 mg/m 2for 4 or 5 days.
 
-The mean volumes of distribution at steady state fall in the range of 18 to 29 liters or 7 to 17 L/m2.
+The mean volumes of distribution at steady state fall in the range of 18 to 29 liters or 7 to 17 L/m 2.
 Etoposide enters the CSF poorly.
 Although it is detectable in CSF and intracerebral tumors, the concentrations are lower than in extracerebral tumors and in plasma.
 Etoposide concentrations are higher in normal lung than in lung metastases and are similar in primary tumors and normal tissues of the myometrium.
 In vitro, etoposide is highly protein bound (97%) to human plasma proteins.
 An inverse relationship between plasma albumin levels and etoposide renal clearance is found in children.
-In a study determining the effect of other therapeutic agents on the in vitro binding of carbon-14 labeled etoposide to human serum proteins, only phenylbutazone, sodium salicylate, and aspirin displaced protein-bound etoposide at concentrations achieved in vivo.
+In a study determining the effect of other therapeutic agents on the in vitrobinding of carbon-14 labeled etoposide to human serum proteins, only phenylbutazone, sodium salicylate, and aspirin displaced protein-bound etoposide at concentrations achieved in vivo.
 
 Etoposide binding ratio correlates directly with serum albumin in patients with cancer and in normal volunteers.
 The unbound fraction of etoposide significantly correlated with bilirubin in a population of cancer patients.
 Data have suggested a significant Inverse correlation between serum albumin concentration and free fraction of etoposide.
 (See PRECAUTIONS.)
 
-After intravenous administration of 14C-etoposide (100 to 124 mg/m2), mean recovery of radioactivity in the urine was 56% of the dose at 120 hours, 45% of which was excreted as etoposide: fecal recovery of radioactivity was 44% of the dose at 120 hours.
+After intravenous administration of 14C-etoposide (100 to 124 mg/m 2), mean recovery of radioactivity in the urine was 56% of the dose at 120 hours, 45% of which was excreted as etoposide: fecal recovery of radioactivity was 44% of the dose at 120 hours.
 
 In children, approximately 55% of the dose is excreted in the urine as etoposide in 24 hours.
-The mean renal clearance of etoposide is 7 to 10 mL/min/m2 or about 35% of the total body clearance over a dose range of 80 to 600 mg/m2.
+The mean renal clearance of etoposide is 7 to 10 mL/min/m 2or about 35% of the total body clearance over a dose range of 80 to 600 mg/m 2.
 Etoposide, therefore, is cleared by both renal and nonrenal processes, i.e., metabolism and biliary excretion.
 The effect of renal disease on plasma etoposide clearance is not known.
 
 Biliary excretion of unchanged drug and/or metabolites is an important route of etoposide elimination as fecal recovery of radioactivity is 44% of the intravenous dose.
 The hydroxy acid metabolite [4’-demethylepipodophyllic acid-9-(4,6-O-(R)-ethylidene-β-D-glucopyranoside)], formed by opening of the lactone ring, is found in the urine of adults and children.
-It is also present in human plasma, presumably as the trans isomer.
+It is also present in human plasma, presumably as the transisomer.
 Glucuronide and/or sulfate conjugates of etoposide are also excreted in human urine.
 Only 8% or less of an intravenous dose is excreted in the urine as radiolabeled metabolites of 14C-etoposide.
 In addition, O-demethylation of the dimethoxyphenol ring occurs through the CYP450 3A4 isoenzyme pathway to produce the corresponding catechol.
