@@ -10,6 +10,8 @@ Lurasidone Hydrochloride Tablets 40mg-dahej
 
 Lurasidone Hydrochloride Tablets 60mg-indrad
 
+Lurasidone Hydrochloride Tablets 60mg-dahej
+
 Lurasidone Hydrochloride Tablets 80 mg-indrad
 
 Lurasidone Hydrochloride Tablets 80 mg-dahej

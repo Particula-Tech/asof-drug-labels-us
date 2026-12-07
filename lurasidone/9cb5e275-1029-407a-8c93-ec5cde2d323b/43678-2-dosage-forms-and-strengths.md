@@ -1,8 +1,8 @@
 # 3 DOSAGE FORMS AND STRENGTHS
 
-Lurasidone hydrochloride tablets are available in the following shape and color (Table 1) with respective one-sided debossing.
+Lurasidone hydrochloride tablets, USP are available in the following shape and color (Table 1) with respective one-sided debossing.
 
-Table 1: Lurasidone Hydrochloride Tablets Presentations
+Table 1: Lurasidone Hydrochloride Tablets, USP Presentations
 
 | Tablet Strength | Tablet Color/Shape | Tablet Markings |
 | --- | --- | --- |

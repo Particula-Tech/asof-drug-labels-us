@@ -37,12 +37,12 @@ Schizophrenia
 
 The following findings are based on the short-term, placebo-controlled premarketing adult studies for schizophrenia in which lurasidone hydrochloride was administered at daily doses ranging from 20 to 160 mg (n=1,508).
 
-Commonly Observed Adverse Reactions: The most common adverse reactions (incidence≥ 5% and at least twice the rate of placebo) in patients treated with lurasidone hydrochloride were somnolence, akathisia, extrapyramidal symptoms, and nausea.
+Commonly Observed Adverse Reactions:The most common adverse reactions (incidence≥ 5% and at least twice the rate of placebo) in patients treated with lurasidone hydrochloride were somnolence, akathisia, extrapyramidal symptoms, and nausea.
 
-Adverse Reactions Associated with Discontinuation of Treatment: A total of 9.5% (143/1,508) lurasidone hydrochloride-treated patients and 9.3% (66/708) of placebo-treated patients discontinued due to adverse reactions.
+Adverse Reactions Associated with Discontinuation of Treatment:A total of 9.5% (143/1,508) lurasidone hydrochloride-treated patients and 9.3% (66/708) of placebo-treated patients discontinued due to adverse reactions.
 There were no adverse reactions associated with discontinuation in subjects treated with lurasidone hydrochloride that were at least 2% and at least twice the placebo rate.
 
-Adverse Reactions Occurring at an Incidence of 2% or More in Lurasidone Hydrochloride-Treated Patients: Adverse reactions associated with the use of lurasidone hydrochloride (incidence of 2% or greater, rounded to the nearest percent and lurasidone hydrochloride incidence greater than placebo) that occurred during acute therapy (up to 6 weeks in patients with schizophrenia) are shown in Table 19.
+Adverse Reactions Occurring at an Incidence of 2% or More in Lurasidone Hydrochloride-Treated Patients:Adverse reactions associated with the use of lurasidone hydrochloride (incidence of 2% or greater, rounded to the nearest percent and lurasidone hydrochloride incidence greater than placebo) that occurred during acute therapy (up to 6 weeks in patients with schizophrenia) are shown in Table 19.
 
 Table 19: Adverse Reactions in 2% or More of Lurasidone Hydrochloride-Treated Patients and That Occurred at Greater Incidence than in the Placebo-Treated Patients in Adult Short-term Schizophrenia Studies
 

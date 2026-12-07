@@ -71,7 +71,7 @@ SD: standard deviation; SE: standard error; LS Mean: least-squares mean; CI: con
 
 Examination of population subgroups based on age (there were few patients over 65), gender and race did not reveal any clear evidence of differential responsiveness.
 
-Adolsecents (13 to 17 years)
+Adolescents (13 to 17 years)
 
 ﻿The efficacy of lurasidone hydrochloride tablets was established in a 6-week, multicenter, randomized, double-blind, placebo-controlled study of adolescents (13 to 17 years) who met DSM-IV-TR criteria for schizophrenia (N=326).
 Patients were randomized to one of two fixed-doses of lurasidone hydrochloride tablets (40 or 80 mg/day) or placebo.

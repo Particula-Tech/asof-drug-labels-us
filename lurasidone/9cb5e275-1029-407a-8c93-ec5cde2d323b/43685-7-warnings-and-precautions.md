@@ -356,7 +356,7 @@ As with other drugs that antagonize dopamine D 2 receptors, lurasidone hydrochlo
 
 Hyperprolactinemia may suppress hypothalamic GnRH, resulting in reduced pituitary gonadotrophin secretion.
 This, in turn, may inhibit reproductive function by impairing gonadal steroidogenesis in both female and male patients.
-Galactorrhea, amenorrhea, gynecomastia, and impotence have been reported with prolactin elevating compounds.
+Galactorrhea, amenorrhea, gynecomastia, and impotence have been reported with prolactin-elevating compounds.
 Long-standing hyperprolactinemia, when associated with hypogonadism, may lead to decreased bone density in both female and male patients [see Adverse Reactions (6)].
 
 Tissue culture experiments indicate that approximately one-third of human breast cancers are prolactin-dependent in vitro, a factor of potential importance if the prescription of these drugs is considered in a patient with previously detected breast cancer.

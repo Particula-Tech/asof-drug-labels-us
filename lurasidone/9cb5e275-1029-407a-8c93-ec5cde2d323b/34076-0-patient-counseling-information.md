@@ -64,4 +64,4 @@ Manufactured for:
 
 Torrent Pharma INC., Basking Ridge, NJ 07920.
 
-8108940 Revised: April 2026
+8115733 Revised: December 2026
