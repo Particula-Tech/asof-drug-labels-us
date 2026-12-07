@@ -5,7 +5,7 @@
 ### Renal Testing
 
 Renal laboratory testing should be performed in all patients prior to initiation of EVOTAZ and continued during treatment with EVOTAZ.
-Renal laboratory testing should include estimated creatinine clearance, serum creatinine, and urinalysis with microscopic examination [see Warnings and Precautions (5.5,5.6)].
+Renal laboratory testing should include estimated creatinine clearance, serum creatinine, and urinalysis with microscopic examination [see Warnings and Precautions (5.5, 5.6)].
 Cobicistat decreases estimated creatinine clearance due to inhibition of tubular secretion of creatinine without affecting actual renal glomerular function [see Warnings and Precautions (5.3)].
 
 When coadministering EVOTAZ with tenofovir disoproxil fumarate (tenofovir DF), assess estimated creatinine clearance, urine glucose, and urine protein at baseline and routinely monitor during treatment.

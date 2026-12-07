@@ -55,7 +55,7 @@ Advise patients that EVOTAZ is not recommended during pregnancy and to alert the
 
 Pregnancy Registry
 
-Inform patients that there is a pregnancy exposure registry to monitor fetal outcomes of pregnant individuals exposed to EVOTAZ during pregnancy [see Use in Specific Populations (8.1)].
+Inform patients that there is a pregnancy exposure registry to monitor fetal outcomes of pregnant individuals exposed to atazanavir and cobicistat during pregnancy [see Use in Specific Populations (8.1)].
 
 Lactation
 

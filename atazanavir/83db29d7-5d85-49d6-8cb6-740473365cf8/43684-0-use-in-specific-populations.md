@@ -4,7 +4,7 @@
 
 ### Pregnancy Exposure Registry
 
-There is a pregnancy exposure registry that monitors pregnancy outcomes in individuals exposed to EVOTAZ during pregnancy.
+There is a pregnancy exposure registry that monitors pregnancy outcomes in individuals exposed to atazanavir and cobicistat during pregnancy.
 Healthcare providers are encouraged to register patients by calling the Antiretroviral Pregnancy Registry (APR) at 1-800-258-4263.
 
 ### Risk Summary
@@ -49,14 +49,14 @@ Human Data
 
 Atazanavir
 
-The APR has received prospective reports of live births following exposure to atazanavir-containing regimens during pregnancy, including 1361 exposures in the first trimester and 737 exposures in second/third trimester.
-Birth defects occurred in live births in 30 of 1361 (2.2%, 95% CI: 1.5% to 3.1%) with first trimester exposure to atazanavir-containing regimens and 17 of 737 (2.3%, 95% CI: 1.3% to 3.7%) with second/third trimester exposure to atazanavir-containing regimens.
+The APR has received prospective reports of live births following exposure to atazanavir-containing regimens during pregnancy, including 1501 exposures in the first trimester and 797 exposures in second/third trimester.
+Birth defects occurred in live births in 37 of 1501 (2.5%, 95% CI: 1.7% to 3.4%) with first trimester exposure to atazanavir-containing regimens and 20 of 797 (2.5%, 95% CI: 1.5% to 3.9%) with second/third trimester exposure to atazanavir-containing regimens.
 There was no increase in the overall rate of birth defects for atazanavir compared with the background birth defect rate of 2.7% in the U.S. reference population of the MACDP.
 
 Cobicistat
 
-The APR has received prospective reports of live births following exposure to cobicistat-containing regimens during pregnancy, including 347 exposures in the first trimester and 79 exposures in the second/third trimester.
-Birth defects occurred in 13 of 347 (3.7%, 95% CI: 2.0% to 6.3%) live births with first trimester exposure and 1 of 79 (1.3%, 95% CI: 0.0% to 6.9%) with second/third trimester exposure to cobicistat-containing regimens.
+The APR has received prospective reports of live births following exposure to cobicistat-containing regimens during pregnancy, including 632 exposures in the first trimester and 99 exposures in the second/third trimester.
+Birth defects occurred in 23 of 632 (3.6%, 95% CI: 2.3% to 5.4%) live births with first trimester exposure and 3 of 99 (3.0%, 95% CI: 0.6% to 8.6%) with second/third trimester exposure to cobicistat-containing regimens.
 Among pregnant individuals in the U.S. reference population, the background rate of birth defects is 2.7%.
 There was no increase in the overall rate of birth defects for cobicistat compared with the background birth defect rate of 2.7% in the U.S. reference population of the MACDP.
 Methodological limitations of the APR include the use of MACDP as the external comparator group.

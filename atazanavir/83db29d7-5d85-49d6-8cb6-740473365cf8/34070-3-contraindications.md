@@ -10,7 +10,7 @@ EVOTAZ is contraindicated:
 
 For additional information, including clinical comments and potential impact on exposure levels associated with drugs that are contraindicated with EVOTAZ, refer to Table 5 [see Drug Interactions (7.3)].
 
-- Coadministration is contraindicated with, but not limited to, the following drugs:
+Coadministration is contraindicated with, but not limited to, the following drugs:
 
 Table 1: Drugs Contraindicated with EVOTAZ
 
