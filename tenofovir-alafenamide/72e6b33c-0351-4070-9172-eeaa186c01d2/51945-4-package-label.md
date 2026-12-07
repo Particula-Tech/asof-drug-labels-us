@@ -1,9 +1,15 @@
 PRINCIPAL DISPLAY PANEL - 25 mg Tablet Bottle Label
 
-NDC 61958- 2301-1 30 tablets
+NDC 61958-2301-1
 
-Vemlidy® (tenofovir alafenamide) tablets, 25 mg
+30 tablets
 
-Note to pharmacist: Do not cover ALERT box with pharmacy label.
+Vemlidy® (tenofovir alafenamide) tablets
 
-ALERT: Find out about medicines that should NOT be taken with Vemlidy
+25 mg
+
+Rx only
+
+© 2026 Gilead Sciences, Inc.
+
+GILEAD
