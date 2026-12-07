@@ -81,3 +81,15 @@ No clinically significant changes in exposure of caffeine (CYP1A2 substrate), wa
 Population pharmacokinetic analyses indicated that the clearance of ustekinumab was not impacted by concomitant MTX, NSAIDs, and oral corticosteroids, or prior exposure to a TNF blocker in subjects with psoriatic arthritis.
 
 In subjects with Crohn's disease and ulcerative colitis, population pharmacokinetic analyses did not indicate changes in ustekinumab clearance with concomitant use of corticosteroids or immunomodulators (AZA, 6-MP, or MTX); and serum ustekinumab concentrations were not impacted by concomitant use of these medications.
+
+## 12.6. Immunogenicity
+
+The observed incidence of anti-drug antibodies is highly dependent on the sensitivity and specificity of the assay.
+Differences in assay methods preclude meaningful comparisons of the incidence of anti-drug antibodies in the studies described below with the incidence of anti-drug antibodies in other studies, including those of ustekinumab or other ustekinumab products.
+
+Approximately 6 to 12.4% of subjects treated with ustekinumab in clinical trials in subjects with plaque psoriasis and psoriatic arthritis developed antibodies to ustekinumab, which were generally low-titer.
+In clinical trials in subjects with plaque psoriasis, antibodies to ustekinumab were associated with reduced or undetectable serum ustekinumab concentrations and reduced efficacy.
+In trials in subjects with plaque psoriasis, the majority of subjects who were positive for antibodies to ustekinumab had neutralizing antibodies.
+
+In clinical trials in adult subjects with Crohn's disease and ulcerative colitis, 2.9% and 4.6% of subjects, respectively, developed antibodies to ustekinumab when treated with ustekinumab for approximately one year.
+No apparent association between the development of antibodies to ustekinumab and the development of injection site reactions was seen.

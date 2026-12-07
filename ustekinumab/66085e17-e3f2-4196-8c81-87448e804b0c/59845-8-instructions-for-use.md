@@ -1,4 +1,6 @@
-INSTRUCTIONS FOR USE STEQEYMA (ste-qey-ma) (ustekinumab-stba) injection, for subcutaneous use
+INSTRUCTIONS FOR USE
+
+STEQEYMA (ste-qey-ma) (ustekinumab-stba) injection, for subcutaneous use
 
 This Instructions for Use contains information on how to inject STEQEYMA using a vial.
 
@@ -20,7 +22,7 @@ Important Information You Need to Know Before Injecting STEQEYMA:
 
 - Before you start, check the carton to make sure that it is the right dose.
   You will have either 45 mg or 90 mg as prescribed by the healthcare provider.
-  - If the dose is 45 mg or less you will receive one 45 mg vial.
+  - If the dose is 45 mg or less, you will receive one 45 mg vial.
   - If the dose is 90 mg, you will receive two 45 mg vials, and you will need to give two injections, one right after the other.
 - Check the expiration date on the vial and carton.
   If the expiration date has passed, do not use it.
@@ -322,7 +324,7 @@ Important Information You Need to Know Before Injecting STEQEYMA:
   - If the dose is 90 mg, you will receive either one 90 mg prefilled syringe or two 45 mg prefilled syringes.
     If you receive two 45 mg prefilled syringes for a 90 mg dose, you will need to give two injections, one right after the other.
 - Check the expiration date on the prefilled syringe and carton.
-  If the expiration date has passed or if the prefilled syringe has been kept at room temperature up to 77℉ (25℃) for longer than 31 days, do not use it.
+  If the expiration date has passed, or if the prefilled syringe has been kept at room temperature up to 77° F (25°C) for longer than 31 days do not use it.
   Call the healthcare provider or pharmacist, or call 1-888-804-3433 for help.
 - Do not use the prefilled syringe if the liquid is discolored, cloudy, or has particles.
   Get a new prefilled syringe.
@@ -340,7 +342,7 @@ Storing STEQEYMA prefilled syringes
 - Store STEQEYMA prefilled syringes in the original carton to protect from light.
 - Do not freeze STEQEYMA prefilled syringes.
 - Do not shake STEQEYMA.
-- If needed, STEQEYMA prefilled syringe may be stored at room temperature up to 77℉ (25℃) for a maximum single period of up to 31 days in the original carton to protect from light.
+- If needed, STEQEYMA prefilled syringe may be stored at room temperature up to 77 ℉ (25 ℃) for a maximum single period of up to 31 days in the original carton to protect from light.
 - Record the date when the prefilled syringe is removed from the refrigerator on the carton in the space provided.
 - At any time before the end of the storage period at room temperature, the product can be returned to the refrigerator once up to the original expiry date.
 - Throw away (discard) the prefilled syringe if it is not used within 31 days at room temperature storage.

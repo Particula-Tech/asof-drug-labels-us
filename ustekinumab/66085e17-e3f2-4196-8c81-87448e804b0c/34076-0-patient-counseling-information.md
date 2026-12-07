@@ -10,10 +10,12 @@ Malignancies
 
 Inform patients of the risk of developing malignancies while receiving STEQEYMA [see Warnings and Precautions (5.4)].
 
-Serious Hypersensitivity and Reactions
+Serious Hypersensitivity Reactions
 
 - Inform patients that serious hypersensitivity reactions have been reported with intravenous and subcutaneous administration of ustekinumab products.
   Instruct patients to discontinue STEQEYMA and seek immediate medical attention if they experience any signs or symptoms of hypersensitivity reactions [see Warnings and Precautions (5.5)].
+- ﻿Inform patients that serious hypersensitivity reactions have been reported with postmarketing use of ustekinumab products in patients with a history of alpha-gal syndrome, allergy to mammalian meat or meat products, or anti-alpha-gal IgE [see Adverse Reactions (6.2)].
+  Instruct patients to inform their healthcare provider if they have a hypersensitivity to alpha-gal or have been diagnosed with alpha-gal syndrome.
 
 Posterior Reversible Encephalopathy Syndrome (PRES)
 

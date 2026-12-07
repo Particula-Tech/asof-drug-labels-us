@@ -5,7 +5,7 @@ Using DNA recombinant technology, ustekinumab-stba is produced in a Chinese Hams
 The manufacturing process contains steps for the clearance of viruses.
 Ustekinumab-stba is comprised of 1326 amino acids and has an estimated molecular mass that ranges from 148,079 to 149,690 Daltons.
 
-STEQEYMA (ustekinumab-stba) injection is a sterile, preservative-free, clear to very slightly opalescent, and colorless to pale yellow solution with pH of 5.7.
+STEQEYMA﻿® (ustekinumab-stba) injection is a sterile, preservative-free, clear to very slightly opalescent, and colorless to pale yellow solution with pH of 5.7.
 
 STEQEYMA for Subcutaneous Use
 
