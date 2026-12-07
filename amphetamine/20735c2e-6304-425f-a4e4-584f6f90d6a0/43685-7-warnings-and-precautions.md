@@ -137,6 +137,10 @@ Instruct the patients to notify their healthcare provider if emergence or worsen
 
 Amphetamines may impair the ability of the patient to engage in potentially hazardous activities such as operating machinery or vehicle; the patient should therefore be cautioned accordingly.
 
+## GENERAL PRECAUTIONS
+
+general information
+
 ## DRUG INTERACTIONS
 
 Drug Interactions

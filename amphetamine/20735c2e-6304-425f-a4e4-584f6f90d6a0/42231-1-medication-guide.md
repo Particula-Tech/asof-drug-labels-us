@@ -6,7 +6,7 @@ What is the most important information I should know about Amphetamine Sulfate T
 
 Amphetamine Sulfate Tablets may cause serious side effects, including:
 
-·· Abuse, misuse, and addiction.
+· Abuse, misuse, and addiction.
 Amphetamine Sulfate Tabletshas a high chance for abuse and misuse and may lead to substance use problems, including addiction.
 Misuse and abuse of Amphetamine Sulfate Tablets, other amphetamine containing medicines, and methylphenidate, can lead to overdose and death.
 The risk of overdose and death is increased with higher doses of Amphetamine Sulfate Tablets or when it is used in ways that are not approved, such as snorting or injection.
@@ -23,7 +23,7 @@ See “How should I store Amphetamine Sulfate Tablets?” for more information.
 
 o Tell your healthcare provider if you or your child have ever abused or been dependent on alcohol, prescription medicines, or street drugs.
 
-· · Risks for people with serious heart disease Sudden death has happened in people who have heart defects or other serious heart disease.
+· Risks for people with serious heart disease Sudden death has happened in people who have heart defects or other serious heart disease.
 
 Your healthcare provider should check you or your child carefully for heart problems before starting Amphetamine Sulfate Tablets.
 
@@ -31,7 +31,7 @@ Tell your healthcare provider if you or your child have any heart problems, hear
 
 Call your healthcare provider or go to the nearest hospital emergency room right away if you or your child have any signs of heart problems such as chest pain, shortness of breath, or fainting during treatment with Amphetamine Sulfate Tablets.
 
-· · Increased blood pressure and heart rate.
+· Increased blood pressure and heart rate.
 
 Your healthcare provider should check you or your child’s blood pressure and heart rate regularly during treatment with Amphetamine Sulfate Tablets.
 
@@ -265,4 +265,4 @@ For more information about Amphetamine Sulfate Tablets, please contact Aurobindo
 
 This Medication Guide has been approved by the U.S. Food and Drug Administration.
 
-Revised: 07/2026
+Revised:11/2026
