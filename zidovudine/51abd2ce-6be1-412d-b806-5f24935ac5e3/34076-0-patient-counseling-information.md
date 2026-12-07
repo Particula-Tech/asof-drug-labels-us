@@ -20,9 +20,8 @@ Drug Interactions Advise patients that other medications may interact with zidov
 Dosage and Administration in Neonates Due to the small volume of zidovudine oral solution administered to neonates, advise caregivers to use an appropriate-sized syringe with 0.1 mL graduation to ensure accurate dosing of the oral solution formulation [see Dosage and Administration (2.3)].
 
 Pregnancy Inform pregnant women considering the use of zidovudine during pregnancy for prevention of HIV-1 transmission to their infants that transmission may still occur in some cases despite therapy.
-Pregnancy Registry Advise patients that there is a pregnancy exposure registry that monitors pregnancy outcomes in women exposed to zidovudine during pregnancy [see Use in Specific Populations (8.1)].
 Lactation Instruct women with HIV-1 infection not to breastfeed because HIV-1 can be passed to the baby in the breast milk [see Use in Specific Populations (8.2)].
 Missed Dose Instruct patients that if they miss a dose of zidovudine, to take it as soon as they remember.
 Advise patients not to double their next dose or take more than the prescribed dose [see Dosage and Administration (2)].
 EPIVIR is a trademark owned by or licensed to the ViiV Healthcare group of companies.
-Distributed by: Aurobindo Pharma USA, Inc. 279 Princeton-Hightstown Road East Windsor, NJ 08520 Manufactured by: Aurobindo Pharma Limited Hyderabad–500 032, India Revised: 02/2025
+Distributed by: Aurobindo Pharma USA, Inc. 279 Princeton-Hightstown Road East Windsor, NJ 08520 Manufactured by: Aurobindo Pharma Limited Hyderabad–500 032, India Revised: 09/2026
