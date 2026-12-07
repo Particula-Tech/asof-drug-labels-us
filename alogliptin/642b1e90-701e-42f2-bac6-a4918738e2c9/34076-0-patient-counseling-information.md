@@ -33,4 +33,4 @@ Manufactured for Padagis® Minneapolis, MN 55427 www.padagis.com
 and PADAGIS are registered trademarks of Padagis US LLC.
 ALS333 R8
 
-1B000 RC PH3 Rev 6-25
+1B000 RC PH3 Rev 11-26
