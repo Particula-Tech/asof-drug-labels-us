@@ -4,7 +4,7 @@
 
 ### Pregnancy Exposure Registry
 
-There is a pregnancy exposure registry that monitors pregnancy outcomes in patients exposed to REYATAZ during pregnancy.
+There is a pregnancy exposure registry that monitors pregnancy outcomes in patients exposed to atazanavir during pregnancy.
 Healthcare providers are encouraged to register patients by calling the Antiretroviral Pregnancy Registry (APR) at 1-800-258-4263.
 
 ### Risk Summary
@@ -59,8 +59,9 @@ In addition, women with Rh incompatibility were excluded, as well as women who h
 
 Additionally, of the 38 infants who had glucose samples collected in the first day of life, 3 had adequately collected serum glucose samples with values of less than 40 mg/dL that could not be attributed to maternal glucose intolerance, difficult delivery, or sepsis.
 
-Based on prospective reports from the APR of approximately 1600 live births following exposure to atazanavir-containing regimens (including 1037 live births in infants exposed in the first trimester and 569 exposed in second/third trimesters), there was no difference between atazanavir, and overall birth defects compared with the background birth defect rate.
-In the U.S. general population, the estimated background risk of major birth defects in clinically recognized pregnancies is 2-4%.
+The APR has received prospective reports of live births following exposure to atazanavir-containing regimens during pregnancy, including 1501 exposures in the first trimester and 797 exposures in second/third trimester.
+Birth defects occurred in live births in 37 of 1501 (2.5%, 95% CI: 1.7% to 3.4%) with first trimester exposure to atazanavir-containing regimens and 20 of 797 (2.5%, 95% CI: 1.5% to 3.9%) with second/third trimester exposure to atazanavir-containing regimens.
+There was no increase in the overall rate of birth defects for atazanavir compared with the background birth defect rate of 2.7% in the U.S. reference population of the MACDP.
 
 #### Animal Data
 
