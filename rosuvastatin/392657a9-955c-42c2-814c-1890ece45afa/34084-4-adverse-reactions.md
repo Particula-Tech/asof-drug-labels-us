@@ -35,7 +35,7 @@ The following laboratory abnormalities have also been reported: dipstick-positiv
 In the METEOR study, patients were treated with rosuvastatin 40 mg (n=700) or placebo (n=281) with a mean treatment duration of 1.7 years.
 Adverse reactions reported in ≥2% of patients and at a rate greater than placebo are shown in Table 3.
 
-Table 3: Adverse Reactions Reported in ≥2% of Patients Treated with Rosuvastatin and > Placebo in the METEOR Trial
+Table 1: Adverse Reactions Reported in ≥2% of Patients Treated with Rosuvastatin and > Placebo in the METEOR Trial
 
 | Adverse Reactions | Placebo N=281 % | Rosuvastatin 40 mg N=700 % |
 | --- | --- | --- |

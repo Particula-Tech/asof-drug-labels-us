@@ -124,10 +124,12 @@ Table 8: Effect of Coadministered Drugs on Rosuvastatin Systemic Exposure
 | Fluconazole 200 mg QD for 11 days | 80 mg | 1.1 (1 to 1.3)3 | 1.1 (0.9 to 1.4)3 |
 | Erythromycin 500 mg QID for 7 days | 80 mg | 0.8 (0.7 to 0.9)3 | 0.7 (0.5 to 0.9)3 |
 
-1. QD/OD= Once daily, BID= Twice daily, TID= Three times daily, QID= Four times daily
-2. 1 Single dose unless otherwise noted.
-3. 2 Clinically significant [see Dosage and Administration (2) and Warnings and Precautions (5)]
-4. 3 Mean ratio with 90% CI (with/without coadministered drug, e.g., 1= no change, 0.7 = 30% decrease, 11=11-fold increase in exposure)
+- QD/OD= Once daily, BID= Twice daily, TID= Three times daily, QID= Four times daily
+- 1 Single dose unless otherwise noted.
+- 2 Clinically significant [see Dosage and Administration (Error!
+  Hyperlink reference not valid.) and Warnings and Precautions (Error!
+  Hyperlink reference not valid.)]
+- 3 Mean ratio with 90% CI (with/without coadministered drug, e.g., 1= no change, 0.7 = 30% decrease, 11=11-fold increase in exposure)
 
 Table 9: Effect of Rosuvastatin Coadministration on Systemic Exposure to Other Drugs
 
