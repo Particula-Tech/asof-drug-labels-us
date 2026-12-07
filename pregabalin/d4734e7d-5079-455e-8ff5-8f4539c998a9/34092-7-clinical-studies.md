@@ -164,7 +164,7 @@ Seizure Response in Controlled Adjunctive Partial‑Onset Seizure Study in Pedia
 A significant improvement in partial‑onset seizure rate was observed for LYRICA 14 mg/kg/day group compared with placebo.
 Patients treated with LYRICA 7 mg/kg/day did not show improvement relative to placebo.
 
-Responder rates (≥50% or greater reduction in partial‑onset seizure frequency) were a secondary efficacy parameter; patients treated with LYRICA 14 mg/kg/day showed numerical improvement compared with placebo, while patients treated with LYRICA 7 mg/kg/day did not show improvement relative to placebo: the responder rates were 53.6%, 30.5%, and 41.5% for LYRICA 14 mg/kg/day, LYRICA 7 mg/kg/day, and placebo, respectively.
+Responder rates (≥ 50% or greater reduction in partial‑onset seizure frequency) were a secondary efficacy parameter; patients treated with LYRICA 14 mg/kg/day showed numerical improvement compared with placebo, while patients treated with LYRICA 7 mg/kg/day did not show improvement relative to placebo: the responder rates were 53.6%, 30.5%, and 41.5% for LYRICA 14 mg/kg/day, LYRICA 7 mg/kg/day, and placebo, respectively.
 
 ## 14.4 Management of Fibromyalgia
 
@@ -193,7 +193,7 @@ Patient Global Response in Fibromyalgia Study F1
 | Patient Global Impression of Change |  |  |
 | --- | --- | --- |
 | Treatment Group (mg/day) | % Any Improvement | 95% CI |
-| Placebo | 47.6 | (40.0,55.2) |
+| Placebo | 47.6 | (40.0, 55.2) |
 | PGB 300 | 68.1 | (60.9, 75.3) |
 | PGB 450 | 77.8 | (71.5, 84.0) |
 | PGB 600 | 66.1 | (59.1, 73.1) |
@@ -231,10 +231,10 @@ Study SCI 1: This 12-week, randomized, double-blind, parallel-group, multicenter
 The 12-week study consisted of a 3‑week dose adjustment phase and a 9-week dose maintenance phase.
 Treatment with LYRICA 150-600 mg/day statistically significantly improved the endpoint weekly mean pain score, and increased the proportion of patients with at least a 30% and 50% reduction in pain score from baseline.
 The fraction of patients achieving various levels of improvement in pain intensity from baseline to Week 12 is presented in Figure 11.
-Some patients experienced a decrease in pain as early as week 1, which persisted throughout the study.
+Some patients experienced a decrease in pain as early as Week 1, which persisted throughout the study.
 
 Study SCI 2: This 16-week, randomized, double-blind, placebo-controlled, parallel-group, multicenter, flexible dose (150-600 mg/day, in increments of 150 mg) study compared the efficacy, safety and tolerability of pregabalin with placebo.
 The 16-week study consisted of a 4‑week dose adjustment phase and a 12-week dose maintenance phase.
 Treatment with LYRICA statistically significantly improved the endpoint weekly mean pain score, and increased the proportion of patients with at least a 30% and 50% reduction in pain score from baseline.
 The fraction of patients achieving various levels of improvement in pain intensity from baseline to Week 16 is presented in Figure 12.
-Some patients experienced a decrease in pain as early as week 1, which persisted throughout the study.
+Some patients experienced a decrease in pain as early as Week 1, which persisted throughout the study.

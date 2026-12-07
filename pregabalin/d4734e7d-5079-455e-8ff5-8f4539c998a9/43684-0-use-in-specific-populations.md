@@ -66,14 +66,14 @@ The effect on offspring survival was pronounced at doses greater than or equal t
 When offspring were tested as adults, neurobehavioral abnormalities (decreased auditory startle responding) were observed at greater than or equal to 250 mg/kg and reproductive impairment (decreased fertility and litter size) was seen at 1250 mg/kg.
 The no-effect dose for pre- and postnatal developmental toxicity in rats (50 mg/kg) produced a plasma exposure approximately 2 times human exposure at the MRD.
 
-In the prenatal-postnatal study in rats, pregabalin prolonged gestation and induced dystocia at exposures greater than or equal to 50 times the mean human exposure (AUC (0–24) of 123 µg∙hr/mL) at the MRD.
+In the prenatal-postnatal study in rats, pregabalin prolonged gestation and induced dystocia at exposures greater than or equal to 50 times the mean human exposure (AUC(0–24) of 123 µg∙hr/mL) at the MRD.
 
 ## 8.2 Lactation
 
 ### Risk Summary
 
 Small amounts of pregabalin have been detected in the milk of lactating women.
-A pharmacokinetic study in lactating women detected pregabalin in breast milk at average steady state concentrations approximately 76% of those in maternal plasma.
+A pharmacokinetic study in lactating women detected pregabalin in breast milk at average steady-state concentrations approximately 76% of those in maternal plasma.
 The estimated average daily infant dose of pregabalin from breast milk (assuming mean milk consumption of 150 mL/kg/day) was 0.31 mg/kg/day, which on a mg/kg basis would be approximately 7% of the maternal dose (see Data).
 The study did not evaluate the effects of LYRICA on milk production or the effects of LYRICA on the breastfed infant.
 
@@ -137,19 +137,19 @@ Patients treated with LYRICA 2.5 mg/kg/day had, on average, a 10.5% greater redu
 
 Responder rates (50% or greater reduction in partial‑onset seizure frequency) were a key secondary efficacy parameter and showed numerical improvement with LYRICA compared with placebo: the responder rates were 40.6%, 29.1%, and 22.6%, for LYRICA 10 mg/kg/day, LYRICA 2.5 mg/kg/day, and placebo, respectively.
 
-The most common adverse reactions (≥5%) with LYRICA in this study were somnolence, weight increased, and increased appetite [see Adverse Reactions (6.1)].
+The most common adverse reactions (≥ 5%) with LYRICA in this study were somnolence, weight increased, and increased appetite [see Adverse Reactions (6.1)].
 
 The use of LYRICA 2.5 mg/kg/day in pediatric patients is further supported by evidence from adequate and well‑controlled studies in adults with partial-onset seizures and pharmacokinetic data from adult and pediatric patients [see Clinical Pharmacology (12.3)].
 
-#### 1 Month to Less than 4 Years of Age with Partial-Onset Seizures
+#### 1 Month to Less Than 4 Years of Age with Partial-Onset Seizures
 
 The safety and effectiveness of LYRICA as adjunctive treatment for partial‑onset seizures in pediatric patients 1 month to less than 4 years of age have been established in a 14‑day double‑blind, placebo-controlled study (N=175) [see Clinical Studies (14.3)].
 The youngest subject evaluated was 3 months of age; use in patients 1 month to less than 3 months of age is supported by additional pharmacokinetic analyses.
 Patients treated with LYRICA 14 mg/kg/day had, on average, 43.9% greater reduction in partial‑onset seizures than patients treated with placebo (p=0.0223).
-In addition, pediatric patients treated with LYRICA 14 mg/kg/day showed numerical improvement in responder rates (≥50% reduction in partial‑onset seizure frequency) compared with placebo (53.6% versus 41.5%).
+In addition, pediatric patients treated with LYRICA 14 mg/kg/day showed numerical improvement in responder rates (≥ 50% reduction in partial‑onset seizure frequency) compared with placebo (53.6% versus 41.5%).
 Patients treated with LYRICA 7 mg/kg/day did not show improvement relative to placebo for either endpoint.
 
-The most common dose‑related adverse reactions (>5%) with LYRICA in this study were somnolence, pneumonia, and viral infection [see Adverse Reactions (6.1)].
+The most common dose‑related adverse reactions (≥ 5%) with LYRICA in this study were somnolence, pneumonia, and viral infection [see Adverse Reactions (6.1)].
 
 ### Juvenile Animal Data
 

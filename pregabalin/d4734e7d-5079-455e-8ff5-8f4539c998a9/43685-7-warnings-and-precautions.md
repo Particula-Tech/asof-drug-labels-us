@@ -22,7 +22,7 @@ Antiepileptic drugs (AEDs), including pregabalin, the active ingredient in LYRIC
 Suicidal behavior and ideation have also been reported in patients after discontinuation of pregabalin [see Warnings and Precautions (5.4)].
 Monitor patients treated with any AED for any indication for the emergence or worsening of depression, suicidal thoughts or behavior, and/or any unusual changes in mood or behavior.
 
-Pooled analyses of 199 placebo-controlled clinical trials (mono- and adjunctive therapy) of 11 different AEDs showed that patients randomized to one of the AEDs had approximately twice the risk (adjusted Relative Risk 1.8, 95% CI:1.2, 2.7) of suicidal thinking or behavior compared to patients randomized to placebo.
+Pooled analyses of 199 placebo-controlled clinical trials (mono- and adjunctive therapy) of 11 different AEDs showed that patients randomized to one of the AEDs had approximately twice the risk (adjusted Relative Risk 1.8, 95% CI: 1.2, 2.7) of suicidal thinking or behavior compared to patients randomized to placebo.
 In these trials, which had a median treatment duration of 12 weeks, the estimated incidence rate of suicidal behavior or ideation among 27,863 AED‑treated patients was 0.43%, compared to 0.24% among 16,029 placebo-treated patients, representing an increase of approximately one case of suicidal thinking or behavior for every 530 patients treated.
 There were four suicides in drug-treated patients in the trials and none in placebo-treated patients, but the number is too small to allow any conclusion about drug effect on suicide.
 
@@ -51,14 +51,15 @@ Anyone considering prescribing LYRICA or any other AED must balance the risk of 
 Epilepsy and many other illnesses for which AEDs are prescribed are themselves associated with morbidity and mortality and an increased risk of suicidal thoughts and behavior.
 Should suicidal thoughts and behavior emerge during treatment, the prescriber needs to consider whether the emergence of these symptoms in any given patient may be related to the illness being treated.
 
-## 5.4 Increased Risk of Adverse Reactions with Abrupt or Rapid Discontinuation
+## 5.4 Increased Risk of Seizures and Other Adverse Reactions with Discontinuation
 
-As with all antiepileptic drugs (AEDs), withdraw LYRICA gradually to minimize the potential of increased seizure frequency in patients with seizure disorders.
+LYRICA should not be discontinued abruptly.
 
-Following abrupt or rapid discontinuation of LYRICA, some patients reported symptoms including insomnia, nausea, headache, anxiety, hyperhidrosis, and diarrhea [see Adverse Reactions (6.2), Drug Abuse and Dependence (9.3)].
+Following discontinuation or dose reduction of LYRICA, some patients reported symptoms including seizures, insomnia, nausea, headache, anxiety, hyperhidrosis, and diarrhea [see Adverse Reactions (6.2), Drug Abuse and Dependence (9.3)].
+In some patients, these symptoms occurred even when LYRICA was tapered over weeks or months.
 Suicidal behavior and ideation have also been reported in patients after discontinuation of pregabalin [see Warnings and Precautions (5.3)].
 
-If LYRICA is discontinued, taper the drug gradually over a minimum of 1 week rather than discontinue the drug abruptly.
+If LYRICA is discontinued or the dose is reduced, it is recommended that this be done gradually [see Dosage and Administration (2.2)].
 
 ## 5.5 Respiratory Depression
 
@@ -104,7 +105,7 @@ Because there are limited data on congestive heart failure patients with New Yor
 LYRICA treatment may cause weight gain.
 In LYRICA controlled clinical trials in adult patients of up to 14 weeks, a gain of 7% or more over baseline weight was observed in 9% of LYRICA‑treated patients and 2% of placebo-treated patients.
 Few patients treated with LYRICA (0.3%) withdrew from controlled trials due to weight gain.
-LYRICA associated weight gain was related to dose and duration of exposure but did not appear to be associated with baseline BMI, gender, or age.
+LYRICA associated weight gain was related to dose and duration of exposure, but did not appear to be associated with baseline BMI, gender, or age.
 Weight gain was not limited to patients with edema [see Warnings and Precautions (5.7)].
 
 Although weight gain was not associated with clinically important changes in blood pressure in short-term controlled studies, the long-term cardiovascular effects of LYRICA-associated weight gain are unknown.

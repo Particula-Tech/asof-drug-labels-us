@@ -4,11 +4,15 @@
 
 LYRICA is given orally with or without food.
 
-When discontinuing LYRICA, taper gradually over a minimum of 1 week [see Warnings and Precautions (5.4)].
-
 Because LYRICA is eliminated primarily by renal excretion, adjust the dose in adult patients with reduced renal function [see Dosage and Administration (2.7)].
 
-## 2.2 Neuropathic Pain Associated with Diabetic Peripheral Neuropathy in Adults
+## 2.2 Safe Reduction or Discontinuation of LYRICA
+
+LYRICA should not be discontinued abruptly.
+
+If the LYRICA dose is reduced or it is discontinued, particularly after taking high doses or for a prolonged duration, individualize the reduction schedule and modify as needed to minimize withdrawal symptoms before making the next dose reduction [see Warnings and Precautions (5.4)].
+
+## 2.3 Neuropathic Pain Associated with Diabetic Peripheral Neuropathy in Adults
 
 The maximum recommended dose of LYRICA is 100 mg three times a day (300 mg/day) in patients with creatinine clearance of at least 60 mL/min.
 Begin dosing at 50 mg three times a day (150 mg/day).
@@ -17,7 +21,7 @@ The dose may be increased to 300 mg/day within 1 week based on efficacy and tole
 Although LYRICA was also studied at 600 mg/day, there is no evidence that this dose confers additional significant benefit and this dose was less well tolerated.
 In view of the dose-dependent adverse reactions, treatment with doses above 300 mg/day is not recommended [see Adverse Reactions (6.1)].
 
-## 2.3 Postherpetic Neuralgia in Adults
+## 2.4 Postherpetic Neuralgia in Adults
 
 The recommended dose of LYRICA is 75 to 150 mg two times a day, or 50 to 100 mg three times a day (150 to 300 mg/day) in patients with creatinine clearance of at least 60 mL/min.
 Begin dosing at 75 mg two times a day, or 50 mg three times a day (150 mg/day).
@@ -26,7 +30,7 @@ The dose may be increased to 300 mg/day within 1 week based on efficacy and tole
 Patients who do not experience sufficient pain relief following 2 to 4 weeks of treatment with 300 mg/day, and who are able to tolerate LYRICA, may be treated with up to 300 mg two times a day, or 200 mg three times a day (600 mg/day).
 In view of the dose-dependent adverse reactions and the higher rate of treatment discontinuation due to adverse reactions, reserve dosing above 300 mg/day for those patients who have on-going pain and are tolerating 300 mg daily [see Adverse Reactions (6.1)].
 
-## 2.4 Adjunctive Therapy for Partial-Onset Seizures in Patients 1 Month of Age and Older
+## 2.5 Adjunctive Therapy for Partial-Onset Seizures in Patients 1 Month of Age and Older
 
 The recommended dosages for adults and pediatric patients 1 month of age and older are included in Table 1.
 Administer the total daily dosage orally in two or three divided doses as indicated in Table 1.
@@ -49,7 +53,7 @@ The effect of dose escalation rate on the tolerability of LYRICA has not been fo
 The efficacy of adjunctive LYRICA in patients taking gabapentin has not been evaluated in controlled trials.
 Consequently, dosing recommendations for the use of LYRICA with gabapentin cannot be offered.
 
-## 2.5 Management of Fibromyalgia in Adults
+## 2.6 Management of Fibromyalgia in Adults
 
 The recommended dose of LYRICA for fibromyalgia is 300 to 450 mg/day.
 Begin dosing at 75 mg two times a day (150 mg/day).
@@ -58,14 +62,14 @@ Patients who do not experience sufficient benefit with 300 mg/day may be further
 Although LYRICA was also studied at 600 mg/day, there is no evidence that this dose confers additional benefit and this dose was less well tolerated.
 In view of the dose‑dependent adverse reactions, treatment with doses above 450 mg/day is not recommended [see Adverse Reactions (6.1)].
 
-## 2.6 Neuropathic Pain Associated with Spinal Cord Injury in Adults
+## 2.7 Neuropathic Pain Associated with Spinal Cord Injury in Adults
 
 The recommended dose range of LYRICA for the treatment of neuropathic pain associated with spinal cord injury is 150 to 600 mg/day.
 The recommended starting dose is 75 mg two times a day (150 mg/day).
 The dose may be increased to 150 mg two times a day (300 mg/day) within 1 week based on efficacy and tolerability.
 Patients who do not experience sufficient pain relief after 2 to 3 weeks of treatment with 150 mg two times a day and who tolerate LYRICA may be treated with up to 300 mg two times a day [see Clinical Studies (14.5)].
 
-## 2.7 Dosing for Adult Patients with Renal Impairment
+## 2.8 Dosing for Adult Patients with Renal Impairment
 
 In view of dose-dependent adverse reactions and since LYRICA is eliminated primarily by renal excretion, adjust the dose in adult patients with reduced renal function.
 The use of LYRICA in pediatric patients with compromised renal function has not been studied.
