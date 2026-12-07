@@ -38,4 +38,4 @@ Distributed by: Mylan Pharmaceuticals Inc., a Viatris Company Morgantown, WV 265
 
 Manufactured by: Mylan Laboratories Limited Hyderabad — 500 096, India
 
-Revised: 4/2026 MXA:CLOZ:R9mh/MXA:MG:CLOZ:R2mh
+Revised: 11/2026 MXA:CLOZ:R10mh/MXA:MG:CLOZ:R3mh

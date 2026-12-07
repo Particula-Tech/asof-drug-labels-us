@@ -40,4 +40,4 @@ Distributed by: Mylan Pharmaceuticals Inc., a Viatris Company Morgantown, WV 265
 
 Manufactured by: Mylan Laboratories Limited Hyderabad — 500 096, India
 
-Revised: 4/2026
+Revised: 11/2026
