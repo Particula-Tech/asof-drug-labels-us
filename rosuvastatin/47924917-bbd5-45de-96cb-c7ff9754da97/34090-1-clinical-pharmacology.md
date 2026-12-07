@@ -34,7 +34,7 @@ Elimination
 Metabolism
 
 Rosuvastatin is not extensively metabolized; approximately 10% of a radiolabeled dose is recovered as metabolite.
-The major metabolite is N-desmethyl rosuvastatin, which is formed principally by cytochrome P450 \ 2C9, and in vitro studies have demonstrated that N-desmethyl rosuvastatin has approximately one-sixth to one-half the HMG-CoA reductase inhibitory activity of the parent compound.
+The major metabolite is N-desmethyl rosuvastatin, which is formed principally by cytochrome P450 / 2C9, and in vitro studies have demonstrated that N-desmethyl rosuvastatin has approximately one-sixth to one-half the HMG-CoA reductase inhibitory activity of the parent compound.
 Overall, greater than 90% of active plasma HMG-CoA reductase inhibitory activity is accounted for by the parent compound.
 
 Excretion
@@ -81,7 +81,7 @@ Drug Interaction Studies
 Rosuvastatin clearance is not dependent on metabolism by cytochrome P450 3A4 to a clinically significant extent.
 
 Rosuvastatin is a substrate for certain transporter proteins including the hepatic uptake transporter organic anion-transporting polyprotein 1B1 (OATP1B1) and efflux transporter breast cancer resistance protein (BCRP).
-Concomitant administration of rosuvastatin with medications that are inhibitors of these transporter proteins (e.g., cyclosporine, certain HIV protease inhibitors [see Dosage and Administration (2.6)and Drug Interactions (7.1)] and ticagrelor [see Drug Interactions (7.1)]) may result in increased rosuvastatin plasma concentrations.
+Concomitant administration of rosuvastatin with medications that are inhibitors of these transporter proteins (e.g., cyclosporine, certain HIV protease inhibitors [see Dosage and Administration (2.6) and Drug Interactions (7.1)] and ticagrelor [see Drug Interactions (7.1)]) may result in increased rosuvastatin plasma concentrations.
 
 Table 8: Effect of Coadministered Drugs on Rosuvastatin Systemic Exposure
 
@@ -99,8 +99,9 @@ Table 8: Effect of Coadministered Drugs on Rosuvastatin Systemic Exposure
 | Simeprevir 150 mg QD, 7 days | 10 mg, single dose | 2.82 (2.3 to 3.4)3 | 3.22 (2.6 to 3.9)3 |
 | Momelotinib 200 mg OD, 5 days | 10 mg, single dose | 2.72 | 3.22 |
 | Velpatasvir 100 mg once daily | 10 mg, single dose | 2.692 (2.46 to 2.94)3 | 2.612 (2.32 to 2.92)3 |
-| Ombitasvir 25 mg/paritaprevir 150 mg/ ritonavir 100 mg +dasabuvir 400 mg BID | 5 mg, single dose | 2.592 (2.09 to 3.21)3 | 7.132 (5.11 to 9.96)3 |
+| Ombitasvir 25 mg/paritaprevir 150 mg/ ritonavir 100 mg + dasabuvir 400 mg BID | 5 mg, single dose | 2.592 (2.09 to 3.21)3 | 7.132 (5.11 to 9.96)3 |
 | Teriflunomide | Not available | 2.512 | 2.652 |
+| Vadadustat 600 mg OD, 8 days | 20 mg, single dose on 2 separate days | 2.472 | 2.752 |
 | Ticagrelor 90 mg BID | 10 mg, single dose 20 mg, single dose | 2.32 2.32 | 2.42 2.62 |
 | Elbasvir 50 mg/grazoprevir 200 mg once daily | 10 mg, single dose | 2.262 (1.89 to 2.69)3 | 5.492 (4.29 to 7.04)3 |
 | Glecaprevir 400 mg/pibrentasvir 120 mg once daily | 5 mg, once daily | 2.152 (1.88 to 2.46)3 | 5.622 (4.80 to 6.59)3 |

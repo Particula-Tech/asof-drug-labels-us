@@ -16,7 +16,7 @@ The risk reduction for the primary end point was consistent across the following
 Figure 1.
 Time to First Occurrence of Major CV Events in JUPITER
 
-The individual components of the primary end point are presented in Figure 3.
+The individual components of the primary end point are presented in Figure 2.
 Rosuvastatin significantly reduced the risk of nonfatal myocardial infarction, nonfatal stroke, and arterial revascularization procedures.
 There were no significant treatment differences between the rosuvastatin and placebo groups for death due to CV causes or hospitalizations for unstable angina.
 
@@ -170,10 +170,10 @@ Table 14: Lipid-Modifying Effects of Rosuvastatin in Pediatric Patients 7 to 15 
 
 Primary Dysbetalipoproteinemia in Adults
 
-In a randomized, multicenter, double-blind cross-over study, 32 adult patients (27 with є2/є2 and 4 with apo E mutation [Arg145Cys] with primary dysbetalipoproteinemia entered a 6-week dietary lead-in period on the NCEP Therapeutic Lifestyle Change (TLC) diet.
+In a randomized, multicenter, double-blind cross-over study, 32 adult patients [27 with є2/є2 and 4 with apo E mutation (Arg145Cys)] with primary dysbetalipoproteinemia entered a 6-week dietary lead-in period on the NCEP Therapeutic Lifestyle Change (TLC) diet.
 Following dietary lead-in, patients were randomized to a sequence of treatments for 6 weeks each: rosuvastatin 10 mg followed by rosuvastatin 20 mg or rosuvastatin 20 mg followed by rosuvastatin 10 mg.
 Rosuvastatin reduced non-HDL-C (primary end point) and circulating remnant lipoprotein levels.
-Results are shown in the table below.
+Results are shown in Table 15, below.
 
 Table 15: Lipid-Modifying Effects of Rosuvastatin 10 mg and 20 mg in Adult Patients with Primary Dysbetalipoproteinemia (Type III hyperlipoproteinemia) After Six Weeks by Median Percent Change (95% CI) from Baseline (N=32)
 
