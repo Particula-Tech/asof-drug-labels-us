@@ -147,7 +147,7 @@ What are the ingredients in INTUNIV?
 
 Active ingredient: guanfacine hydrochloride
 
-Inactive ingredients: hypromellose, methacrylic acid copolymer, lactose, povidone, crospovidone, microcrystalline cellulose, fumaric acid, and glycerol behenate.
+Inactive ingredients: hypromellose, methacrylic acid copolymer, lactose, povidone, crospovidone, microcrystalline cellulose, fumaric acid, and glyceryl behenate.
 In addition, the 3 mg and 4 mg tablets also contain green pigment blend PB-1763.
 
 This Patient Information has been approved by the U.S. Food and Drug Administration.
@@ -156,8 +156,8 @@ Distributed by: Takeda Pharmaceuticals America, Inc. Cambridge, MA 02142
 
 INTUNIV is a registered trademark of Takeda Pharmaceuticals U.S.A., Inc.
 
-© 2025 Takeda Pharmaceuticals U.S.A., Inc. All rights reserved.
+©2026 Takeda Pharmaceuticals U.S.A., Inc. All rights reserved.
 
 Patented: see www.takeda.com/en-us/patents.
 
-Revised: 6/2025
+Revised: 11/2026

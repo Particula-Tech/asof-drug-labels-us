@@ -34,11 +34,11 @@ Therefore, some adolescent patients were randomized to a dose that might have re
 Over half (55%) of the adolescent patients received doses of 0.01 to 0.04 mg/kg.
 In studies in which systematic pharmacokinetic data were obtained, there was a strong inverse correlation between body weight and plasma guanfacine concentrations.
 
-Table 16: Fixed dose Studies
+Table 16: Fixed Dose Studies
 
-|  | Mean Baseline Score (SD) | LS Mean Change from Baseline (SE) | Placebo-subtracted DifferenceDifference (drug minus placebo) in least-squares mean change from baseline. (95% CI) |  |
+| (Age Range) | - | Mean Baseline Score (SD) | LS Mean Change from Baseline (SE) | Placebo-subtracted DifferenceDifference (drug minus placebo) in least-squares mean change from baseline. (95% CI) |
 | --- | --- | --- | --- | --- |
-| Study Number (Age Range) | Treatment Group | Primary Efficacy Measure: ADHD-RS-IV Total Score |  |  |
+| Study Number | Treatment Group | Primary Efficacy Measure: ADHD-RS-IV Total Score |  |  |
 | Study 1 (6 to 17 years) | INTUNIV 2 mgDoses statistically significantly superior to placebo. | 36.1 (9.99) | -15.9 (1.37) | -7.4 (-11.3, -3.5) |
 | INTUNIV 3 mg | 36.8 (8.72) | -16.0 (1.38) | -7.5 (-11.4, -3.6) |  |
 | INTUNIV 4 mg | 38.4 (9.21) | -18.5 (1.39) | -10.0 (-13.9, -6.1) |  |
@@ -52,7 +52,7 @@ Table 16: Fixed dose Studies
 
 Study 3: Flexible-dose INTUNIV as Adjunctive Therapy to Psychostimulants
 
-Study 3 (313 study) was a double-blind, randomized, placebo-controlled, dose-optimization study, in which efficacy of once daily optimized dosing (morning or evening) with INTUNIV (1 mg, 2 mg, 3 mg, and 4 mg), when co-administered with psychostimulants, was evaluated for 8 weeks, in children and adolescents aged 6 to 17 years with a diagnosis of ADHD, with a sub-optimal response to stimulants (n=455).
+Study 3 (313 study) was a double-blind, randomized, placebo-controlled, dose-optimization study, in which efficacy of once daily optimized dosing (morning or evening) with INTUNIV (1 mg, 2 mg, 3 mg, and 4 mg), when coadministered with psychostimulants, was evaluated for 8 weeks, in children and adolescents aged 6 to 17 years with a diagnosis of ADHD, with a sub-optimal response to stimulants (n=455).
 Patients were started at the 1 mg INTUNIV dose level and were titrated weekly over a 5-week dose-optimization period to an optimal INTUNIV dose not to exceed 4 mg/day based on tolerability and clinical response.
 The dose was then maintained for a 3-week dose maintenance period before entry to 1 week of dose tapering.
 Patients took INTUNIV either in the morning or the evening while maintaining their current dose of psychostimulant treatment given each morning.
@@ -81,11 +81,11 @@ Patients receiving INTUNIV showed statistically significantly greater improvemen
 Study 6 (316 study) was a 12-week (for children aged 6 to 12) or 15-week (for adolescents aged 13 to 17), randomized, double-blind, parallel-group, placebo- and active-reference, dose-optimization study conducted in pediatric patients (children and adolescents aged 6 to 17 years old inclusive) (n=337) to assess the efficacy and safety of once-daily dosing (children: 1 to 4 mg/day, adolescents: 1 to 7 mg/day; optimized dose range of 0.05 to 0.12 mg/kg/day) in the treatment of ADHD.
 INTUNIV was statistically superior to placebo on symptoms of ADHD in patients 6 to 17 years as measured by change from baseline in ADHD-RS-IV total scores (see Table 17).
 
-Table 17: Flexible-Dose studies
+Table 17: Flexible-Dose Studies
 
-| Mean Baseline Score (SD) | LS Mean Change from Baseline (SE) | Placebo-subtracted DifferenceDifference (drug minus placebo) in least-squares mean change from baseline. (95% CI) |  |  |
+| (Age Range) | - | Mean Baseline Score (SD) | LS Mean Change from Baseline (SE) | Placebo-subtracted DifferenceDifference (drug minus placebo) in least-squares mean change from baseline. (95% CI) |
 | --- | --- | --- | --- | --- |
-| Study Number (Age Range) | Treatment Group | Primary Efficacy Measure: ADHD-RS-IV Total Score |  |  |
+| Study Number | Treatment Group | Primary Efficacy Measure: ADHD-RS-IV Total Score |  |  |
 | Study 3Treatment was given in combination with a psychostimulant. (6 to 17 years) | INTUNIV 1 to 4 mg AMDoses statistically significantly superior to placebo. | 37.6 (8.13) | -20.3 (0.97) | -4.5 (-7.5, -1.4) |
 | INTUNIV 1 to 4 mg PM | 37.0 (7.65) | -21.2 (0.97) | -5.3 (-8.3, -2.3) |  |
 | Placebo | 37.7 (7.75) | -15.9 (0.96) | -- |  |
@@ -109,5 +109,4 @@ A statistically significantly lower proportion of treatment failures occurred am
 Treatment failure was defined as a ≥50% increase (worsening) in ADHD-RS-IV total score and a ≥2-point increase in Clinical Global Impression-Severity (CGI-S) score.
 Patients who met the treatment failure criteria on two consecutive visits or discontinued for any reason were classified as treatment failure.
 
-Figure 4.
-Kaplan-Meier Estimation of Proportion of Patients with Treatment Failure for Children and Adolescents Ages 6 to 17 (Study 7)
+Figure 4: Kaplan-Meier Estimation of Proportion of Patients with Treatment Failure for Children and Adolescents Ages 6 to 17 (Study 7)

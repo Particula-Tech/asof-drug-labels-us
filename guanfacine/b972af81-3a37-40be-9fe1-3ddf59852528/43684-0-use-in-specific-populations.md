@@ -34,12 +34,12 @@ There are no data on the presence of guanfacine in human milk or the effects on 
 The effects on milk production are also unknown.
 Guanfacine is present in the milk of lactating rats (see Data).
 If a drug is present in animal milk, it is likely that the drug will be present in human milk.
-If an infant is exposed to guanfacine through breastmilk, monitor for symptoms of hypotension and bradycardia such as sedation, lethargy, and poor feeding (see Clinical Considerations).
+If an infant is exposed to guanfacine through breast milk, monitor for symptoms of hypotension and bradycardia such as sedation, lethargy, and poor feeding (see Clinical Considerations).
 The developmental and health benefits of breastfeeding should be considered along with the mother's clinical need for INTUNIV and any potential adverse effects on the breastfed child from INTUNIV or from the underlying maternal condition.
 
 Clinical Considerations
 
-Monitor breastfeeding infants exposed to guanfacine through breastmilk for sedation, lethargy, and poor feeding.
+Monitor breastfeeding infants exposed to guanfacine through breast milk for sedation, lethargy, and poor feeding.
 
 Data
 

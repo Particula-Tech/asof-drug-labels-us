@@ -40,13 +40,13 @@ INTUNIV has significantly reduced Cmax (60% lower), bioavailability (43% lower),
 
 Pharmacological treatment of ADHD may be needed for extended periods.
 Healthcare providers should periodically re-evaluate the long-term use of INTUNIV, and adjust weight-based dosage as needed.
-The majority of children and adolescents reach optimal doses in the 0.05 to 0.12 mg/kg/day range.
+The majority of children and adolescents reach optimal doses in the 0.050 to 0.12 mg/kg/day range.
 Doses above 4 mg/day have not been evaluated in children (ages 6 to 12 years) and above 7 mg/day have not been evaluated in adolescents (ages 13 to 17 years) [see Clinical Studies (14)].
 
 ## 2.5 Discontinuation of Treatment
 
 Following discontinuation of INTUNIV, patients may experience increases in blood pressure and heart rate [see Warnings and Precautions (5.4) and Adverse Reactions (6)].
-Patients/caregivers should be instructed not to discontinue INTUNIV without consulting their health care provider.
+Patients/caregivers should be instructed not to discontinue INTUNIV without consulting their healthcare provider.
 Monitor blood pressure and pulse when reducing the dose or discontinuing the drug.
 Taper the daily dose in decrements of no more than 1 mg every 3 to 7 days to minimize the risk of rebound hypertension.
 
@@ -60,8 +60,8 @@ Dosage adjustments for INTUNIV are recommended with concomitant use of strong an
 
 Table 2: INTUNIV Dosage Adjustments for Patients Taking Concomitant CYP3A4 Inhibitors or Inducers
 
-|  | Starting INTUNIV while currently on a CYP3A4 modulator | Continuing INTUNIV while adding a CYP3A4 modulator | Continuing INTUNIV while stopping a CYP3A4 modulator |
+| - | Starting INTUNIV while currently on a CYP3A4 modulator | Continuing INTUNIV while adding a CYP3A4 modulator | Continuing INTUNIV while stopping a CYP3A4 modulator |
 | --- | --- | --- | --- |
-|  | Clinical Scenarios |  |  |
+| - | Clinical Scenarios |  |  |
 | CYP3A4 Strong and moderate Inhibitors | Decrease INTUNIV dosage to half the recommended level. (see Table 1) | Decrease INTUNIV dosage to half the recommended level. (see Table 1) | Increase INTUNIV dosage to recommended level. (see Table 1) |
 | CYP3A4 Strong and moderate Inducers | Consider increasing INTUNIV dosage up to double the recommended level. (see Table 1) | Consider increasing INTUNIV dosage up to double the recommended level over 1 to 2 weeks. (see Table 1) | Decrease INTUNIV dosage to recommended level over 1 to 2 weeks. (see Table 1) |

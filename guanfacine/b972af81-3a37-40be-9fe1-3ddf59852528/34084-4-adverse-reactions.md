@@ -22,10 +22,10 @@ Table 3: Percentage of Patients Experiencing Most Common (≥5% and at least twi
 
 | Adverse Reaction Term | Placebo (N=149) | 1 mgThe lowest dose of 1 mg used in Study 2 was not randomized to patients weighing more than 50 kg. (N=61) | 2 mg (N=150) | 3 mg (N=151) | 4 mg (N=151) | All Doses of INTUNIV (N=513) |
 | --- | --- | --- | --- | --- | --- | --- |
-|  |  | INTUNIV (mg) |  |  |  |  |
+| - | - | INTUNIV (mg) |  |  |  |  |
 | SomnolenceThe somnolence term includes somnolence, sedation, and hypersomnia. | 11% | 28% | 30% | 38% | 51% | 38% |
 | Fatigue | 3% | 10% | 13% | 17% | 15% | 14% |
-| HypotensionThe hypotension term includes hypotension, diastolic hypotension, orthostatic hypotension, blood pressure decreased, blood pressure diastolic decreased, blood pressure systolic decreased). | 3% | 8% | 5% | 7% | 8% | 7% |
+| HypotensionThe hypotension term includes hypotension, diastolic hypotension, orthostatic hypotension, blood pressure decreased, blood pressure diastolic decreased, blood pressure systolic decreased. | 3% | 8% | 5% | 7% | 8% | 7% |
 | Dizziness | 4% | 5% | 3% | 7% | 10% | 6% |
 | Lethargy | 3% | 2% | 3% | 8% | 7% | 6% |
 | Nausea | 2% | 7% | 5% | 5% | 6% | 6% |
@@ -33,10 +33,10 @@ Table 3: Percentage of Patients Experiencing Most Common (≥5% and at least twi
 
 Table 4: Adverse Reactions Leading to Discontinuation (≥2% for all doses of INTUNIV and >rate than in placebo) in Fixed Dose Studies 1 and 2
 
-|  | n | (%) | n | (%) | n | (%) | n | (%) | n | (%) | n | (%) |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-|  |  |  | INTUNIV (mg) |  |  |  |  |  |  |  |  |  |
 | Adverse Reaction Term | Placebo (N=149) |  | 1 mgThe lowest dose of 1 mg used in Study 2 was not randomized to patients weighing more than 50 kg. (N=61) |  | 2 mg (N=150) |  | 3 mg (N=151) |  | 4 mg (N=151) |  | All Doses of INTUNIV (N=513) |  |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| - | - |  | INTUNIV (mg) |  |  |  |  |  |  |  |  |  |
+| - | n | (%) | n | (%) | n | (%) | n | (%) | n | (%) | n | (%) |
 | Total patients | 4 | (3%) | 2 | (3%) | 10 | (7%) | 15 | (10%) | 27 | (18%) | 54 | (11%) |
 | SomnolenceThe somnolence term includes somnolence, sedation, and hypersomnia. | 1 | (1%) | 2 | (3%) | 5 | (3%) | 6 | (4%) | 17 | (11%) | 30 | (6%) |
 | Fatigue | 0 | (0%) | 0 | (0%) | 2 | (1%) | 2 | (1%) | 4 | (3%) | 8 | (2%) |
@@ -46,7 +46,7 @@ Table 5: Other Common Adverse Reactions (≥2% for all doses of INTUNIV and >rat
 
 | Adverse Reaction Term | Placebo (N=149) | 1 mgThe lowest dose of 1 mg used in Study 2 was not randomized to patients weighing more than 50 kg. (N=61) | 2 mg (N=150) | 3 mg (N=151) | 4 mg (N=151) | All Doses of INTUNIV (N=513) |
 | --- | --- | --- | --- | --- | --- | --- |
-|  |  | INTUNIV (mg) |  |  |  |  |
+| - | - | INTUNIV (mg) |  |  |  |  |
 | Headache | 19% | 26% | 25% | 16% | 28% | 23% |
 | Abdominal PainThe abdominal pain term includes abdominal pain, abdominal pain lower, abdominal pain upper, and abdominal tenderness. | 9% | 10% | 7% | 11% | 15% | 11% |
 | Decreased Appetite | 4% | 5% | 4% | 9% | 6% | 6% |
@@ -63,9 +63,9 @@ Table 6: Percentage of Patients Experiencing Most Common (≥5% and at least twi
 
 | Adverse Reaction Term | Placebo (N=112) | AM (N=107) | PM (N=114) | All Doses of INTUNIV (N=221) |
 | --- | --- | --- | --- | --- |
-|  |  | INTUNIV |  |  |
+| - | - | INTUNIV |  |  |
 | SomnolenceThe somnolence term includes somnolence, sedation, and hypersomnia. | 15% | 57% | 54% | 56% |
-| Abdominal PainThe abdominal pain term includes abdominal pain, abdominal pain lower, abdominal pain upper, and abdominal tenderness | 7% | 8% | 19% | 14% |
+| Abdominal PainThe abdominal pain term includes abdominal pain, abdominal pain lower, abdominal pain upper, and abdominal tenderness. | 7% | 8% | 19% | 14% |
 | Fatigue | 3% | 10% | 11% | 11% |
 | Irritability | 3% | 7% | 7% | 7% |
 | Nausea | 1% | 6% | 5% | 5% |
@@ -77,10 +77,10 @@ Table 6: Percentage of Patients Experiencing Most Common (≥5% and at least twi
 
 Table 7: Adverse Reactions Leading to Discontinuation (≥2% for all doses of INTUNIV and >rate than in placebo) in Monotherapy Flexible Dose Study 4
 
-|  | n | (%) | n | (%) | n | (%) | n | (%) |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- |
-|  |  |  | INTUNIV |  |  |  |  |  |
 | Adverse Reaction Term | Placebo (N=112) |  | AM (N=107) |  | PM (N=114) |  | All Doses of INTUNIV (N=221) |  |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| - | - |  | INTUNIV |  |  |  |  |  |
+| - | n | (%) | n | (%) | n | (%) | n | (%) |
 | Total patients | 0 | (0%) | 8 | (7%) | 7 | (6%) | 15 | (7%) |
 | SomnolenceThe somnolence term includes somnolence, sedation, and hypersomnia. | 0 | (0%) | 4 | (4%) | 3 | (3%) | 7 | (3%) |
 | Adverse reactions leading to discontinuation in ≥2% in any dose group but did not meet this criteria in all doses combined: fatigue |  |  |  |  |  |  |  |  |
@@ -89,7 +89,7 @@ Table 8: Other Common Adverse Reactions (≥2% for all doses of INTUNIV and >rat
 
 | Adverse Reaction Term | Placebo (N=112) | AM (N=107) | PM (N=114) | All Doses of INTUNIV (N=221) |
 | --- | --- | --- | --- | --- |
-|  |  | INTUNIV |  |  |
+| - | - | INTUNIV |  |  |
 | Headache | 11% | 18% | 16% | 17% |
 | InsomniaThe insomnia term includes insomnia, initial insomnia, middle insomnia, terminal insomnia, and sleep disorder. | 6% | 8% | 6% | 7% |
 | Diarrhea | 4% | 4% | 6% | 5% |
@@ -98,7 +98,7 @@ Table 8: Other Common Adverse Reactions (≥2% for all doses of INTUNIV and >rat
 | Dry Mouth | 1% | 3% | 3% | 3% |
 | Adverse reactions ≥2% for all doses of INTUNIV and >rate in placebo in any dose group but did not meet this criteria in all doses combined: affect lability (affect lability, mood swings), increased weight, syncope/loss of consciousness (loss of consciousness, presyncope, syncope), dyspepsia, tachycardia (tachycardia, sinus tachycardia), and bradycardia (bradycardia, sinus bradycardia). |  |  |  |  |
 
-Table 9: Percentage of Patients Experiencing Most Common (≥5% and at least twice the rate for placebo) Adverse Reactions in the Monotherapy Flexible Dose Study 5
+Table 9: Percentage of Patients Experiencing Most Common (≥ 5% and at least twice the rate for placebo) Adverse Reactions in the Monotherapy Flexible Dose Study 5
 
 | Adverse Reaction Term | Placebo (N=155) | All Doses of INTUNIV (N=157) |
 | --- | --- | --- |
@@ -115,7 +115,7 @@ Table 10: Other Common Adverse Reactions (≥2% for all doses of INTUNIV and >ra
 
 | Adverse Reaction Term | Placebo (N=155) | All Doses of INTUNIV (N=157) |
 | --- | --- | --- |
-|  |  | INTUNIV |
+| - | - | INTUNIV |
 | Headache | 18% | 27% |
 | Fatigue | 12% | 22% |
 | Dizziness | 10% | 16% |
@@ -136,7 +136,7 @@ Table 11: Percentage of Patients Experiencing Most Common (≥5% and at least tw
 
 | Adverse Reaction Term | Placebo+ stimulant (N=153) | AM (N=150) | PM (N=152) | All Doses (N=302) |
 | --- | --- | --- | --- | --- |
-|  |  | INTUNIV + stimulant |  |  |
+| - | - | INTUNIV + stimulant |  |  |
 | SomnolenceThe somnolence term includes somnolence, sedation, and hypersomnia. | 7% | 18% | 18% | 18% |
 | InsomniaThe insomnia term includes insomnia, initial insomnia, middle insomnia, terminal insomnia, and sleep disorder. | 6% | 10% | 14% | 12% |
 | Abdominal PainThe abdominal pain term includes abdominal pain, abdominal pain lower, abdominal pain upper, and abdominal tenderness. | 3% | 8% | 12% | 10% |
@@ -151,7 +151,7 @@ Table 12: Other Common Adverse Reactions (≥2% for all doses of INTUNIV and >ra
 
 | Adverse Reaction Term | Placebo (N=153) | AM (N=150) | PM (N=152) | All Doses of INTUNIV (N=302) |
 | --- | --- | --- | --- | --- |
-|  |  | INTUNIV + stimulant |  |  |
+| - | - | INTUNIV + stimulant |  |  |
 | Headache | 13% | 21% | 21% | 21% |
 | Diarrhea | 1% | 4% | 3% | 4% |
 | HypotensionThe hypotension term includes hypotension, diastolic hypotension, orthostatic hypotension, blood pressure decreased, blood pressure diastolic decreased, blood pressure systolic decreased. | 0% | 4% | 2% | 3% |
@@ -202,7 +202,7 @@ Other Adverse Reactions Observed in Clinical Studies
 
 Table 13 includes additional adverse reactions observed in short-term, placebo-controlled and long-term, open-label clinical studies not included elsewhere in section 6.1, listed by organ system.
 
-Table 13: Other adverse reactions observed in clinical studies
+Table 13: Other Adverse Reactions Observed in Clinical Studies
 
 | Body System | Adverse Reaction |
 | --- | --- |
@@ -210,7 +210,7 @@ Table 13: Other adverse reactions observed in clinical studies
 | General | Asthenia, chest pain |
 | Immune System Disorders | Hypersensitivity |
 | Investigations | Increased alanine amino transferase |
-| Nervous system | Convulsion |
+| Nervous System | Convulsion |
 | Renal | Increased urinary frequency |
 | Vascular | Hypertension, pallor |
 
@@ -219,7 +219,7 @@ Table 13: Other adverse reactions observed in clinical studies
 The following adverse reactions have been identified during post-approval use of guanfacine.
 Because these reactions are reported voluntarily from a population of uncertain size, it is not always possible to reliably estimate their frequency or establish a causal relationship to drug exposure.
 
-Less frequent, possibly guanfacine-related events observed in the post-marketing study and/or reported spontaneously, not included in section 6.1, include:
+Less frequent, possibly guanfacine-related events observed in the postmarketing study and/or reported spontaneously, not included in section 6.1, include:
 
 General: edema, malaise, tremor
 

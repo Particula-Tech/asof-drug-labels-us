@@ -36,7 +36,7 @@ Table 15: Comparison of Pharmacokinetics: INTUNIV vs. Immediate release Guanfaci
 | --- | --- | --- |
 | Cmax (ng/mL) | 1.0 ± 0.3 | 2.5 ± 0.6 |
 | AUC0-∞ (ng∙h/mL) | 32 ± 9 | 56 ± 15 |
-| tmax (h) | 6.0 (4.0 – 8.0) | 3.0 (1.5-4.0) |
+| tmax (h) | 6.0 (4.0 – 8.0) | 3.0 (1.5 - 4.0) |
 | t½ (h) | 18 ± 4 | 16 ± 3 |
 | Note: Values are mean +/- SD, except for tmax which is median (range) |  |  |
 

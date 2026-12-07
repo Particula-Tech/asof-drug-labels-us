@@ -25,7 +25,7 @@ Titrate INTUNIV slowly and monitor vital signs frequently in patients with cardi
 
 ## 5.4 Rebound Hypertension
 
-In post marketing experience, abrupt discontinuation of INTUNIV has resulted in clinically significant and persistent rebound hypertension above baseline levels and increases in heart rate.
+In postmarketing experience, abrupt discontinuation of INTUNIV has resulted in clinically significant and persistent rebound hypertension above baseline levels and increases in heart rate.
 Hypertensive encephalopathy has also been reported in association with rebound hypertension with both INTUNIV and immediate release guanfacine [see Adverse Reactions (6.2)].
 In these cases, high-dosage guanfacine was discontinued; concomitant stimulant use was also reported, which may potentially increase hypertensive response upon abrupt discontinuation of guanfacine.
 Children commonly have gastrointestinal illnesses that lead to vomiting, and a resulting inability to take medications, so they may be especially at risk for rebound hypertension.
