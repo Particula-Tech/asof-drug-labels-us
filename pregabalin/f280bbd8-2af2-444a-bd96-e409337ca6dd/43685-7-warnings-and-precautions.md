@@ -54,12 +54,15 @@ Should suicidal thoughts and behavior emerge during treatment, the prescriber ne
 Inform patients, their caregivers, and families that LYRICA CR can increase the risk of suicidal thoughts and behavior and advise them of the need to be alert for the emergence or worsening of the signs and symptoms of depression, any unusual changes in mood or behavior, or the emergence of suicidal thoughts, behavior, or thoughts about self-harm.
 Report behaviors of concern immediately to healthcare providers.
 
-## 5.4 Increased Risk of Adverse Reactions with Abrupt or Rapid Discontinuation
+## 5.4 Increased Risk of Seizures and Other Adverse Reactions with Discontinuation
 
-Following abrupt or rapid discontinuation of LYRICA CR, some patients reported symptoms including, insomnia, nausea, headache, anxiety, and diarrhea [see Adverse Reactions (6.2), Drug Abuse and Dependence (9.3)].
+LYRICA CR should not be discontinued abruptly.
+
+Following discontinuation or dose reduction of LYRICA CR, some patients reported symptoms including seizures, insomnia, nausea, headache, anxiety, and diarrhea [see Adverse Reactions (6.2), Drug Abuse and Dependence (9.3)].
+In some patients, these symptoms occurred even when LYRICA CR was tapered over weeks or months.
 Suicidal behavior and ideation have also been reported in patients after discontinuation of pregabalin [see Warnings and Precautions (5.3)].
-Increased seizure frequency may occur in patients with seizure disorders taking LYRICA CR for pain if LYRICA CR is rapidly discontinued.
-Taper LYRICA CR gradually over a minimum of 1 week rather than discontinuing the drug abruptly.
+
+If LYRICA CR is discontinued or the dose is reduced, it is recommended that this be done gradually [see Dosage and Administration (2.2)].
 The efficacy of LYRICA CR as adjunctive therapy for adult patients with partial onset seizures has not been established.
 
 ## 5.5 Respiratory Depression

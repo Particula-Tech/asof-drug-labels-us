@@ -27,11 +27,12 @@ Steady-State Pharmacokinetics for LYRICA CR 165 mg Once Daily and LYRICA 75 mg T
 | --- | --- | --- |
 | N | 24 | 24 |
 | Cmax (µg/mL) | 2.0 (17) | 3.2 (21) |
-| Tmax (h) | 8.0 (5.0 - 12.0) | 0.7 (0.7 - 1.5) |
+| Tmax (h) | 8.0 (5.0-12.0) | 0.7 (0.7-1.5) |
 | AUC24 (µg•h/mL) | 29.4 (17) | 31.5 (18) |
 | Cmin (µg/mL) | 0.44 (24) | 0.59 (25) |
 | Note: Geometric mean (%CV) for AUC24, Cmax, Cmin; median (range) for Tmax. |  |  |
-| Abbreviations: AUC24=area under the curve over 24 hours; BID=every 12 hours; Cmax=peak concentrations; Cmin=minimum concentrations; N=Number of subjects; Tmax=time to peak concentrations. |  |  |
+
+Abbreviations: AUC24=area under the curve over 24 hours; BID=every 12 hours; Cmax=peak concentrations; Cmin=minimum concentrations; N=Number of subjects; Tmax=time to peak concentrations.
 
 ### Absorption
 

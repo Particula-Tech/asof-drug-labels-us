@@ -129,5 +129,5 @@ There are postmarketing reports of life-threatening or fatal respiratory depress
 
 In addition, there are postmarketing reports of events related to reduced lower gastrointestinal tract function (e.g., intestinal obstruction, paralytic ileus, constipation) when LYRICA was co-administered with medications that have the potential to produce constipation, such as opioid analgesics.
 
-There are postmarketing reports of withdrawal symptoms after discontinuation of pregabalin.
+There are postmarketing reports of withdrawal symptoms after discontinuation or dose reduction of pregabalin.
 Reported adverse reactions include, but are not limited to, seizures, depression, suicidal ideation and behavior, agitation, confusion, disorientation, psychotic symptoms, anxiety, insomnia, nausea, pain, sweating, tremor, headache, dizziness, malaise, and diarrhea.

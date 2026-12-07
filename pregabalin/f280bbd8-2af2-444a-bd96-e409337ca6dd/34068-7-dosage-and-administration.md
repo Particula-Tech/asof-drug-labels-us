@@ -6,13 +6,17 @@ LYRICA CR should be administered once daily after an evening meal.
 
 LYRICA CR should be swallowed whole and should not be split, crushed, or chewed.
 
-When discontinuing LYRICA CR, taper gradually over a minimum of 1 week.
-
 Instruct patients that if they miss taking their dose of LYRICA CR after an evening meal, then they should take their usual dose of LYRICA CR prior to bedtime following a snack.
 If they miss taking the dose of LYRICA CR prior to bedtime, then they should take their usual dose of LYRICA CR following a morning meal.
 If they miss taking the dose of LYRICA CR following the morning meal, then they should take their usual dose of LYRICA CR at the usual time that evening following an evening meal [see Patient Counseling Information (17)].
 
-## 2.2 Neuropathic Pain Associated with Diabetic Peripheral Neuropathy
+## 2.2 Safe Reduction or Discontinuation of LYRICA CR
+
+LYRICA CR should not be discontinued abruptly.
+
+If the LYRICA CR dose is reduced or it is discontinued, particularly after taking high doses or for a prolonged duration, individualize the reduction schedule and modify as needed to minimize withdrawal symptoms before making the next dose reduction [see Warnings and Precautions (5.4)].
+
+## 2.3 Neuropathic Pain Associated with Diabetic Peripheral Neuropathy
 
 Begin dosing at 165 mg once daily and increase to 330 mg once daily within 1 week based on individual patient response and tolerability.
 The maximum recommended dose of LYRICA CR is 330 mg once daily.
@@ -20,7 +24,7 @@ The maximum recommended dose of LYRICA CR is 330 mg once daily.
 Although LYRICA was studied at 600 mg/day, there was no evidence that this dose conferred additional significant benefit and this dose was less well tolerated.
 In view of the dose-dependent adverse reactions with LYRICA, treatment with doses above 330 mg/day is not recommended for LYRICA CR.
 
-## 2.3 Postherpetic Neuralgia
+## 2.4 Postherpetic Neuralgia
 
 Begin dosing at 165 mg once daily and increase to 330 mg once daily within 1 week based on individual patient response and tolerability.
 
@@ -28,7 +32,7 @@ Patients who do not experience sufficient pain relief following 2 to 4 weeks of 
 In view of the dose-dependent adverse reactions and the higher rate of treatment discontinuation due to adverse reactions, dosing above 330 mg/day should be reserved only for those patients who have on-going pain and are tolerating 330 mg daily.
 The maximum recommended dose of LYRICA CR is 660 mg once daily.
 
-## 2.4 Conversion from LYRICA Capsules or Oral Solution to LYRICA CR
+## 2.5 Conversion from LYRICA Capsules or Oral Solution to LYRICA CR
 
 When switching from LYRICA to LYRICA CR on the day of the switch, instruct patients to take their morning dose of LYRICA as prescribed and initiate LYRICA CR therapy after an evening meal.
 
@@ -44,7 +48,7 @@ Conversion from LYRICA Capsules or Oral Solution to LYRICA CR
 | 450 mg/daily | 495 mg/day495 mg = 3 × 165 mg tablets taken once a day. |
 | 600 mg/daily | 660 mg/day660 mg = 2 × 330 mg tablets taken once a day. |
 
-## 2.5 Patients with Renal Impairment
+## 2.6 Patients with Renal Impairment
 
 Use of LYRICA CR is not recommended for patients with creatinine clearance (CLcr) less than 30 mL/min or who are undergoing hemodialysis.
 Those patients should receive LYRICA.

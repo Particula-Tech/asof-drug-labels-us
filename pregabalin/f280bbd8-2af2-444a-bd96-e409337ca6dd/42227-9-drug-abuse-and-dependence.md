@@ -13,5 +13,10 @@ Carefully evaluate all patients treated with LYRICA CR for history of drug abuse
 
 ## 9.3 Dependence
 
+Physical dependence is a state that develops as a result of physiological adaptation in response to repeated drug use, manifested by withdrawal signs and symptoms after abrupt discontinuation or a significant dose reduction of a drug.
+
+Physical dependence can occur in patients treated with LYRICA CR.
 In clinical studies, following abrupt or rapid discontinuation of LYRICA CR, some patients reported symptoms including insomnia, nausea, headache, diarrhea, or anxiety [see Warnings and Precautions (5.4)], consistent with physical dependence.
+Withdrawal symptoms have also been reported during pregabalin dose reduction.
 In the postmarketing setting, in addition to these reported symptoms, other reported adverse reactions include, but are not limited to, seizures, depression, suicidal ideation and behavior, agitation, confusion, disorientation, psychotic symptoms, pain, sweating, tremor, dizziness, and malaise.
+Discontinue LYRICA CR by gradual taper to reduce the risk of symptoms of withdrawal [see Dosage and Administration (2.2)].

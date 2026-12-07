@@ -34,11 +34,10 @@ CNS Depressants
 Inform patients who require concomitant treatment with central nervous system depressants such as opiates or benzodiazepines that they may experience additive CNS side effects, such as respiratory depression, somnolence, and dizziness [see Warnings and Precautions (5.5, 5.6) and Drug Interactions (7)].
 Advise patients to avoid consuming alcohol while taking LYRICA CR, as LYRICA CR may potentiate the impairment of motor skills and sedating effects of alcohol [see Drug Interactions (7)].
 
-Abrupt or Rapid Discontinuation
+Increased Risk of Seizures and Other Adverse Reactions with Discontinuation
 
 Advise patients to take LYRICA CR as prescribed.
-Abrupt or rapid discontinuation may result in insomnia, nausea, headache, anxiety, or diarrhea.
-Advise patients with seizure disorders that abrupt or rapid discontinuation may increase seizure frequency [see Warnings and Precautions (5.4)].
+Discontinuation may result in symptoms such as seizures, insomnia, nausea, headache, anxiety, or diarrhea [see Warnings and Precautions (5.4) and Drug Abuse and Dependence (9.3)].
 
 Missed Dose
 
@@ -83,10 +82,10 @@ Instruct diabetic patients to pay particular attention to skin integrity while b
 
 Distributed by: Viatris Specialty LLC Morgantown, WV 26505 U.S.A.
 
-© 2025 Viatris Inc.
+© 2026 Viatris Inc.
 
 LYRICA is a registered trademark of Viatris Specialty LLC, a Viatris Company.
 
 The brands listed are trademarks of their respective owners.
 
-UPJ:LYRCCR:R3
+UPJ:LYRCCR:RX5
