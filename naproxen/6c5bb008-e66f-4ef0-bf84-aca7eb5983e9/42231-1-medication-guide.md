@@ -128,4 +128,4 @@ www.glenmarkpharma-us.com
 
 This Medication Guide has been approved by the U.S. Food and Drug Administration.
 
-1. Revised: July 2025
+- Revised: July 2025
