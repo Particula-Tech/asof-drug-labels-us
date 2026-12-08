@@ -1,8 +1,8 @@
 # 16 HOW SUPPLIED/STORAGE AND HANDLING
 
-Tranexamic Acid Injection is a clear and colorless solution supplied in the following presentations:
+Tranexamic Acid Injection, USP is a clear and colorless solution supplied in the following presentations:
 
-| Tranexamic Acid Injection 1,000 mg/10 mL (100 mg/mL) |  |
+| Tranexamic Acid Injection, USP 1,000 mg/10 mL (100 mg/mL) |  |
 | --- | --- |
 | NDC 39822-100-1 | 10 x 10 mL single-dose vials |
 

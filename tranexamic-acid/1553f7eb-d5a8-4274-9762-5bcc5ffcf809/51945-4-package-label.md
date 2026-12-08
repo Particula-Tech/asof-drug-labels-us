@@ -16,8 +16,6 @@ Discard any remaining portion after single use
 
 Rx only
 
-10 mL vial
-
 Tranexamic 10 mL Vial Carton
 
 NDC 39822-1000-1
