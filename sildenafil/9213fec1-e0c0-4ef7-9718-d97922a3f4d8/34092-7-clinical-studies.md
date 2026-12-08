@@ -17,7 +17,7 @@ Of these, 354 patients received VYBRIQUE and 121 patients received placebo witho
 The initial dose was 50 mg for subjects under 65 years and 25 mg for subjects 65 years or older with dose adjustment permitted up to 50 mg (for subjects 65 years or older), 75 mg or 100 mg or down to 25 mg based on efficacy and tolerability.
 By the end of the study, 94 (26.6%) and 115 (32.5%) patients in the VYBRIQUE group were receiving 75 mg or 100 mg respectively.
 The efficacy of VYBRIQUE, administered at flexible doses of 25 mg, 50 mg, 75 mg and 100 mg for the treatment of ED, was superior to placebo.
-Efficacy results are shown in Figure 6.
+Efficacy results are shown in Table 5.
 Subgroup analyses by age, race, and ethnicity showed efficacy results consistent with the overall population.
 
 *Statistically significant differences vs. placebo; p-value <0.001
