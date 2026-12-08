@@ -58,11 +58,11 @@ Table 18: Response in Newly Diagnosed CML Study (84-Month Data)
 
 *p less than 0.001, Fischer’s exact test.
 
-1Hematologic response criteria (all responses to be confirmed after greater than or equal to 4 weeks):
+1Hematologic response criteria(all responses to be confirmed after greater than or equal to 4 weeks):
 
 WBC less than 10 x 10 9/L, platelet less than 450 x 10 9/L, myelocyte + metamyelocyte less than 5% in blood, no blasts and promyelocytes in blood, no extramedullary involvement.
 
-2Cytogenetic response criteria (confirmed after greater than or equal to 4 weeks): complete (0% Ph+ metaphases) or partial (1% to 35%).
+2Cytogenetic response criteria(confirmed after greater than or equal to 4 weeks): complete (0% Ph+ metaphases) or partial (1% to 35%).
 A major response (0% to 35%) combines both complete and partial responses.
 
 3Unconfirmed cytogenetic response is based on a single bone marrow cytogenetic evaluation, therefore unconfirmed complete or partial cytogenetic responses might have had a lesser cytogenetic response on a subsequent bone marrow evaluation.
@@ -95,15 +95,15 @@ Table 19: Efficacy (MMR and CCyR) of Imatinib Mesylate Compared to Nilotinib in 
 |  | N=283 | N=282 |
 | MMR at 12 months (95% CI) | 22% (17.6, 27.6) | 44% (38.4, 50.3) |
 | P-Value 5 | <0.0001 |  |
-| CCyR 6 by 12 months (95% CI) | 65% (59.2, 70.6) | 80% (75, 84.6) |
+| CCyR 6by 12 months (95% CI) | 65% (59.2, 70.6) | 80% (75, 84.6) |
 | MMR at 24 months (95% CI) | 38% (31.8, 43.4) | 62% (55.8, 67.4) |
-| CCyR 6 by 24 months (95% CI) | 77% (71.7, 81.8) | 87% (82.4, 90.6) |
+| CCyR 6by 24 months (95% CI) | 77% (71.7, 81.8) | 87% (82.4, 90.6) |
 
 Abbreviations: CCyR, complete cytogenetic response; MMR, major molecular response; Ph+ CML-CP, Philadelphia chromosome positive chronic myeloid leukemia-chronic phase.
 
-a CMH test stratified by Sokal risk group.
+aCMH test stratified by Sokal risk group.
 
-b CCyR: 0% Ph+ metaphases.
+bCCyR: 0% Ph+ metaphases.
 Cytogenetic responses were based on the percentage of Ph-positive metaphases among greater than or equal to 20 metaphase cells in each bone marrow sample.
 
 By the 60 months, MMR was achieved by 60% of patients on imatinib mesylate and 77% of patients on nilotinib.
@@ -152,11 +152,11 @@ Table 20: Response in Chronic Myeloid Leukemia Studies
 | Return to Chronic Phase (RTC) | Not applicable | 20% | 18% |
 | Major Cytogenic Response 2 | 60% [55.3 to 63.8] | 21% [16.2 to 27.1] | 7% [14.5 to 11.2] |
 | (Unconfirmed 3) | (65%) | (27%) | (15%) |
-| Complete 4 (Unconfirmed 3) | 39% (47%) | 16% (20%) | 2% |
+| Complete 4(Unconfirmed 3) | 39% (47%) | 16% (20%) | 2% |
 
 Abbreviations: BM, bone marrow; PB, peripheral blood.
 
-1 Hematologic response criteria (all responses to be confirmed after greater than or equal to 4 weeks):
+1Hematologic response criteria (all responses to be confirmed after greater than or equal to 4 weeks):
 
 CHR: Chronic phase study [WBC less than 10 x 10 9/L, platelet less than 450 x 10 9/L, myelocytes + metamyelocytes less than 5% in blood, no blasts and promyelocytes in blood, basophils less than 20%, no extramedullary involvement] and in the accelerated and blast crisis studies [absolute neutrophil count (ANC) greater than or equal to 1.5 x 10 9/L, platelets greater than or equal to 100 x 10 9/L, no blood blasts, BM blasts less than 5% and no extramedullary disease].
 
@@ -164,12 +164,12 @@ NEL: Same criteria as for CHR but ANC greater than or equal to 1 x 10 9/L and pl
 
 RTC: less than 15% blasts BM and PB, less than 30% blasts + promyelocytes in BM and PB, less than 20% basophils in PB, no extramedullary disease other than spleen and liver (accelerated and blast crisis studies).
 
-2 Cytogenetic response criteria (confirmed after greater than or equal to 4 weeks): complete (0% Ph+ metaphases) or partial (1% to 35%).
+2Cytogenetic response criteria (confirmed after greater than or equal to 4 weeks): complete (0% Ph+ metaphases) or partial (1% to 35%).
 A major response (0% to 35%) combines both complete and partial responses.
 
-3 Unconfirmed cytogenetic response is based on a single bone marrow cytogenetic evaluation, therefore unconfirmed complete or partial cytogenetic responses might have had a lesser cytogenetic response on a subsequent bone marrow evaluation.
+3Unconfirmed cytogenetic response is based on a single bone marrow cytogenetic evaluation, therefore unconfirmed complete or partial cytogenetic responses might have had a lesser cytogenetic response on a subsequent bone marrow evaluation.
 
-4 Complete cytogenetic response confirmed by a second bone marrow cytogenetic evaluation performed at least 1 month after the initial bone marrow study.
+4Complete cytogenetic response confirmed by a second bone marrow cytogenetic evaluation performed at least 1 month after the initial bone marrow study.
 
 The median time to hematologic response was 1 month.
 In late chronic phase CML, with a median time from diagnosis of 32 months, an estimated 87.8% of patients who achieved MCyR maintained their response 2 years after achieving their initial response.
