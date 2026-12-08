@@ -1,5 +1,7 @@
 # 12 CLINICAL PHARMACOLOGY
 
+.
+
 ## 12.1 Mechanism of Action
 
 Lidocaine hydrochloride is an amide local anesthetic agent that stabilizes the neuronal membrane by inhibiting the ionic fluxes required for the initiation and conduction of impulses, thereby effecting local anesthetic action.
@@ -22,5 +24,6 @@ The primary metabolite in urine is a conjugate of 4-hydroxy-2, 6-dimethylaniline
 
 Studies of lidocaine metabolism following intravenous bolus injections have shown that the elimination half-life of this agent is typically 1.5 to 2 hours.
 Because of the rate at which lidocaine is metabolized, any condition that affects liver function may alter lidocaine kinetics.
+
 The half-life may be prolonged twofold or more in patients with liver dysfunction.
 Renal dysfunction does not affect lidocaine kinetics but may increase the accumulation of metabolites.
