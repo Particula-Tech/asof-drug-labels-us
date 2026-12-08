@@ -26,4 +26,4 @@ Systemic exposure of phentermine may increase up to 91%, 45%, and 22% in patient
 Drug Interactions
 
 In a single-dose study comparing the exposures after oral administration of a combination capsule of 15 mg phentermine and 92 mg topiramate to the exposures after oral administration of a 15 mg phentermine capsule or a 92 mg topiramate capsule, there is no significant topiramate exposure change in the presence of phentermine.
-However in the presence of topiramate, phentermine C maxand AUC increase 13% and 42%, respectively.
+However in the presence of topiramate, phentermine C max and AUC increase 13% and 42%, respectively.
