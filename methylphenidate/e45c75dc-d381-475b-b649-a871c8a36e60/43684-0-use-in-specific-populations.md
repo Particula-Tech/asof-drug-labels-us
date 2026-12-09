@@ -48,16 +48,15 @@ Monitor breastfeeding infants of Methylphenidate HCl Extended-Release Capsules C
 
 The safety and effectiveness of Methylphenidate HCl Extended-Release Capsules CD for the treatment of ADHD have been established in pediatric patients 6 years of age and older.
 
-The safety and effectiveness of Methylphenidate HCl Extended-Release Capsules CD have not been established in pediatric patients below the age of 6 years.
+The safety and effectiveness of Methylphenidate HCl Extended-Release Capsules CD have not been established, and its use is not recommended, in pediatric patients less than 6 years of age.
 In studies evaluating extended-release methylphenidate products, patients 4 to <6 years of age had higher systemic methylphenidate exposures than those observed in older pediatric patients at the same dosage.
 Pediatric patients 4 to <6 years of age also had a higher incidence of adverse reactions, including weight loss.
-Therefore, the use of Methylphenidate HCl Extended-Release Capsules CD is not recommended in pediatric patients less than 6 years of age.
 
 Long-Term Suppression of Growth
 
 CNS stimulants have been associated with weight loss and slowing of growth rate in pediatric patients.
-Growth (weight and height) should be monitored in pediatric patients during treatment with CNS stimulants, including Metadate CD.
-Pediatric patients who are not growing or gaining weight as expected may need to have their Methylphenidate HCl Extended-Release Capsules CD treatment interrupted [see Warnings and Precautions (5.6)].
+Growth (weight and height) should be monitored in pediatric patients 6 years of age and older during treatment with CNS stimulants, including Metadate CD.
+Pediatric patients 6 years of age and older who are not growing or gaining weight as expected may need to have their Methylphenidate HCl Extended-Release Capsules CD treatment interrupted [see Warnings and Precautions (5.6)].
 
 Juvenile Animal Toxicity Data
 
@@ -68,4 +67,4 @@ The clinical significance of the long-term behavioral effects observed in rats i
 
 ## 8.5 Geriatric Use
 
-Methylphenidate HCl Extended-Release Capsules CD has not been studied in patients over the age of 65 years and is not indicated for use in adults.
+Methylphenidate HCl Extended-Release Capsules CD has not been studied in patients 65 years of age and older and is not indicated for use in adults.

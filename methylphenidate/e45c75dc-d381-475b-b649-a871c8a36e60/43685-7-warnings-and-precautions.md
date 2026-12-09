@@ -3,12 +3,12 @@
 ## 5.1 Abuse, Misuse, and Addiction
 
 Methylphenidate HCl Extended-Release Capsules CD has a high potential for abuse and misuse.
-The use of Methylphenidate HCl Extended-Release Capsules CD exposes individuals to the risks of abuse and misuse, which can lead to the development of a substance use disorder, including addiction.
+The use of Methylphenidate HCl Extended-Release Capsules CD exposes individuals to the risks of abuse and misuse, which can lead to the development of a substance use disorder, including addiction [see Drug Abuse and Dependence (9.2)].
 Misuse and abuse of CNS stimulants, including Methylphenidate HCl Extended-Release Capsules CD, can result in overdose and death [see Overdosage (10)], and this risk is increased with a higher dosage or unapproved methods of administration, such as snorting or injection.
 
 Before prescribing Methylphenidate HCl Extended-Release Capsules CD, assess each patient’s risk for abuse, misuse, and addiction.
 Educate patients and their families about these risks and proper disposal of any unused drug.
-Advise patients and/or their caregivers to store Methylphenidate HCl Extended-Release Capsules CD in a safe place, preferably locked, and instruct patients and/or their caregivers to not give Methylphenidate HCl Extended-Release Capsules CD to anyone else.
+Advise patients and/or their caregivers to store Methylphenidate HCl Extended-Release Capsules CD in a safe place, preferably locked, and instruct patients and/or their caregivers not to give Methylphenidate HCl Extended-Release Capsules CD to anyone else.
 Throughout Methylphenidate HCl Extended-Release Capsules CD treatment, reassess each patient’s risk of abuse, misuse, and addiction and frequently monitor for signs and symptoms of abuse, misuse, and addiction.
 
 ## 5.2 Risks to Patients with Serious Cardiac Disease
@@ -57,17 +57,17 @@ Signs and symptoms of these cases of peripheral vasculopathy were usually interm
 Effects of peripheral vasculopathy, including Raynaud’s phenomenon, were observed in post-marketing reports and at the therapeutic dosages of CNS stimulants in all age groups throughout the course of treatment.
 Signs and symptoms generally improved after dosage reduction in or discontinuation of the CNS stimulant.
 
-Carefully assess for digital changes during Methylphenidate HCl Extended-Release Capsules CD treatment.
+During Methylphenidate HCl Extended-Release Capsules CD treatment, carefully assess for digital changes.
 Further clinical evaluation (e.g., rheumatology referral) may be appropriate for Methylphenidate HCl Extended-Release Capsules CD-treated patients who develop signs of symptoms of peripheral vasculopathy.
 
 ## 5.7 Long-Term Suppression of Growth in Pediatric Patients
 
 CNS stimulants have been associated with weight loss and slowing of growth rate in pediatric patients.
-Careful follow-up of weight and height in pediatric patients ages 7 to 10 years who were randomized to either methylphenidate or non-medication treatment groups over 14 months, as well as in naturalistic subgroups of newly methylphenidate-treated and non-medication treated pediatric patients over 36 months (to the ages of 10 to 13 years), suggests that pediatric patients who received methylphenidate treatment for 7 days per week throughout the year had a temporary slowing in growth rate (on average, a total of about 2 cm less growth in height and 2.7 kg less growth in weight over 3 years), without evidence of growth rebound during this development period.
-Methylphenidate HCl Extended-Release Capsules CD is not approved for use and is not recommended in pediatric patients below 6 years of age because of a higher incidence of adverse reactions including weight loss [see Use in Specific Populations (8.4)].
+Careful follow-up of weight and height in pediatric patients 7 to 10 years of age who were randomized to either methylphenidate or non-medication treatment groups over 14 months, as well as in naturalistic subgroups of newly methylphenidate-treated and non-medication treated pediatric patients 10 to 13 years of age over 36 months, suggests that pediatric patients who received methylphenidate treatment for 7 days per week throughout the year had a temporary slowing in growth rate (on average, a total of about 2 cm less growth in height and 2.7 kg less growth in weight over 3 years), without evidence of growth rebound during this development period.
+Closely monitor growth (weight and height) in Methylphenidate HCl Extended-Release Capsules CD-treated pediatric patients 6 years of age and older.
+Pediatric patients 6 years of age and older who are not growing or gaining height or weight as expected may need to have their Methylphenidate HCl Extended-Release Capsules CD treatment interrupted.
 
-Closely monitor growth (weight and height) in Methylphenidate HCl Extended-Release Capsules CD-treated pediatric patients.
-Pediatric patients who are not growing or gaining height or weight as expected may need to have their Methylphenidate HCl Extended-Release Capsules CD treatment interrupted.
+Methylphenidate HCl Extended-Release Capsules CD is not approved, and is not recommended, for use in pediatric patients less than 6 years of age because of a higher incidence of adverse reactions, including weight loss, with the use of other extended-release methylphenidate products [see Use in Specific Populations (8.4)].
 
 ## 5.8 Acute Angle Closure Glaucoma
 

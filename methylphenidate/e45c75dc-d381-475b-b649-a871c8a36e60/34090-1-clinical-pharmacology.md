@@ -14,11 +14,11 @@ The exposure-response relationship and time course of pharmacodynamic response f
 
 ## 12.3 Pharmacokinetics
 
-Following one week of 20 mg/day or 40 mg/day of Methylphenidate HCl Extended-Release Capsules CD to pediatric patients aged 7 to12 years old with ADHD, Cmax and AUC of methylphenidate were approximately proportional to the administered dosage.
+Following one week of 20 mg/day or 40 mg/day of Methylphenidate HCl Extended-Release Capsules CD to pediatric patients 7 to12 years of age with ADHD, Cmax and AUC of methylphenidate were approximately proportional to the administered dosage.
 
 Absorption
 
-Following administration of Methylphenidate HCl Extended-Release Capsules CD in pediatric patients aged 7 to 12 years old with ADHD, the plasma concentration time profile of methylphenidate showed two phases of drug release with a sharp, initial slope similar to a methylphenidate immediate-release tablet (median Tmax1 about 1.5 hours post dosage), and a second rising portion approximately three hours later (median Tmax2 about 4.5 hours post dosage)*, followed by a gradual decline (Figure 1).
+Following administration of Methylphenidate HCl Extended-Release Capsules CD in pediatric patients 7 to 12 years of age with ADHD, the plasma concentration time profile of methylphenidate showed two phases of drug release with a sharp, initial slope similar to a methylphenidate immediate-release tablet (median Tmax1 about 1.5 hours post dosage), and a second rising portion approximately three hours later (median Tmax2 about 4.5 hours post dosage)*, followed by a gradual decline (Figure 1).
 The means for Cmax and area under the curve (AUC) following a dosage of 20 mg of Methylphenidate HCl Extended-Release Capsules CD were slightly lower than those seen with 10 mg of the immediate-release methylphenidate, dosed at 0 and 4 hours.
 
 *25-30% of the patients had only one observed peak (Cmax) concentration of methylphenidate.
@@ -49,7 +49,7 @@ Specific Populations
 
 - Male and Female Patients: The pharmacokinetics of methylphenidate after a single dosage of Methylphenidate HCl Extended-Release Capsules CD were similar between adult males and females.
 - Patients with Renal Impairment: Methylphenidate HCl Extended-Release Capsules CD has not been studied in patients with renal impairment.
-  Since renal clearance is not an important route of methylphenidate clearance, and the major metabolite (ritalinic acid), has little or no pharmacologic activity, renal impairment is expected to have minimal effect on the pharmacokinetics of methylphenidate after Methylphenidate HCl Extended-Release Capsules CD administration.
+  Because renal clearance is not an important route of methylphenidate clearance, and the major metabolite (ritalinic acid), has little or no pharmacologic activity, renal impairment is expected to have minimal effect on the pharmacokinetics of methylphenidate after Methylphenidate HCl Extended-Release Capsules CD administration.
 - Patients with Hepatic Impairment: Methylphenidate HCl Extended-Release Capsules CD has not been studied in patients with hepatic impairment.
   Hepatic impairment is expected to have minimal effect on the pharmacokinetics of methylphenidate because it is metabolized primarily to ritalinic acid by nonmicrosomal hydrolytic esterases that are widely distributed throughout the body.
 - Racial or Ethnic Groups: The influence of race on the pharmacokinetics of methylphenidate after Methylphenidate HCl Extended-Release Capsules CD administration has not been studied.
@@ -58,6 +58,6 @@ Drug Interaction Studies
 
 Alcohol: An in vitro study was conducted to explore the effect of alcohol on the release characteristics of methylphenidate from the Methylphenidate HCl Extended-Release Capsules CD 60 mg extended-release capsules.
 At an alcohol concentration of 40%, there was an increase in the release rate of methylphenidate in the first hour, resulting in 84% of the methylphenidate being released.
-The results with the 60 mg capsule are considered to be representative of the other strengths [see Drug Interactions (7)].
+The results with the 60 mg extended-release capsules are representative of the results of other strengths [see Drug Interactions (7)].
 
 In vitro studies showed that methylphenidate did not inhibit cytochrome P450 isoenzymes at clinically observed plasma drug concentrations.

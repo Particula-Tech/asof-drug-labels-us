@@ -6,7 +6,7 @@ Table 3: Clinically Significant Drug Interactions with Methylphenidate HCl Exten
 
 | Monoamine Oxidase Inhibitors |  |
 | --- | --- |
-| Prevention or Management | Concomitant use of Methylphenidate HCl Extended-Release Capsules CD with MAOIs or within 14 days after discontinuing an MAOI is contraindicated. |
+| Prevention or Management | Concomitant use of Methylphenidate HCl Extended-Release Capsules CD with MAOIs or within 14 days following discontinuation of MAOI treatment is contraindicated. |
 | Mechanism and Clinical Effect(s) | Concomitant use of CNS stimulants, including Methylphenidate HCl Extended-Release Capsules CD with MAOIs, can cause hypertensive crisis. Potential outcomes include death, stroke, myocardial infarction, aortic dissection, ophthalmological complications, eclampsia, pulmonary edema, and renal failure. |
 | Antihypertensive Drugs |  |
 | Prevention or Management | Increase monitoring for blood pressure and adjust the dosage of the antihypertensive drug, as needed. |

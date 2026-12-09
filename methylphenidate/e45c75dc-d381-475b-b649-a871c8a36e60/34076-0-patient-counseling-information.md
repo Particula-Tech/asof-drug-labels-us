@@ -5,7 +5,7 @@ Advise the patient and/or their caregivers to read the FDA-approved patient labe
 Abuse, Misuse, and Addiction
 
 Educate patients and their families about the risks of abuse, misuse, and addiction of Methylphenidate HCl Extended-Release Capsules CD, which can lead to overdose and death, and proper disposal of any unused drug [see Warnings and Precautions (5.1)], Drug Abuse and Dependence (9.2), Overdosage (10)].
-Advise them to store Methylphenidate HCl Extended-Release Capsules CD in a safe place, preferably locked, and instruct them to not give Methylphenidate HCl Extended-Release Capsules CD to anyone else.
+Advise them to store Methylphenidate HCl Extended-Release Capsules CD in a safe place, preferably locked, and instruct them not to give Methylphenidate HCl Extended-Release Capsules CD to anyone else.
 
 Risks to Patients with Serious Cardiac Disease
 
@@ -27,7 +27,7 @@ Instruct them to seek immediate medical attention in the event of priapism [see 
 
 Peripheral Vasculopathy, Including Raynaud’s Phenomenon
 
-Instruct patients and/or their caregivers about the risk of peripheral vasculopathy, including Raynaud’s phenomenon, and associated signs and symptoms; to report to their healthcare provider immediately with any signs of unexplained wounds appearing on fingers or toes while taking Methylphenidate HCl Extended-Release Capsules CD [see Warnings and Precautions (5.6)].
+Instruct patients and/or their caregivers about the risk of peripheral vasculopathy (including Raynaud’s phenomenon) with the use of CNS stimulants, including Methylphenidate HCl Extended-Release Capsules CD; and instruct them to report any signs or symptoms of peripheral vasculopathy, including digital ulceration or soft tissue breakdown, to their healthcare provider immediately [see Warnings and Precautions (5.6)].
 
 Long-Term Suppression of Growth in Pediatric Patients
 
@@ -53,14 +53,18 @@ Advise patients and/or their caregivers that there is a pregnancy exposure regis
 
 Lactation
 
-Advise Methylphenidate HCl Extended-Release Capsules CD-treated breastfeeding women to monitor their infants for agitation, poor sleeping patterns, changes in feeding, and reduced weight gain [see Use in Specific Populations (8.2)].
+Advise Methylphenidate HCl Extended-Release Capsules CD-treated breastfeeding women to monitor their infants for agitation, insomnia, anorexia, and reduced weight gain [see Use in Specific Populations (8.2)].
 
 Administration Instructions
 
 Instruct patients and their caregivers that the Methylphenidate HCl Extended-Release Capsules CD extended-release capsules and the contents of the extended-release capsules must not be crushed or chewed.
-Instruct patients and their caregivers to either (1) swallow whole the extended-release capsules, or (2) alternatively, open the extended-release capsules and sprinkle the contents onto a small amount (tablespoon) of applesauce and take immediately and not to store for future use [see Dosage and Administration (2.3)].
+Instruct patients and their caregivers to either [see Dosage and Administration (2.3)]:
+
+(1) swallow whole the extended-release capsules, or
+
+(2) open the extended-release capsules and sprinkle the contents onto a small amount (tablespoon) of applesauce and take immediately and not to store for future use.
 
 Distributed by: Lannett Company, Inc. Philadelphia, PA 19136
 
 CIB72230C Rev.
-10/2026
+11/2026

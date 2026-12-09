@@ -20,9 +20,9 @@ Because clinical trials are conducted under widely varying conditions, adverse r
 The safety database is based on three clinical studies of Methylphenidate HCl Extended-Release Capsules CD (i.e., Studies 1, 2, and 3) that included 188 Methylphenidate HCl Extended-Release Capsules CD-treated pediatric patients 6 years of age and older with ADHD.
 Pediatric patients received Methylphenidate HCl Extended-Release Capsules CD 20 mg, 40 mg, and/or 60 mg once daily:
 
-- Study 1 was a 3-week placebo-controlled clinical study that included 314 pediatric patients (ages 6 to 15 years; Methylphenidate HCl Extended-Release Capsules CD n=155)
-- Study 2 was a placebo-controlled, crossover clinical study that included 25 pediatric patients (ages 7 to 12 years); and
-- Study 3 was an uncontrolled clinical study that included 8 pediatric patients (ages 6 to 10 years).
+- Study 1 was a 3-week placebo-controlled clinical study that included 314 pediatric patients (6 to 15 years of age; Methylphenidate HCl Extended-Release Capsules CD n=155)
+- Study 2 was a placebo-controlled, crossover clinical study that included 25 pediatric patients (7 to 12 years of age); and
+- Study 3 was an uncontrolled clinical study that included 8 pediatric patients (6 to 10 years of age).
 
 Adverse Reactions Leading to Discontinuation of Treatment
 
@@ -35,7 +35,7 @@ The most common adverse reactions that occurred in 5% or more of Methylphenidate
 
 Adverse reactions that occurred in ≥5% of Methylphenidate HCl Extended-Release Capsules CD-treated patients with a greater incidence in Methylphenidate HCl Extended-Release Capsules CD-treated patients than placebo-treated patients in pooled Studies, 1, 2, and 3 are presented in Table 2:
 
-Table 2: Adverse Reactions1 in Pediatric Patients Ages 6 to 15 Years with ADHD in Pooled Three to Four Week Trials (Studies 1, 2, and 3)
+Table 2: Adverse Reactions1 in Pediatric Patients 6 to 15 Years of Age with ADHD in Pooled Three to Four Week Trials (Studies 1, 2, and 3)
 
 |  | Methylphenidate HCl Extended-Release Capsules CD (n=188) | Placebo (n=190) |
 | --- | --- | --- |

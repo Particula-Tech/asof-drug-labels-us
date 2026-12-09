@@ -15,4 +15,6 @@ Table 4: Strength (methylphenidate hydrochloride), Identifying Characteristics, 
 | 50 mg | purple/white | “LANNETT 4583” in white letters | “50 mg” in black letters | 100 | NDC 0527-4583-37 |
 | 60 mg | white/white capsules | “LANNETT 4584” in black letters | “60 mg” in black letters | 100 | NDC 0527-4584-37 |
 
-Storage and Handling Store at 25°C (77°F); excursions permitted to 15° to 30°C (59° to 86°F) [See USP Controlled Room Temperature].
+Storage and Handling
+
+Store at 20°C to 25°C (68°F to 77°F); excursions permitted from 15° to 30°C (59° to 86°F) [See USP Controlled Room Temperature].
