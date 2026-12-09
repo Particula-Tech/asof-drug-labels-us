@@ -132,7 +132,7 @@ Table 7: Summary of Antiepileptic Drug Interactions With Oxcarbazepine
 | --- | --- | --- | --- | --- |
 | Carbamazepine | 400 to 2000 | 900 | nc1 | 40% decrease[CI: 17% decrease,57% decrease] |
 | Phenobarbital | 100 to 150 | 600 to 1800 | 14% increase[CI: 2% increase, 24% increase] | 25% decrease[CI: 12% decrease,51% decrease] |
-| Phenytoin | 250 to 500 | 600 to 1800> 1200 to 2400 | nc1,2up to 40% increase3 [CI: 12% increase,60% increase] | 30% decrease[CI: 3% decrease,48% decrease] |
+| Phenytoin | 250 to 500 | 600 to 1800> 1200 to 2400 | nc1,2up to 40% increase3[CI: 12% increase,60% increase] | 30% decrease[CI: 3% decrease,48% decrease] |
 | Valproic acid | 400 to 2800 | 600 to 1800 | nc1 | 18% decrease[CI: 13% decrease,40% decrease] |
 | Lamotrigine | 200 | 1200 | nc1 | nc1 |
 

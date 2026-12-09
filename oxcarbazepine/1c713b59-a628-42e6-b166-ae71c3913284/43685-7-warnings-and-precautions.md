@@ -132,7 +132,7 @@ In addition, 34.8% of oxcarbazepine-treated patients and 14% of placebo-treated 
 Finally, 23.2% of oxcarbazepine-treated patients and 7% of placebo-treated patients experienced ataxia or gait disturbances.
 Two (1.4%) oxcarbazepine-treated patients and 1 (0.8%) placebo-treated patient discontinued due to ataxia or gait disturbances.
 
-## 5.8 Drug Reaction With Eosinophilia and Systemic Symptoms / Multi-Organ Hypersensitivity
+## 5.8 Drug Reaction With Eosinophilia and Systemic Symptoms/Multi-Organ Hypersensitivity
 
 Drug Reaction with Eosinophilia and Systemic Symptoms (DRESS), also known as multi-organ hypersensitivity, has occurred with oxcarbazepine.
 Some of these events have been fatal or life-threatening.

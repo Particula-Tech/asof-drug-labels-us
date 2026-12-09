@@ -36,7 +36,7 @@ Data
 
 Human Data
 
-Data from published retrospective cohort study and ongoing pregnancy registry studies on the use of oxcarbazepine during pregnancy have not demonstrated an increased prevalence of major congenital malformations with first trimester exposure.
+Data from a published retrospective cohort study and ongoing pregnancy registry studies on the use of oxcarbazepine during pregnancy have not demonstrated an increased prevalence of major congenital malformations with first trimester exposure.
 A retrospective cohort study conducted in Nordic countries (Denmark, Finland, Iceland, Norway, and Sweden) from 1996-2020 found that there was no increased prevalence of major congenital malformations when pregnancies exposed to oxcarbazepine during the first trimester were compared to pregnancies exposed to lamotrigine (adjusted risk ratio =1.09; 95% CI 0.83 to 1.44; n pregnancies exposed to oxcarbazepine= 1,313, n exposed cases = 58).
 In an ongoing pregnancy registry that included data from over 40 countries from 1999 to 2022 and 443 pregnancies exposed to oxcarbazepine, oxcarbazepine exposure during the first trimester was not associated with major congenital malformations (adjusted odds ratio =1.09; 95% CI 0.56 to 2.13, n exposed cases = 10).
 However, there are important methodological limitations of these studies including unmeasured confounding factors and a small number of exposed cases in the registry.

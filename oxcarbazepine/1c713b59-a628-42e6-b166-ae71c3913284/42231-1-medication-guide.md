@@ -185,4 +185,4 @@ Questions?
 
 www.glenmarkpharma-us.com
 
-This Medication Guide has been approved by the U.S. Food and Drug Administration Revised: November 2025
+This Medication Guide has been approved by the U.S. Food and Drug Administration Revised: June 2026
