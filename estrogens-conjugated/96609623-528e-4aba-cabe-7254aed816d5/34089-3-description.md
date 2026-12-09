@@ -1,6 +1,6 @@
 # 11 DESCRIPTION
 
-Each gram of PREMARIN (CE) vaginal cream contains 0.625 mg CE, USP in a nonliquefying base containing cetyl esters wax, cetyl alcohol, white wax, glyceryl monostearate, propylene glycol monostearate, methyl stearate, benzyl alcohol, sodium lauryl sulfate, glycerin, and mineral oil.
+Each gram of PREMARIN (CE) vaginal cream contains 0.625 mg CE, USP in a nonliquefying base containing cetyl esters wax, cetyl alcohol, white wax, glyceryl monostearate, self-emulsifying (glyceryl monostearate and potassium stearate), propylene glycol stearate, self-emulsifying (propylene glycol monostearate and potassium stearate), methyl stearate, benzyl alcohol, sodium lauryl sulfate, glycerin, and mineral oil.
 PREMARIN vaginal cream is applied intravaginally.
 
 PREMARIN vaginal cream contains a mixture of CE obtained exclusively from natural sources, occurring as the sodium salts of water-soluble estrogen sulfates blended to represent the average composition of material derived from pregnant mares' urine.

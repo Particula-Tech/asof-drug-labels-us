@@ -161,7 +161,7 @@ You can ask for information about PREMARIN vaginal cream that is written for hea
 What are the ingredients in PREMARIN vaginal cream?
 
 PREMARIN vaginal cream contains a mixture of conjugated estrogens, which are a mixture of sodium estrone sulfate and sodium equilin sulfate and other components, including sodium sulfate conjugates: 17 α-dihydroequilin, 17 α-estradiol, and 17 β-dihydroequilin.
-PREMARIN vaginal cream also contains cetyl esters wax, cetyl alcohol, white wax, glyceryl monostearate, propylene glycol monostearate, methyl stearate, benzyl alcohol, sodium lauryl sulfate, glycerin, and mineral oil.
+PREMARIN vaginal cream also contains cetyl esters wax, cetyl alcohol, white wax, glyceryl monostearate, self-emulsifying (glyceryl monostearate and potassium stearate), propylene glycol stearate, self-emulsifying (propylene glycol monostearate and potassium stearate), methyl stearate, benzyl alcohol, sodium lauryl sulfate, glycerin, and mineral oil.
 
 PREMARIN vaginal cream—Each gram contains 0.625 mg conjugated estrogens, USP.
 
@@ -172,4 +172,4 @@ Store at 20° to 25°C (68° to 77°F); excursions permitted to 15° to 30°C (5
 This product's labeling may have been updated.
 For the most recent prescribing information, please visit www.pfizer.com.
 
-LAB-0519-8.0 Revised 04/2025
+LAB-0519-9.0 Revised 12/2026
