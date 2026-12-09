@@ -42,7 +42,7 @@ GOBARDEN is a hazardous drug.
 Follow applicable special handling and disposal procedures.1
 
 GOBARDEN is in a multiple-dose vial.
-GOBARDEN is a clear and colorless to yellow solution.
+GOBARDEN is a clear, pale yellow to yellow solution.
 Store GOBARDEN at recommended refrigerated storage conditions (2°C to 8°C or 36°F to 46°F).
 When refrigerated the contents may freeze.
 Allow the vial to reach room temperature (15°C to 30°C or 59°F to 86°F) prior to use.
