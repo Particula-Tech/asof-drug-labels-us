@@ -21,10 +21,10 @@ Interference with Psychomotor Performance Because psychoactive drugs may impair 
 Alcohol Patients should be told that, although escitalopram oral solution has not been shown in experiments with normal subjects to increase the mental and motor skill impairments caused by alcohol, the concomitant use of escitalopram oral solution and alcohol in depressed patients is not advised.
 Pregnancy Advise pregnant women to notify their healthcare providers if they become pregnant or intend to become pregnant during treatment with escitalopram oral solution.
 Advise patients that escitalopram oral solution use later in pregnancy may lead to increased risk for neonatal complications requiring prolonged hospitalization, respiratory support, tube feeding, and/or persistent pulmonary hypertension (PPHN) of the newborn [see Use in Specific Populations (8.1)].
-Advise women that there is a pregnancy exposure registry that monitors pregnancy outcomes in women exposed to escitalopram oral solution during pregnancy [see Use in Specific Populations (8.1)].
+
 Lactation Advise breastfeeding women using escitalopram oral solution to monitor infants for excess sedation, restlessness, agitation, poor feeding and poor weight gain and to seek medical care if they notice these signs [see Use in Specific Populations (8.2)].
 The brands listed are trademarks of their respective owners and are not trademarks of Aurobindo Pharma Limited.
 
-Dispense with Medication Guide available at: http://www.risingpharma.com/med-guides.html
+Distributed by: Rising Pharma Holdings, Inc. East Brunswick, NJ 08816 Made in India
 
-Distributed by: Rising Pharma Holdings, Inc. East Brunswick, NJ 08816 Made in India Code: TS/DRUGS/19/1993 Revised: 05/2026
+Code: TS/DRUGS/19/1993 Revised: 10/2026
