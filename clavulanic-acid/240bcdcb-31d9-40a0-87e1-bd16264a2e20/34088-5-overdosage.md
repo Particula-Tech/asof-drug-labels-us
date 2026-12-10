@@ -1,13 +1,16 @@
 # 10 OVERDOSAGE
 
-In case of overdosage, discontinue medication, treat symptomatically, and institute supportive measures as required.
-A prospective study of 51 pediatric patients at a poison-control center suggested that overdosages of less than 250 mg/kg of amoxicillin are not associated with significant clinical symptoms1.
+Following overdosage, patients have experienced primarily gastrointestinal symptoms including stomach and abdominal pain, vomiting, and diarrhea.
+Rash, hyperactivity, or drowsiness have also been observed in a small number of patients.
 
-Interstitial nephritis resulting in oliguric renal failure has been reported in patients after overdosage with amoxicillin/clavulanate potassium.
+In the case of overdosage, discontinue amoxicillin and clavulanate potassium for oral suspension, treat symptomatically, and institute supportive measures as required.
+A prospective study of 51 pediatric patients at a poison control center suggested that overdosages of less than 250 mg/kg of amoxicillin are not associated with significant clinical symptoms and do not require gastric emptying.1 Consider contacting the Poison Help line (1-800-222-1222) or a medical toxicologist for additional overdose management recommendations.
 
-Crystalluria, in some cases leading to renal failure, has also been reported after amoxicillin and clavulanate potassium overdosage in adult and pediatric patients.
-In case of overdosage, adequate fluid intake and diuresis should be maintained to reduce the risk of amoxicillin/clavulanate potassium crystalluria.
+Interstitial nephritis resulting in oliguric renal failure has been reported in a small number of patients after overdosage with amoxicillin.
+
+Crystalluria, in some cases leading to renal failure, has also been reported after amoxicillin overdosage in adult and pediatric patients.
+In case of overdosage, adequate fluid intake and diuresis should be maintained to reduce the risk of amoxicillin crystalluria.
 
 Renal impairment appears to be reversible with cessation of drug administration.
-High blood levels may occur more readily in patients with impaired renal function because of decreased renal clearance of amoxicillin and clavulanate potassium.
-Amoxicillin and clavulanate potassium may be removed from circulation by hemodialysis [see Dosage and Administration (2.4)].
+High blood levels may occur more readily in patients with impaired renal function because of decreased renal clearance of both amoxicillin and clavulanate.
+Both amoxicillin and clavulanate are removed from the circulation by hemodialysis.
