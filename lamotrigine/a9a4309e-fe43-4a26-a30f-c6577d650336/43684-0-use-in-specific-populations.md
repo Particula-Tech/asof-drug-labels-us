@@ -2,11 +2,6 @@
 
 ## 8.1 Pregnancy
 
-Pregnancy Exposure Registry
-
-There is a pregnancy exposure registry that monitors pregnancy outcomes in women exposed to AEDs, including lamotrigine, during pregnancy.
-Encourage women who are taking lamotrigine during pregnancy to enroll in the North American Antiepileptic Drug (NAAED) Pregnancy Registry by calling 1-888-233-2334 or visiting http://www.aedpregnancyregistry.org/.
-
 Risk Summary
 
 Data from several prospective pregnancy exposure registries and epidemiological studies of pregnant women have not detected an increased frequency of major congenital malformations or a consistent pattern of malformations among women exposed to lamotrigine compared with the general population (see Data).

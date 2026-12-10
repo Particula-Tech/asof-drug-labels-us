@@ -17,9 +17,6 @@ Worsening of Seizures Instruct patients to notify their healthcare providers if 
 Central Nervous System Adverse Effects Inform patients that lamotrigine may cause dizziness, somnolence, and other symptoms and signs of central nervous system depression.
 Accordingly, instruct them neither to drive a car nor to operate other complex machinery until they have gained sufficient experience on lamotrigine to gauge whether or not it adversely affects their mental and/or motor performance.
 Pregnancy and Nursing Instruct patients to notify their healthcare providers if they become pregnant or intend to become pregnant during therapy and if they intend to breastfeed or are breastfeeding an infant.
-Encourage patients to enroll in the NAAED Pregnancy Registry if they become pregnant.
-This registry is collecting information about the safety of AEDs during pregnancy.
-To enroll, patients can call the toll-free number 1-888-233-2334 [see Use in Specific Populations (8.1)].
 Inform patients who intend to breastfeed that lamotrigine is present in breast milk and advise them to monitor their child for potential adverse effects of this drug.
 Discuss the benefits and risks of continuing breastfeeding.
 
@@ -33,4 +30,4 @@ Aseptic Meningitis Inform patients that lamotrigine may cause aseptic meningitis
 Instruct them to notify their healthcare providers immediately if they develop signs and symptoms of meningitis such as headache, fever, nausea, vomiting, stiff neck, rash, abnormal sensitivity to light, myalgia, chills, confusion, or drowsiness while taking lamotrigine.
 Potential Medication Errors To avoid a medication error of using the wrong drug or formulation, strongly advise patients to visually inspect their tablets to verify that they are lamotrigine, as well as the correct formulation of lamotrigine, each time they fill their prescription [see Dosage Forms and Strengths (3.1), How Supplied/Storage and Handling (16)].
 Refer the patient to the Medication Guide that provides depictions of the lamotrigine tablets.
-Distributed by: Aurobindo Pharma USA, Inc. 279 Princeton-Hightstown Road East Windsor, NJ 08520 Manufactured by: Aurobindo Pharma Limited Hyderabad-500 032, India Revised: 05/2026
+Distributed by: Aurobindo Pharma USA, Inc. 279 Princeton-Hightstown Road East Windsor, NJ 08520 Manufactured by: Aurobindo Pharma Limited Hyderabad-500 032, India Revised: 09/2026
