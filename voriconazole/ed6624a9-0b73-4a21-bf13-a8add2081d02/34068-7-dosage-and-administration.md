@@ -137,7 +137,7 @@ Add 46 mL of water to the bottle.
 Shake the closed bottle vigorously for about 1 minute.
 Remove child-resistant cap and push bottle adaptor into the neck of the bottle.
 Replace the cap.
-Write the date of expiration of the reconstituted suspension on the bottle label (the shelf-life of the reconstituted suspension is 14 days at controlled room temperature 20° to 25°C (68° to 77°F); excursions permitted between 15° to 30°C (59° to 86°F).
+Write the date of expiration of the reconstituted suspension on the bottle label (the shelf-life of the reconstituted suspension is 14 days at controlled room temperature 20°C to 25°C (68°F to 77°F); excursions permitted between 15°C to 30°C (59°F to 86°F).
 
 Instructions for use
 

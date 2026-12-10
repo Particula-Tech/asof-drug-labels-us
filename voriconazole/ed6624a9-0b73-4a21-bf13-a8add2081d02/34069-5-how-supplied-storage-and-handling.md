@@ -2,7 +2,7 @@
 
 ## 16.1 How Supplied
 
-Powder for Oral Suspension
+Voriconazole for Oral Suspension
 
 Voriconazole for Oral Suspension, 40 mg/mL is supplied in 100 mL high density polyethylene (HDPE) bottles.
 Each bottle contains 45 grams of powder for oral suspension, which contain 3 g of voriconazole, USP.
@@ -15,10 +15,10 @@ Bottle of 45 g Oral Suspension: NDC 65162-913-22
 
 ## 16.2 Storage
 
-Voriconazole Powder for Oral Suspension should be stored at 2° to 8°C (36° to 46° F) (in a refrigerator) before reconstitution.
+Voriconazole Powder for Oral Suspension should be stored at 2°C to 8°C (36°F to 46° F) (in a refrigerator) before reconstitution.
 The shelf-life of the powder for oral suspension is 24 months.
 
-The reconstituted suspension should be stored at 20° to 25°C (68° to 77°F); excursions permitted between 15° to 30°C (59° to 86°F) [see USP Controlled Room Temperature].
+The reconstituted suspension should be stored at 20°C to 25°C (68°F to 77°F); excursions permitted between 15°C to 30°C (59°F to 86°F) [see USP Controlled Room Temperature].
 Do not refrigerate or freeze.
 Keep the container tightly closed.
 The shelf-life of the reconstituted suspension is 14 days.

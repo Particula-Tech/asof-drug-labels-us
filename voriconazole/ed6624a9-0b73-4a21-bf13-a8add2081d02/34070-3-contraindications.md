@@ -12,6 +12,7 @@ Concomitant use of voriconazole is contraindicated with drugs that are highly de
 - Ergot alkaloids (e.g., ergotamine, dihydroergotamine)
 - Finerenone
 - Ivabradine
+- Lonafarnib
 - Lurasidone
 - Naloxegol
 - Pimozide
