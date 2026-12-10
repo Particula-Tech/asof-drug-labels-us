@@ -5,6 +5,7 @@
 Risk Summary
 
 Based on findings from animal reproduction studies and its mechanism of action [see Clinical Pharmacology (12.1)], ZALTRAP can cause fetal harm when administered to pregnant women.
+
 There is insufficient data in pregnant women exposed to ZALTRAP to assess the risks.
 Administration of ziv-aflibercept during the period of organogenesis was embryotoxic and teratogenic in rabbits at exposure levels approximately 0.3 times the human exposure at the 4 mg per kg dose (see Data).
 Advise pregnant women of the potential risk to a fetus.

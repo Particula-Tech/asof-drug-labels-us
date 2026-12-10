@@ -22,7 +22,6 @@ Patients received ZALTRAP 4 mg per kg (N=611) or placebo (N=605) intravenously e
 Patients received a median of 9 cycles of ZALTRAP/FOLFIRI.
 
 The most common Grade 3–4 adverse reactions (≥5%) in the ZALTRAP/FOLFIRI arm were neutropenia, diarrhea, hypertension, leukopenia, stomatitis, fatigue, proteinuria, and asthenia.
-
 The most frequent adverse reactions leading to permanent discontinuation in ≥1% of patients treated with ZALTRAP/FOLFIRI regimen were asthenia/fatigue, infections, diarrhea, dehydration, hypertension, stomatitis, venous thromboembolic events, neutropenia, and proteinuria.
 
 The ZALTRAP dose was reduced and/or omitted in 17% of patients.
@@ -31,13 +30,13 @@ Cycle delays >7 days occurred in 60% of patients treated with ZALTRAP/FOLFIRI.
 The most common adverse reactions (≥20%) in the ZALTRAP/FOLFIRI arm were leukopenia, diarrhea, neutropenia, proteinuria, AST increased, stomatitis, fatigue, thrombocytopenia, ALT increased, hypertension, weight decreased, decreased appetite, epistaxis, abdominal pain, dysphonia, serum creatinine increased, and headache.
 
 Adverse reactions and laboratory abnormalities that occurred in ≥5% (all grades) of patients receiving ZALTRAP in combination with FOLFIRI and which occurred at ≥2% higher frequency in patients who received ZALTRAP/FOLFIRI compared to those who received placebo/FOLFIRI in VELOUR are shown in Table 1.
-VELOUR was not designed to demonstrate a statistically significant difference in adverse reaction rates for ZALTRAP/FOLFIRI as compared to placebo/FOLFIRI for any adverse reactions listed below.
+VELOUR was not designed to demonstrate a statistically significant difference in adverse reaction rates for ZALTRAP/FOLFIRI as compared to placebo/FOLFIRI for any adverse reactions listed in Table 1.
 
 Table 1: Selected Adverse Reactions and Laboratory Findings in VELOUR
 
 | All grades (%) | Grades 3–4 (%) | All grades (%) | Grades 3–4 (%) |  |
 | --- | --- | --- | --- | --- |
-| Primary System Organ Class Preferred Term | ZALTRAP/ FOLFIRI (N=611) |  | Placebo/ FOLFIRI (N=605) |  |
+| Primary System Organ Class Preferred Term | ZALTRAP/FOLFIRI (N=611) |  | Placebo/FOLFIRI (N=605) |  |
 | Blood and lymphatic system disorders |  |  |  |  |
 | Leukopenia | 78 | 16 | 72 | 12 |
 | Neutropenia | 67 | 37 | 57 | 30 |
@@ -92,6 +91,7 @@ Pulmonary embolism occurred in 5% of patients treated with ZALTRAP/FOLFIRI and 3
 
 As with all therapeutic proteins, there is a potential for immunogenicity.
 The detection of antibody formation is highly dependent on the sensitivity and specificity of the assay.
+
 Additionally, the observed incidence of antibody (including neutralizing antibody) positivity in an assay may be influenced by several factors including assay methodology, sample handling, timing of sample collection, concomitant medications, and underlying disease.
 For these reasons, comparison of the incidence of antibodies in the studies described below with the incidence of antibodies in other studies or to other products may be misleading.
 
@@ -110,5 +110,7 @@ Because these reactions are reported voluntarily from a population of uncertain 
 Musculoskeletal and connective tissue disorders: Osteonecrosis of the jaw
 
 Cardiac disorders: Cardiac failure, ejection fraction decreased
+
+Respiratory, thoracic and mediastinal disorders: Nasal septum perforation
 
 Vascular disorders: Arterial (including aortic) aneurysms, dissections, and rupture

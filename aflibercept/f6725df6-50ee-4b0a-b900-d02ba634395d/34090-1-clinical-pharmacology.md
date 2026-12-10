@@ -36,7 +36,7 @@ Patients weighing ≥100 kg had a 29% increase in systemic exposure compared to 
 Patients with hepatic impairment
 
 Based on a population pharmacokinetic analysis which included patients with mild (total bilirubin >1 to 1.5 times ULN and any AST, n=63) and moderate (total bilirubin >1.5 to 3 times ULN and any AST, n=5) hepatic impairment, there was no effect of total bilirubin, AST, and alanine aminotransferase on the clearance of free ziv-aflibercept.
-There are no data available for patients with severe hepatic impairment (total bilirubin >3 times ULN and any AST).
+There are no data available for patients with severe hepatic impairment (total bilirubin ˃3 times ULN and any AST).
 
 Patients with renal impairment
 
