@@ -77,7 +77,7 @@ Neuroleptic drugs elevate prolactin levels; the elevation persists during chroni
 Tissue culture experiments indicate that approximately one-third of human breast cancers are prolactin dependent in vitro, a factor of potential importance if the prescription of these drugs is contemplated in a patient with a previously detected breast cancer.
 Although disturbances such as galactorrhea, amenorrhea, gynecomastia and impotence have been reported, the clinical significance of elevated serum prolactin levels is unknown for most patients.
 An increase in mammary neoplasms has been found in rodents after chronic administration of neuroleptic drugs.
-Neither clinical studies nor epidemiologic studies conducted to date, however, have shown an association between chronic administration of these drugs and mammary tumorigenesis; the available evidence is considered too limited to be conclusive at this time.
+Published epidemiologic studies have shown inconsistent results when exploring the association between hyperprolactinemia and breast cancer.
 
 ## Information for Patients
 
@@ -102,7 +102,7 @@ Possible risk factors for leukopenia/neutropenia include pre-existing low white 
 Patients with a pre-existing low WBC or a history of drug induced leukopenia/neutropenia should have their complete blood count (CBC) monitored frequently during the first few months of therapy and should discontinue Fluphenazine Hydrochloride Injection, USP at the first sign of a decline in WBC in the absence of other causative factors.
 
 Patients with neutropenia should be carefully monitored for fever or other symptoms or signs of infection and treated promptly if such symptoms or signs occur.
-Patients with severe neutropenia (absolute neutrophil count <1000 mm 3) should discontinue Fluphenazine Hydrochloride Injection, USP and have their WBC followed until recovery.
+Patients with severe neutropenia (absolute neutrophil count <1000 mm3) should discontinue Fluphenazine Hydrochloride Injection, USP and have their WBC followed until recovery.
 
 ## Abrupt Withdrawal
 
