@@ -5,7 +5,7 @@
 Risk Summary
 
 The 10 mL Cisatracurium Besylate Injection multiple-dose vials contain the preservative benzyl alcohol.
-Therefore, if Cisatracurium Besylate Injection is needed during pregnancy, consider using a benzyl alcohol-free formulation (i.e., 5 mL and 20 mL Cisatracurium Besylate Injection single-dose vials).
+Therefore, if Cisatracurium Besylate Injection is needed during pregnancy, consider using a benzyl alcohol-free formulation (i.e., 20 mL Cisatracurium Besylate Injection single-dose vials).
 Because benzyl alcohol is rapidly metabolized by a pregnant woman, benzyl alcohol exposure in the fetus is unlikely.
 However, adverse reactions have occurred in premature neonates and low birth weight infants who received intravenously administered benzyl alcohol-containing drugs [see Contraindications (4), Warnings and Precautions (5.2), and Use in Specific Populations (8.4)].
 
@@ -73,7 +73,7 @@ Preterm, low-birth weight infants may be more likely to develop these reactions 
 
 When prescribing the 10 mL multiple-dose Cisatracurium Besylate Injection vials in infants consider the combined daily metabolic load of benzyl alcohol from all sources including Cisatracurium Besylate Injection (multiple-dose vials contain 9 mg of benzyl alcohol per mL) and other drugs containing benzyl alcohol.
 The minimum amount of benzyl alcohol at which serious adverse reactions may occur is not known [see Warnings and Precautions (5.2)].
-This warning is not applicable to the 5 mL and 20 mL Cisatracurium Besylate Injection single-dose vials because these vials do not contain benzyl alcohol.
+This warning is not applicable to the 20 mL Cisatracurium Besylate Injection single-dose vials because these vials do not contain benzyl alcohol.
 
 The use of 10 mL Cisatracurium Besylate Injection multiple-dose vials is contraindicated in pediatric patients less than 1 month of age and low birth-weight infants because these patients are more likely to develop benzyl alcohol toxicity.
 

@@ -130,7 +130,7 @@ Visually inspect Cisatracurium Besylate Injection for particulate matter and dis
 If a Cisatracurium Besylate Injection solution is cloudy or contains visible particulates, do not use Cisatracurium Besylate Injection.
 Cisatracurium Besylate Injection is a colorless to slightly yellow or greenish-yellow solution.
 
-Discard unused portion of the 5 mL and 20 mL single-dose vials.
+Discard unused portion of the 20 mL single-dose vial.
 
 Cisatracurium Besylate Injection may be diluted to 0.1 mg/mL in the following solutions:
 

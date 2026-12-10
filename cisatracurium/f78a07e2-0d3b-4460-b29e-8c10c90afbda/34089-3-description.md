@@ -12,12 +12,12 @@ The structural formula of cisatracurium besylate is:
 
 The log of the partition coefficient of cisatracurium besylate is -2.12 in a 1-octanol/distilled water system at 25°C.
 
-Cisatracurium Besylate Injection, USP is a sterile, non-pyrogenic aqueous solution provided in 5 mL, 10 mL, and 20 mL vials.
+Cisatracurium Besylate Injection, USP is a sterile, non-pyrogenic aqueous solution provided in 10 mL and 20 mL vials.
 The pH is adjusted to 3.25 to 3.65 with benzenesulfonic acid.
-The 5 mL and 10 mL vials each contain cisatracurium besylate, equivalent to 2 mg/mL cisatracurium.
+The 10 mL vials each contain cisatracurium besylate, equivalent to 2 mg/mL cisatracurium.
 The 20 mL vial, intended for ICU use only, contains cisatracurium besylate, equivalent to 10 mg/mL cisatracurium.
 The 10 mL vial, intended for multiple dose use, contains 0.9% benzyl alcohol as a preservative.
-The 5 mL and 20 mL vials are single dose vials and do not contain benzyl alcohol.
+The 20 mL vials are single dose vials and do not contain benzyl alcohol.
 
 Cisatracurium besylate slowly loses potency with time at a rate of approximately 5% per year under refrigeration (5°C).
 Cisatracurium should be refrigerated at 2°C to 8°C (36°F to 46°F) in the tray to preserve potency.

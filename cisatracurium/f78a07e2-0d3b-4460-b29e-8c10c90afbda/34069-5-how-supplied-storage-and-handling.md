@@ -4,7 +4,6 @@ Cisatracurium Besylate Injection, USP is supplied as:
 
 | Product Code | Unit of Sale | Strength | Each |
 | --- | --- | --- | --- |
-| 416005 | NDC 63323-416-05 Unit of 10 | 10 mg per 5 mL (2 mg per mL) | NDC 63323-416-01 5 mL Single Dose Vial |
 | 417010 | NDC 63323-417-10 Unit of 10 | 20 mg per 10 mL (2 mg per mL) | NDC 63323-417-01 10 mL Multiple Dose Vial |
 
 NOTE: 10 mL Multiple Dose Vials contain 0.9% w/v benzyl alcohol as a preservative.
@@ -17,7 +16,7 @@ Cisatracurium Besylate Injection, USP is supplied as:
 
 Intended only for use in the ICU.
 
-Discard unused portion of the 5 mL and 20 mL single-dose vials.
+Discard unused portion of the 20 mL single-dose vial.
 
 Storage
 
