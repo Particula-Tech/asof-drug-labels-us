@@ -4,10 +4,10 @@
 
 This product is for intravenous use only.
 
-Adult Dosage: The recommended adult dose of Nelarabine Injection is 1,500 mg/m2 administered by intravenous infusion over 2 hours on Days 1, 3, and 5 repeated every 21 days.
+Adult Dosage:The recommended adult dose of Nelarabine Injection is 1,500 mg/m 2 administered by intravenous infusion over 2 hours on Days 1, 3, and 5 repeated every 21 days.
 Administer Nelarabine Injection undiluted.
 
-Pediatric Dosage: The recommended pediatric dose of Nelarabine Injection is 650 mg/m2 administered by intravenous infusion over 1 hour daily for 5 consecutive days repeated every 21 days.
+Pediatric Dosage:The recommended pediatric dose of Nelarabine Injection is 650 mg/m 2administered by intravenous infusion over 1 hour daily for 5 consecutive days repeated every 21 days.
 Administer Nelarabine Injection undiluted.
 
 The recommended duration of treatment for adult and pediatric patients has not been clearly established.
@@ -30,17 +30,18 @@ Take precautions against hyperuricemia (e.g., hydration, urine alkalinization, a
 
 ## 2.5 Instructions for Handling, Preparation, and Administration
 
-Handling: Nelarabine Injection is a hazardous drug.
+Handling:Nelarabine Injection is a hazardous drug.
 Caution should be used during handling and preparation.
 Use of gloves and other protective clothing to prevent skin contact is recommended.
 Proper aseptic technique should be used.
-Guidelines for proper handling and disposal of anticancer drugs have been published.1
+Guidelines for proper handling and disposal of anticancer drugs have been published.
+1
 
-Preparation and Administration: Administer Nelarabine Injection undiluted.
+Preparation and Administration:Administer Nelarabine Injection undiluted.
 Transfer the appropriate dose of Nelarabine Injection into polyvinylchloride (PVC) infusion bags or glass containers and administer as a 2-hour infusion in adult patients and as a 1-hour infusion in pediatric patients.
 
 Prior to administration, inspect the drug product visually for particulate matter and discoloration.
 
-Stability: Nelarabine Injection is stable in PVC infusion bags and glass containers for up to 8 hours at up to 30ºC.
+Stability:Nelarabine Injection is stable in PVC infusion bags and glass containers for up to 8 hours at up to 30ºC.
 
 Discard unused portion.

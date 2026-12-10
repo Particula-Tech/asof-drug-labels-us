@@ -29,8 +29,7 @@ Effects on Ability to Drive and Use Machines
 
 Neurologic Adverse Reactions
 
-- Instruct patients to contact their physician if they experience new or worsening symptoms of peripheral neuropathy [see Boxed Warning, Dosage and Administration (2.3), Warnings and Precautions (5.1), Adverse Reactions (6.1)].
-  These signs and symptoms include: tingling or numbness in fingers, hands, toes, or feet; difficulty with the fine motor coordination tasks such as buttoning clothing; unsteadiness while walking; weakness arising from a low chair; weakness in climbing stairs; increased tripping while walking over uneven surfaces.
+- Instruct patients to contact their physician if they experience new or worsening symptoms of peripheral neuropathy [see Boxed Warning, Dosage and Administration (2.3), Warnings and Precautions (5.1), Adverse Reactions (6.1)].These signs and symptoms include: tingling or numbness in fingers, hands, toes, or feet; difficulty with the fine motor coordination tasks such as buttoning clothing; unsteadiness while walking; weakness arising from a low chair; weakness in climbing stairs; increased tripping while walking over uneven surfaces.
 - Advise patients of the risk of seizures [see Adverse Reactions (6.1)].
   If a seizure occurs, instruct patients to promptly notify the physician administering Nelarabine Injection.
 

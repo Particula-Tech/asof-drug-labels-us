@@ -15,19 +15,19 @@ Relapsed or Refractory T-ALL and T-LBL
 
 Nelarabine Injection was studied in 459 patients in Phase I and Phase II clinical trials.
 
-Adult Patient: The safety profile of Nelarabine Injection is based on data from 103 adult patients treated with the recommended dose and schedule in 2 studies: an adult T-ALL/T-cell T-LBL trial and an adult chronic lymphocytic leukemia trial.
+Adult Patient:The safety profile of Nelarabine Injection is based on data from 103 adult patients treated with the recommended dose and schedule in 2 studies: an adult T-ALL/T-cell T-LBL trial and an adult chronic lymphocytic leukemia trial.
 
 The most common adverse reactions in adults were fatigue; gastrointestinal disorders (nausea, diarrhea, vomiting, and constipation); hematologic disorders (anemia, neutropenia, and thrombocytopenia); respiratory disorders (cough and dyspnea); nervous system disorders (somnolence and dizziness); and pyrexia.
 
 The most common adverse reactions in adults by Body System, including severe or life-threatening adverse reactions (NCI CTCAE Grade 3 or Grade 4) and fatal adverse reactions (Grade 5) are shown in Table 1.
 
 Table 1.
-Most Commonly Reported (≥5% Overall) Adverse Reactions in Adult Patients Treated with 1,500 mg/m2 of Nelarabine Injection Administered by Intravenous Infusion Over 2 Hours on Days 1, 3, and 5 Repeated Every 21 Days
+Most Commonly Reported (≥5% Overall) Adverse Reactions in Adult Patients Treated with 1,500 mg/m 2of Nelarabine Injection Administered by Intravenous Infusion Over 2 Hours on Days 1, 3, and 5 Repeated Every 21 Days
 
-| Body System Adverse Reactions | Percentage of Patients (N=103) |  |  |
+| Body System Adverse Reactions | Percentage of Patients(N=103) |  |  |
 | --- | --- | --- | --- |
 | Toxicity Grade |  |  |  |
-| Grade 3 % | Grade 4 and 5a % | All Grades % |  |
+| Grade 3 % | Grade 4 and 5 a % | All Grades % |  |
 | Blood and Lymphatic System Disorders |  |  |  |
 | Anemia | 20 | 14 | 99 |
 | Thrombocytopenia | 37 | 22 | 86 |
@@ -91,17 +91,17 @@ Abbreviation: AST, aspartate transaminase
 aFive (5) patients had a fatal adverse reaction.
 Fatal adverse reactions included hypotension (n = 1), respiratory arrest (n = 1), pleural effusion/pneumothorax (n = 1), pneumonia (n = 1), and cerebral hemorrhage/ coma/ leukoencephalopathy (n = 1)
 
-Other Adverse Reactions: Blurred vision was also reported in 4% of adult patients.
+Other Adverse Reactions:Blurred vision was also reported in 4% of adult patients.
 
 There was a single report of biopsy-confirmed progressive multifocal leukoencephalopathy in the adult patient population.
 
-Neurologic Adverse Reactions: Nervous system adverse reactions, were reported for 76% of adult patients across the Phase I and Phase II trials.
+Neurologic Adverse Reactions:Nervous system adverse reactions, were reported for 76% of adult patients across the Phase I and Phase II trials.
 The most common neurologic adverse reactions (≥ 2%) in adult patients including all grades (NCI CTCAE) are shown in Table 2.
 
 Table 2.
-Neurologic Adverse Reactions (≥ 2%) in Adult Patients Treated with 1,500 mg/m2 of Nelarabine Injection Administered by Intravenous Infusion Over 2 Hours on Days 1, 3, and 5 Repeated Every 21 Days
+Neurologic Adverse Reactions (≥ 2%) in Adult Patients Treated with 1,500 mg/m 2of Nelarabine Injection Administered by Intravenous Infusion Over 2 Hours on Days 1, 3, and 5 Repeated Every 21 Days
 
-| Nervous System Disorders Adverse Reaction | Percentage of Patients (N=103) |  |  |  |  |
+| Nervous System Disorders Adverse Reaction | Percentage of Patients(N=103) |  |  |  |  |
 | --- | --- | --- | --- | --- | --- |
 | Grade 1 % | Grade 2 % | Grade 3 % | Grade 4 % | All Grades % |  |
 | Somnolence | 20 | 3 | 0 | 0 | 23 |
@@ -130,7 +130,7 @@ The additional Grade 4 adverse reactions were cerebral hemorrhage, coma, intracr
 
 The other neurologic adverse reactions reported as Grade 1, 2, or unknown in adult patients were abnormal coordination, burning sensation, disturbance in attention, dysarthria, hyporeflexia, neuropathic pain, nystagmus, peroneal nerve palsy, sciatica, sensory disturbance, sinus headache, and speech disorder, each reported in one patient (1%).
 
-Pediatric Patient: The safety profile for children is based on data from 84 pediatric patients treated with the recommended dose and schedule in a T-ALL/T-LBL treatment trial.
+Pediatric Patient:The safety profile for children is based on data from 84 pediatric patients treated with the recommended dose and schedule in a T-ALL/T-LBL treatment trial.
 
 The most common adverse reactions in pediatric patients were hematologic disorders (anemia, leukopenia, neutropenia, and thrombocytopenia).
 Of the non-hematologic adverse reactions in pediatric patients, the most frequent adverse reactions reported were headache, increased transaminase levels, decreased blood potassium, decreased blood albumin, increased blood bilirubin, and vomiting.
@@ -138,12 +138,12 @@ Of the non-hematologic adverse reactions in pediatric patients, the most frequen
 The most common adverse reactions in pediatric patients by System Organ Class including severe or life threatening adverse reactions (NCI CTCAE Grade 3 or Grade 4) and fatal adverse reactions (Grade 5) are shown in Table 3.
 
 Table 3.
-Most Commonly Reported (≥ 5% Overall) Adverse Reactions in Pediatric Patients Treated with 650 mg/m2 of Nelarabine Injection Administered by Intravenous Infusion Over 1 Hour Daily for 5 Consecutive Days Repeated Every 21 Days
+Most Commonly Reported (≥ 5% Overall) Adverse Reactions in Pediatric Patients Treated with 650 mg/m 2of Nelarabine Injection Administered by Intravenous Infusion Over 1 Hour Daily for 5 Consecutive Days Repeated Every 21 Days
 
-|  | Percentage of Patients (N = 84) |  |  |
+|  | Percentage of Patients(N = 84) |  |  |
 | --- | --- | --- | --- |
 | Toxicity Grade |  |  |  |
-| Grade 3 % | Grade 4 and 5a% | All Grades % |  |
+| Grade 3 % | Grade 4 and 5 a% | All Grades % |  |
 | Blood and Lymphatic System Disorders |  |  |  |
 | Anemia | 45 | 10 | 95 |
 | Neutropenia | 17 | 62 | 94 |
@@ -167,18 +167,18 @@ Most Commonly Reported (≥ 5% Overall) Adverse Reactions in Pediatric Patients 
 | Infections & Infestations |  |  |  |
 | Infection | 2 | 1 | 5 |
 
-a Three (3) patients had a fatal adverse reaction.
+aThree (3) patients had a fatal adverse reaction.
 Fatal adverse reactions included neutropenia and pyrexia (n = 1), status epilepticus/- seizure (n = 1), and fungal pneumonia (n = 1).
 
-Neurologic Adverse Reactions: Nervous system adverse reactions were reported for 42% of pediatric patients across the Phase I and Phase II trials.
+Neurologic Adverse Reactions:Nervous system adverse reactions were reported for 42% of pediatric patients across the Phase I and Phase II trials.
 The most common neurologic adverse reactions (≥ 2%) in pediatric patients including all grades (NCI CTCAE) are shown in Table 4.
 
 Table 4.
-Neurologic Adverse Reactions (≥ 2%) in Pediatric Patients Treated with 650 mg/m2 of Nelarabine Injection Administered by Intravenous Infusion Over 1 Hour Daily for 5 Consecutive Days Repeated Every 21 Days
+Neurologic Adverse Reactions (≥ 2%) in Pediatric Patients Treated with 650 mg/m 2of Nelarabine Injection Administered by Intravenous Infusion Over 1 Hour Daily for 5 Consecutive Days Repeated Every 21 Days
 
-| Nervous System Disorders Adverse Reaction | Percentage of Patients (N = 84) |  |  |  |  |
+| Nervous System Disorders Adverse Reaction | Percentage of Patients(N = 84) |  |  |  |  |
 | --- | --- | --- | --- | --- | --- |
-| Grade 1 % | Grade 2 % | Grade 3 % | Grade 4 and 5a % | All Grades % |  |
+| Grade 1 % | Grade 2 % | Grade 3 % | Grade 4 and 5 a % | All Grades % |  |
 | Headache | 8 | 2 | 4 | 2 | 17 |
 | Peripheral neurologic disorders, any adverse reaction | 1 | 4 | 7 | 0 | 12 |
 | Peripheral neuropathy | 0 | 4 | 2 | 0 | 6 |
@@ -196,7 +196,7 @@ Neurologic Adverse Reactions (≥ 2%) in Pediatric Patients Treated with 650 mg/
 | Tremor | 1 | 2 | 0 | 0 | 4 |
 | Ataxia | 1 | 0 | 1 | 0 | 2 |
 
-a One (1) patient had a fatal neurologic adverse reaction, status epilepticus.
+aOne (1) patient had a fatal neurologic adverse reaction, status epilepticus.
 
 The other Grade 3 neurologic adverse reaction in pediatric patients was hypertonia reported in 1 patient (1%).
 The additional Grade 4 neurologic adverse reactions, were third nerve paralysis, and sixth nerve paralysis, each reported in 1 patient (1%).
@@ -207,7 +207,7 @@ Nelarabine Injection in Combination with Multi-Agent Chemotherapy in T-ALL and T
 
 Nelarabine Injection was studied in combination with multi-agent chemotherapy in a randomized clinical trial [NCT00408005].
 The safety population in this trial included 804 patients with newly-diagnosed T-ALL (85%) or T-LBL (15%) treated with (n = 411) or without (n = 393) Nelarabine Injection in combination with the augmented Berlin-Frankfurt-Münster chemotherapy regimen (aBFM) after initial induction therapy.
-Patients assigned to Nelarabine Injection received 650 mg/m2 intravenously over 1 hour daily for 5 consecutive days, during consolidation Days 1 to 5 and 43 to 47, delayed intensification Days 29 to 33, and during the initial 3 courses of maintenance Days 29 to 33.
+Patients assigned to Nelarabine Injection received 650 mg/m 2intravenously over 1 hour daily for 5 consecutive days, during consolidation Days 1 to 5 and 43 to 47, delayed intensification Days 29 to 33, and during the initial 3 courses of maintenance Days 29 to 33.
 The median age on enrollment was 9.5 years (range: 1-29), the majority of patients were male (73%) and White (69%).
 Sixty-five percent of patients assigned to the Nelarabine Injection arms received at least 85% of the planned dose through the third course of maintenance therapy compared to 79% of patients on the control arms who received 3 courses of maintenance therapy.
 
@@ -221,10 +221,10 @@ Rhabdomyolysis was diagnosed in 2% (7 of 411) of Nelarabine Injection treated pa
 The following adverse reactions have been identified during post-approval use of Nelarabine Injection.
 Because these reactions are reported voluntarily from a population of uncertain size, it is not always possible to reliably estimate their frequency or establish a causal relationship to drug exposure.
 
-Infections and Infestations: Fatal opportunistic infections
+Infections and Infestations:Fatal opportunistic infections
 
-Metabolism and Nutrition Disorders: Tumor lysis syndrome
+Metabolism and Nutrition Disorders:Tumor lysis syndrome
 
-Nervous System Disorders: Demyelination and ascending peripheral neuropathies similar in appearance to Guillain-Barré syndrome
+Nervous System Disorders:Demyelination and ascending peripheral neuropathies similar in appearance to Guillain-Barré syndrome
 
-Musculoskeletal and Connective Disorders: Rhabdomyolysis, blood creatine phosphokinase increased
+Musculoskeletal and Connective Disorders:Rhabdomyolysis, blood creatine phosphokinase increased
