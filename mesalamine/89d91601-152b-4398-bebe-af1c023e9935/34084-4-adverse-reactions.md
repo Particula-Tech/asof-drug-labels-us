@@ -20,7 +20,7 @@ Table 1: Adverse Reactions Occurring in More Than 1% of Mesalamine Suppository T
 
 | Symptom | Mesalamine (n = 177) |  | Placebo (n = 84) |  |
 | --- | --- | --- | --- | --- |
-|  | N | % | N | % |
+| N | % | N | % |  |
 | Dizziness | 5 | 3 | 2 | 2.4 |
 | Rectal Pain | 3 | 1.8 | 0 | 0 |
 | Fever | 2 | 1.2 | 0 | 0 |
