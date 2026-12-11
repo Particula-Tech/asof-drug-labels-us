@@ -12,8 +12,8 @@ Advise the patient to read the FDA-approved patient labeling (Patient Informatio
 
 Distributed by: Viatris Specialty LLC Morgantown, WV 26505 U.S.A.
 
-© 2024 Viatris Inc.
+© 202X Viatris Inc.
 
 REVATIO is a registered trademark of Viatris Specialty LLC, a Viatris Company.
 
-UPJ:RVTTOSI:R2
+UPJ:RVTTI:RX3

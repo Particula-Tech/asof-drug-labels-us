@@ -13,8 +13,3 @@ In addition to the active ingredient, sildenafil citrate, each tablet contains t
 
 REVATIO (sildenafil) Injection: REVATIO is supplied as a clear, colorless, sterile, ready to use solution in a single-dose vial containing 10 mg/12.5 mL of sildenafil.
 Each mL of solution contains 1.124 mg sildenafil citrate (equivalent to 0.8 mg sildenafil), 50.5 mg dextrose, and water for injection.
-
-REVATIO (sildenafil) for Oral Suspension: REVATIO is supplied as white to slight pink powder containing 1.57 g of sildenafil citrate (equivalent to 1.12 g sildenafil) in an amber glass bottle intended for reconstitution.
-Following reconstitution with 90 mL water, the total volume of the oral suspension is 112 mL and the oral suspension contains 10 mg/mL sildenafil.
-The inactive ingredients include citric acid anhydrous, colloidal silicon dioxide anhydrous, grape flavor, sodium benzoate, sodium citrate dihydrate, sorbitol, sucralose, titanium dioxide, and xanthan gum.
-In addition to the bottle, a press-in bottle adapter and an oral dosing syringe (with 1 mL and 2 mL dose markings) are provided.
