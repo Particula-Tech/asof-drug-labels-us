@@ -103,8 +103,8 @@ The effect of reinfusion of tumor cells has not been well studied‚ and the lim
 
 ## 5.13 Simultaneous Use with Chemotherapy and Radiation Therapy Not Recommended
 
-The safety and efficacy of ZARXIO given simultaneously with cytotoxic chemotherapy have not been established.
-Because of the potential sensitivity of rapidly dividing myeloid cells to cytotoxic chemotherapy‚ do not use ZARXIO in the period 24 hours before through 24 hours after the administration of cytotoxic chemotherapy [see Dosage and Administration (2.2)].
+The safety and efficacy of ZARXIO given simultaneously with chemotherapy have not been established.
+Because of the potential sensitivity of rapidly dividing myeloid cells to chemotherapy‚ do not use ZARXIO in the period 24 hours before through 24 hours after the administration of chemotherapy [see Dosage and Administration (2.2)].
 
 The safety and efficacy of ZARXIO have not been evaluated in patients receiving concurrent radiation therapy.
 Avoid the simultaneous use of ZARXIO with chemotherapy and radiation therapy.
@@ -114,10 +114,10 @@ Avoid the simultaneous use of ZARXIO with chemotherapy and radiation therapy.
 Increased hematopoietic activity of the bone marrow in response to growth factor therapy has been associated with transient positive bone-imaging changes.
 This should be considered when interpreting bone-imaging results.
 
-## 5.15 Aortitis
+## 5.15 Large and Medium Vessel Arteritis
 
-Aortitis has been reported in patients receiving filgrastim products.
+Serious large and medium vessel arteritis, including aortitis, has been reported in patients receiving filgrastim products.
 It may occur as early as the first week after start of therapy.
-Manifestations may include generalized signs and symptoms such as fever, abdominal pain, malaise, back pain, and increased inflammatory markers (e.g., c-reactive protein and white blood cell count).
-Consider aortitis in patients who develop these signs and symptoms without known etiology.
-Discontinue ZARXIO if aortitis is suspected.
+Manifestations may include generalized signs and symptoms such as fever, abdominal pain, malaise, back pain, headache, neck pain, and increased inflammatory markers (e.g., c-reactive protein and white blood cell count).
+Consider arteritis in patients who develop these signs and symptoms without known etiology.
+Consider appropriate clinical management and discontinue ZARXIO as needed if arteritis is suspected.

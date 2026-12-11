@@ -24,9 +24,9 @@ Advise patients of the following risks and potential risks with ZARXIO:
   Advise patients to report to their physician signs and symptoms of MDS/AML [see Warnings and Precautions (5.8)].
 - •Cutaneous vasculitis may occur, which may be signaled by purpura or erythema.
   Advise patients to report signs or symptoms of vasculitis to their physician immediately [see Warnings and Precautions (5.11)].
-- •Aortitis may occur.
-  Symptoms may include fever, abdominal pain, malaise, back pain, and increased inflammatory markers.
-  Advise patients to report signs and symptoms of aortitis to their physician immediately [see Warnings and Precautions (5.15)].
+- •Arteritis, including aortitis, may occur.
+  Signs and symptoms may include fever, abdominal pain, malaise, back pain, headache, neck pain, and increased inflammatory markers.
+  Advise patients to report signs and symptoms of arteritis to their physician immediately [see Warnings and Precautions (5.15)].
 
 Advise patients acutely exposed to myelosuppressive doses of radiation (Hematopoietic Syndrome of Acute Radiation Syndrome) that efficacy studies of filgrastim products for this indication could not be conducted in humans for ethical and feasibility reasons and that, therefore, approval of this use was based on efficacy studies conducted in animals [see Clinical Studies (14.6)].
 
@@ -48,6 +48,6 @@ BD is a registered trademark of Becton, Dickinson and Company.
 
 Manufactured by:
 
-Sandoz Inc., Princeton, NJ 08540
+Sandoz Inc., Plainsboro, NJ 08536
 
 US License No. 2003

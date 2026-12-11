@@ -5,7 +5,7 @@
 The safety and efficacy of filgrastim to decrease the incidence of infection‚ as manifested by febrile neutropenia‚ in patients with nonmyeloid malignancies receiving myelosuppressive anti-cancer drugs were established in a randomized‚ double-blind‚ placebo-controlled trial conducted in patients with small cell lung cancer (Study 1).
 
 In Study 1, patients received up to 6 cycles of intravenous chemotherapy including intravenous cyclophosphamide and doxorubicin on day 1; and etoposide on days 1, 2, and 3 of 21 day cycles.
-Patients were randomized to receive filgrastim (n=99) at a dose of 230 mcg/m2 (4 to 8 mcg/kg/day) or placebo (n=111).
+Patients were randomized to receive filgrastim (n = 99) at a dose of 230 mcg/m2 (4 to 8 mcg/kg/day) or placebo (n = 111).
 Study drug was administered subcutaneously daily beginning on day 4, for a maximum of 14 days.
 A total of 210 patients were evaluable for efficacy and 207 were evaluable for safety.
 The demographic and disease characteristics were balanced between arms with a median age of 62 (range 31 to 80) years; 64% males; 89% Caucasian; 72% extensive disease and 28% limited disease.
@@ -20,11 +20,11 @@ There were also statistically significant reductions in the incidence and overal
 The safety and efficacy of filgrastim to reduce the time to neutrophil recovery and the duration of fever, following induction or consolidation chemotherapy treatment of patients with acute myeloid leukemia (AML) was established in a randomized, double-blind‚ placebo-controlled‚ multi-center trial in patients with newly diagnosed, de novo AML (Study 4).
 
 In Study 4 the initial induction therapy consisted of intravenous daunorubicin days 1, 2, and 3; cytosine arabinoside days 1 to 7; and etoposide days 1 to 5.
-Patients were randomized to receive subcutaneous filgrastim (n=259) at a dose of 5 mcg/kg/day or placebo (n=262) from 24 hours after the last dose of chemotherapy until neutrophil recovery (ANC ≥1,000/mm3 for 3 consecutive days or ≥ 10,000/mm3 for 1 day) or for a maximum of 35 days.
+Patients were randomized to receive subcutaneous filgrastim (n = 259) at a dose of 5 mcg/kg/day or placebo (n = 262) from 24 hours after the last dose of chemotherapy until neutrophil recovery (ANC ≥1,000/mm3 for 3 consecutive days or ≥ 10,000/mm3 for 1 day) or for a maximum of 35 days.
 The demographic and disease characteristics were balanced between arms with a median age of 54 (range 16 to 89) years; 54% males; initial white blood cell count (65% <25,000 /mm3 and 27% > 100,000/mm3); 29% unfavorable cytogenetics.
 
 The main efficacy endpoint was median duration of severe neutropenia defined as neutrophil count < 500/mm3.
-Treatment with filgrastim resulted in a clinically and statistically significant reduction in median number of days of severe neutropenia, filgrastim-treated patients 14 days, placebo-treated patients 19 days (p=0.0001: difference of 5 days (95% CI: -6.0, -4.0)).
+Treatment with filgrastim resulted in a clinically and statistically significant reduction in median number of days of severe neutropenia, filgrastim-treated patients 14 days, placebo-treated patients 19 days (p = 0.0001: difference of 5 days (95% CI: -6.0, -4.0)).
 There was a reduction in the median duration of intravenous antibiotic use, filgrastim-treated patients: 15 days versus placebo-treated patients: 18.5 days; a reduction in the median duration of hospitalization, filgrastim-treated patients: 20 days versus placebo-treated patients: 25 days.
 
 There were no statistically significant differences between the filgrastim and the placebo groups in complete remission rate (69% - filgrastim, 68% - placebo), median time to progression of all randomized patients (165 days - filgrastim, 186 days - placebo), or median overall survival (380 days - filgrastim, 425 days - placebo).
@@ -39,17 +39,17 @@ There were 54 patients randomized 1:1:1 to control, filgrastim 10 mcg/kg/day, an
 The median age was 33 (range 17 to 57) years; 56% males; 69% Hodgkin’s disease and 31% non-Hodgkin’s lymphoma.
 
 The main efficacy endpoint was duration of severe neutropenia ANC < 500/mm3.
-A statistically significant reduction in the median number of days of severe neutropenia (ANC < 500/mm3) occurred in the filgrastim-treated groups versus the control group (23 days in the control group‚ 11 days in the 10 mcg/kg/day group‚ and 14 days in the 30 mcg/kg/day group [11 days in the combined treatment groups‚ p=0.004]).
+A statistically significant reduction in the median number of days of severe neutropenia (ANC < 500/mm3) occurred in the filgrastim-treated groups versus the control group (23 days in the control group‚ 11 days in the 10 mcg/kg/day group‚ and 14 days in the 30 mcg/kg/day group [11 days in the combined treatment groups‚ p = 0.004]).
 
 In Study 9, patients with Hodgkin’s disease and non-Hodgkin’s lymphoma received a preparative regimen of intravenous cyclophosphamide, etoposide, and BCNU (“CVP”).
-There were 43 evaluable patients randomized to continuous subcutaneous infusion filgrastim 10 mcg/kg/day (n=19), filgrastim 30 mcg/kg/day (n=10) and no treatment (n=14) starting the day after marrow infusion for a maximum of 28 days.
+There were 43 evaluable patients randomized to continuous subcutaneous infusion filgrastim 10 mcg/kg/day (n = 19), filgrastim 30 mcg/kg/day (n = 10) and no treatment (n = 14) starting the day after marrow infusion for a maximum of 28 days.
 The median age was 33 (range 17 to 56) years; 67% males; 28% Hodgkin’s disease and 72% non-Hodgkin’s lymphoma.
 
 The main efficacy endpoint was duration of severe neutropenia.
 There was statistically significant reduction in the median number of days of severe neutropenia (ANC < 500/mm3) in the filgrastim-treated groups versus the control group (21.5 days in the control group versus 10 days in the filgrastim-treated groups, p < 0.001).
 The number of days of febrile neutropenia was also reduced significantly in this study (13.5 days in the control group versus 5 days in the filgrastim-treated groups‚ p < 0.0001).
 
-In Study 10, 70 patients scheduled to undergo bone marrow transplantation for multiple underlying conditions using multiple preparative regimens were randomized to receive filgrastim 300 mcg/m2/day (n=33) or placebo (n=37) days 5 through 28 after marrow infusion.
+In Study 10, 70 patients scheduled to undergo bone marrow transplantation for multiple underlying conditions using multiple preparative regimens were randomized to receive filgrastim 300 mcg/m2/day (n = 33) or placebo (n = 37) days 5 through 28 after marrow infusion.
 The median age was 18 (range 1 to 45) years, 56% males.
 The underlying disease was: 67% hematologic malignancy, 24% aplastic anemia, 9% other.
 A statistically significant reduction in the median number of days of severe neutropenia occurred in the treated group versus the control group (19 days in the control group and 15 days in the treatment group‚ p < 0.001) and time to recovery of ANC to ≥ 500/mm3 (21 days in the control group and 16 days in the treatment group‚ p < 0.001).

@@ -4,12 +4,12 @@
 
 Risk Summary
 
-Available data from published studies, including several observational studies of pregnancy outcomes in women exposed to filgrastim products and those who were unexposed, have not established an association with filgrastim product use during pregnancy and major birth defects, miscarriage, or adverse maternal or fetal outcomes (see Data).
+Available data from published studies, including several observational studies of pregnancy outcomes in women exposed to filgrastim products and those who were unexposed, have not established an association with filgrastim product use during pregnancy and major birth defects, miscarriage, or adverse maternal or fetal outcomes [see Data].
 Reports in the scientific literature have described transplacental passage of filgrastim in pregnant women when administered ≤ 30 hours prior to preterm delivery (≤ 30 weeks gestation).
 In animal reproduction studies, effects of filgrastim on prenatal development have been studied in rats and rabbits.
 No malformations were observed in either species.
 No maternal or fetal effects were observed in pregnant rats at doses up to 58 times the human doses.
-Filgrastim has been shown to have adverse effects in pregnant rabbits at doses 2 to 10 times higher than the human doses (see Data).
+Filgrastim has been shown to have adverse effects in pregnant rabbits at doses 2 to 10 times higher than the human doses [see Data].
 
 The estimated background risk of major birth defects and miscarriage for the indicated population is unknown.
 All pregnancies have a background risk of birth defect, loss, or other adverse outcomes.
@@ -49,7 +49,7 @@ ZARXIO prefilled syringe with BD UltraSafe Passive® Needle Guard may not accura
 Therefore, the direct administration of a volume less than 0.3 mL using ZARXIO prefilled syringe is not recommended due to the potential for dosing errors.
 For direct administration of doses less than 0.3 mL (180 mcg) use ZARXIO single-dose vial.
 
-In patients with cancer receiving myelosuppressive chemotherapy‚ 15 pediatric patients median age 2.6 (range 1.2 to 9.4) years with neuroblastoma were treated with myelosuppressive chemotherapy (cyclophosphamide‚ cisplatin‚ doxorubicin‚ and etoposide) followed by subcutaneous filgrastim at doses of 5, 10, or 15 mcg/kg/day for 10 days (n=5/dose) (Study 8).
+In patients with cancer receiving myelosuppressive chemotherapy‚ 15 pediatric patients median age 2.6 (range 1.2 to 9.4) years with neuroblastoma were treated with myelosuppressive chemotherapy (cyclophosphamide‚ cisplatin‚ doxorubicin‚ and etoposide) followed by subcutaneous filgrastim at doses of 5, 10, or 15 mcg/kg/day for 10 days (n = 5/dose) (Study 8).
 The pharmacokinetics of filgrastim in pediatric patients after chemotherapy are similar to those in adults receiving the same weight-normalized doses, suggesting no age-related differences in the pharmacokinetics of filgrastim.
 In this population‚ filgrastim was well tolerated.
 There was one report of palpable splenomegaly and one report of hepatosplenomegaly associated with filgrastim therapy; however‚ the only consistently reported adverse event was musculoskeletal pain‚ which is no different from the experience in the adult population.

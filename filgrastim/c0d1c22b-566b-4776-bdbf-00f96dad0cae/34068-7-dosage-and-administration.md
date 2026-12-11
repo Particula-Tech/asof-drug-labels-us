@@ -7,7 +7,7 @@ Obtain a complete blood count (CBC) and platelet count before instituting ZARXIO
 Consider dose escalation in increments of 5 mcg/kg for each chemotherapy cycle‚ according to the duration and severity of the absolute neutrophil count (ANC) nadir.
 Recommend stopping ZARXIO if the ANC increases beyond 10‚000/mm3[see Warnings and Precautions (5.10)].
 
-Administer ZARXIO at least 24 hours after cytotoxic chemotherapy.
+Administer ZARXIO at least 24 hours after chemotherapy.
 Do not administer ZARXIO within the 24-hour period prior to chemotherapy [see Warnings and Precautions (5.13)].
 A transient increase in neutrophil count is typically seen 1 to 2 days after initiation of ZARXIO therapy.
 Therefore, to ensure a sustained therapeutic response‚ administer ZARXIO daily for up to 2 weeks or until the ANC has reached 10‚000/mm3 following the expected chemotherapy-induced neutrophil nadir.
@@ -16,7 +16,7 @@ The duration of ZARXIO therapy needed to attenuate chemotherapy-induced neutrope
 ## 2.2 Dosage in Patients with Cancer Undergoing Bone Marrow Transplantation
 
 The recommended dosage of ZARXIO following bone marrow transplantation (BMT) is 10 mcg/kg/day given as an intravenous infusion no longer than 24 hours.
-Administer the first dose of ZARXIO at least 24 hours after cytotoxic chemotherapy and at least 24 hours after bone marrow infusion.
+Administer the first dose of ZARXIO at least 24 hours after chemotherapy and at least 24 hours after bone marrow infusion.
 Monitor CBCs and platelet counts frequently following marrow transplantation.
 
 During the period of neutrophil recovery‚ titrate the daily dosage of ZARXIO against the neutrophil response (see Table 1).
@@ -71,7 +71,7 @@ Continue administration of ZARXIO until the ANC remains greater than 1,000/mm3 f
 
 ## 2.6 Important Administration Instructions
 
-ZARXIO (for subcutaneous use or intravenous use) is supplied in single-dose vials and in single-dose prefilled syringes [see Dosage Forms and Strengths (3)].
+ZARXIO (for subcutaneous or intravenous use) is supplied in single-dose vials and in single-dose prefilled syringes [see Dosage Forms and Strengths (3)].
 
 Administration Instructions for Subcutaneous Injection
 
@@ -91,11 +91,11 @@ ZARXIO prefilled syringe with BD UltraSafe Passive® Needle Guard is not designe
 The spring-mechanism of the needle guard apparatus affixed to the prefilled syringe interferes with the visibility of the graduation markings on the syringe barrel corresponding to 0.1 mL and 0.2 mL.
 The visibility of these markings is necessary to accurately measure doses of ZARXIO less than 0.3 mL (180 mcg) for direct administration to patients.
 Thus, the direct administration to patients requiring doses of less than 0.3 mL (180 mcg) is not recommended due to the potential for dosing errors.
-If less than 0.3 mL is needed the ZARXIO single-dose vial should be used.
+If less than 0.3 mL (180 mcg) is needed the ZARXIO single-dose vial should be used.
 
 The prefilled syringe with safety guard is not made with natural rubber latex.
 
-Prior to use‚ remove the prefilled syringe from the refrigerator and allow ZARXIO to reach room temperature [between 20°C to 25°C (68°F to 77°F)] for a minimum of 30 minutes.
+Prior to use‚ remove the prefilled syringe from the refrigerator and allow ZARXIO to reach room temperature 20°C to 25°C (68°F to 77°F) for a minimum of 30 minutes.
 If not used immediately, the prefilled syringe may be stored at room temperature for up to 8 days.
 Discard any prefilled syringe left at room temperature for greater than 8 days.
 Parenteral drug products should be inspected visually for particulate matter and discoloration prior to administration, whenever solution and container permit (the solution is clear and colorless to slightly yellowish).
@@ -106,7 +106,7 @@ Do not save unused drug for later administration.
 
 Instructions for the Single-dose vial
 
-Prior to use‚ remove the vial from the refrigerator and allow ZARXIO to reach room temperature for a minimum of 30 minutes.
+Prior to use‚ remove the vial from the refrigerator and allow ZARXIO to reach room temperature 20°C to 25°C (68°F to 77°F) for a minimum of 30 minutes.
 If not used immediately, the vial may be stored at room temperature for up to 8 days.
 Discard any vial left at room temperature for greater than 8 days.
 Parenteral drug products should be inspected visually for particulate matter and discoloration prior to administration, whenever solution and container permit (the solution is clear and colorless to slightly yellowish).
@@ -119,13 +119,13 @@ Do not save unused drug for later administration.
 
 Administration Instructions for Dilution
 
-If required for intravenous administration, ZARXIO may be diluted in 5% Dextrose Injection, USP to concentrations between 5 mcg/mL and 15 mcg/mL.
+If required for intravenous administration, ZARXIO may be diluted in 5% Dextrose Injection, USP to concentrations between 5 mcg/mL to 15 mcg/mL.
 ZARXIO diluted to concentrations from 5 mcg/mL to 15 mcg/mL should be protected from adsorption to plastic materials by the addition of Albumin (Human) to a final concentration of 2 mg/mL.
 When diluted in 5% Dextrose Injection, USP or 5% Dextrose plus Albumin (Human)‚ ZARXIO is compatible with glass, polyvinylchloride, polyolefin, and polypropylene.
 
 Do not dilute with Sodium Chloride Injection at any time because the product may precipitate.
 
-Diluted ZARXIO solution from ZARXIO prefilled syringe can be stored at room temperature [between 20℃ to 25℃ (68℉ to 77℉)] for up to 24 hours.
-This 24‑hour time period includes the time during room temperature storage of the infusion solution and the duration of the infusion.
+Diluted ZARXIO solution from ZARXIO prefilled syringe can be stored at room temperature 20°C to 25°C (68°F to 77°F) for up to 24 hours.
+This 24-hour time period includes the time during room temperature storage of the infusion solution and the duration of the infusion.
 
-Diluted ZARXIO solution from ZARXIO vial can be stored refrigerated [2°C to 8°C (36°F to 46°F)] for up to 24 hours or at room temperature [between 20℃ to 25℃ (68℉ to 77℉)] for up to 4 hours, including the time during room temperature storage of the infusion solution and the duration of the infusion.
+Diluted ZARXIO solution from ZARXIO vial can be stored refrigerated [2°C to 8°C (36°F to 46°F)] for up to 24 hours or at room temperature 20°C to 25°C (68°F to 77°F) for up to 4 hours, including the time during room temperature storage of the infusion solution and the duration of the infusion.

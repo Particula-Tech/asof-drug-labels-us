@@ -72,7 +72,7 @@ Rx only
 
 SANDOZ
 
-# Zarxio 300mcg latex syringe FB
+# Zarxio 300mcg latex-free syringe FB
 
 NDC 61314-318-63
 
@@ -95,13 +95,13 @@ SANDOZ
 
 A recombinant Granulocyte Colony-Stimulating Factor (rG-CSF)
 
-derived from E Coli.
+derived from E. Coli.
 
 No Preservative.
 
 The prefilled syringe with safety guard is not made with natural rubber latex.
 
-# Zarxio 480mcg latex syringe FB
+# Zarxio 480mcg latex-free syringe FB
 
 NDC 61314-326-63
 
@@ -124,7 +124,7 @@ SANDOZ
 
 A recombinant Granulocyte Colony-Stimulating Factor (rG-CSF)
 
-derived from E Coli.
+derived from E. Coli.
 
 No Preservative.
 
