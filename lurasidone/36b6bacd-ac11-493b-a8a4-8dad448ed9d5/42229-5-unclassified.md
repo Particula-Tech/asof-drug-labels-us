@@ -11,9 +11,10 @@ Lurasidone hydrochloride tablets may cause serious side effects, including:
   Lurasidone hydrochloride tablets are not approved for the treatment of people with dementia-related psychosis.
 - Increased risk of suicidal thoughts or actions in children and young adults.
   Antidepressant medicines may increase suicidal thoughts or actions in some childrenand young adults within the first few months of treatment and when the dose is changed.
-- Depression and other serious mental illnesses are the most important causes of suicidal thoughts and actions.
-  Some people may have a particularly high risk of having suicidal thoughts or actions.
-  These include people who have (or have a family history of) depression, bipolar illness (also called manic-depressive illness), or a history of suicidal thoughts or actions.
+
+o Depression and other serious mental illnesses are the most important causes of suicidal thoughts and actions.
+Some people may have a particularly high risk of having suicidal thoughts or actions.
+These include people who have (or have a family history of) depression, bipolar illness (also called manic-depressive illness), or a history of suicidal thoughts or actions.
 
 How can I watch for and try to prevent suicidal thoughts and actions in myself or a family member?
 
@@ -131,11 +132,15 @@ What should I avoid while taking lurasidone hydrochloride tablets?
   Grapefruit and grapefruit juice may affect the amount of Lurasidone hydrochloride tablets in your blood.
 - Do not become too hot or dehydrated during treatment with lurasidone hydrochloride tablets.
 
-- Do not exercise too much.
-- In hot weather, stay inside in a cool place if possible.
-- Stay out of the sun.
-- Do not wear too much clothing or heavy clothing.
-- Drink plenty of water.
+o Do not exercise too much.
+
+o In hot weather, stay inside in a cool place if possible.
+
+o Stay out of the sun.
+
+o Do not wear too much clothing or heavy clothing.
+
+o Drink plenty of water.
 
 What are the possible side effects of lurasidone hydrochloride tablets?
 
@@ -144,21 +149,27 @@ Lurasidone hydrochloride tablets may cause serious side effects, including:
 - See “What is the most important information I should know about lurasidone hydrochloride tablets?”
 - Stroke (cerebrovascular problems) in elderly people with dementia-related psychosis that can lead to death.
 - Neurolepticmalignant syndrome (NMS) a serious condition that can lead to death.Callyour healthcare provider or go to the nearest hospital emergency room right away if you have some or all of the following signs and symptoms of NMS:
-  - high fever
-  - stiff muscles
-  - confusion
-  - increased sweating
-  - changes in your breathing, heart rate, and blood pressure
+
+o high fever
+
+o stiff muscles
+
+o confusion
+
+o increased sweating
+
+o changes in your breathing, heart rate, and blood pressure
+
 - Uncontrolled body movements(tardive dyskinesia).
   Lurasidone hydrochloride tablets may cause movements that you cannot control in your face, tongue, or other body parts.
   Tardive dyskinesia may not go away, even if you stop taking lurasidone hydrochloride tablets.
   Tardive dyskinesia may also start after you stop taking lurasidone hydrochloride tablets.
 - Problems with your metabolism such as:
 
-- high blood sugar (hyperglycemia) and diabetes.
-  Increases in blood sugar can happen in some people who take lurasidone hydrochloride tablets.
-  Extremely high blood sugar can lead to coma or death.
-  If you have diabetes or risk factors for diabetes (such as being overweight or a family history of diabetes), your healthcare provider should check your blood sugar before you start and during treatment with lurasidone hydrochloride tablets.
+o high blood sugar (hyperglycemia) and diabetes.
+Increases in blood sugar can happen in some people who take lurasidone hydrochloride tablets.
+Extremely high blood sugar can lead to coma or death.
+If you have diabetes or risk factors for diabetes (such as being overweight or a family history of diabetes), your healthcare provider should check your blood sugar before you start and during treatment with lurasidone hydrochloride tablets.
 
 Call your healthcare provider if you have any of these symptoms of high blood sugar during treatment with lurasidone hydrochloride tablets:
 
@@ -169,9 +180,10 @@ Call your healthcare provider if you have any of these symptoms of high blood su
 - feel sick to your stomach
 - feel confused, or your breath smells fruity
 
-- increased fat levels (cholesterol and triglycerides) in your blood.
-- weight gain.
-  You and your healthcare provider should check your weight regularly during treatment with lurasidone hydrochloride tablets.
+o fat levels (cholesterol and triglycerides) in your blood.
+
+o weight gain.
+You and your healthcare provider should check your weight regularly during treatment with lurasidone hydrochloride tablets.
 
 - Increased prolactin levels in your blood (hyperprolactinemia).
   Your healthcare provider may do blood tests to check your prolactin levels during treatment with lurasidone hydrochloride tablets.
@@ -185,8 +197,9 @@ o secretion of breast milk when you are not breastfeeding
 
 Males:
 
-- problems getting or maintaining an erection (erectile dysfunction)
-- enlargement of breasts (gynecomastia)
+o problems getting or maintaining an erection (erectile dysfunction)
+
+o enlargement of breasts (gynecomastia)
 
 Low white blood cell count.
 Your healthcare provider may do blood tests during the first few months of treatment with lurasidone hydrochloride tablets.
@@ -233,11 +246,11 @@ o sleepiness or drowsiness
 
 - Children 10 to 17 years of age with bipolar depression:
 
-1. nausea
+onausea
 
-2. weight gain
+oweight gain
 
-3. problems sleeping (insomnia)
+oproblems sleeping (insomnia)
 
 These are not all of the possible side effects of lurasidone hydrochloride tablets.
 
@@ -247,6 +260,7 @@ You may report side effects to FDA at 1-800-FDA-1088.
 How should I store lurasidone hydrochloride tablets?
 
 - Store lurasidone hydrochloride tablets at room temperature between 68°F to 77°F (20°C to 25°C).
+
 - Keep lurasidone hydrochloride tablets and all medicines out of the reach of children.
 
 General information about the safe and effective use of lurasidone hydrochloride tablets.
@@ -268,20 +282,20 @@ Manufactured by:
 
 Alkem Laboratories Ltd.,
 
-INDIA.
+Mumbai - 400 013, INDIA.
 
 Distributed by:
 
 Ascend Laboratories, LLC
 
-Parsippany, NJ 07054
+Bedminster, NJ 07921
 
-All brand names listed are the registered trademarks of their respective owners and are not trademarks of Alkem Laboratories Ltd.
+All brand names listed are the registered trademarks of their respective owners and are not trademarks of
+
+Alkem Laboratories Ltd.
 
 For more information, call 1-877-272-7901.
 
 This Medication Guide has been approved by the U.S. Food and Drug Administration
 
-Revised: 11/2022
-
-PT9121-01
+Revised: 10/2026

@@ -40,7 +40,7 @@ Because clinical trials are conducted under widely varying conditions, adverse r
 
 Adults
 
-The information below is derived from an integrated clinical study database for lurasidone hydrochloride tablets consisting of 3799 adult patients exposed to one or more doses of lurasidone hydrochloride tablets for the treatment of bipolar depression and another indication in placebo-controlled studies.
+The information below is derived from an integrated clinical study database for lurasidone hydrochloride tabletsconsisting of 3799 adult patients exposed to one or more doses of lurasidone hydrochloride tablets for the treatment of bipolar depressionand another indicationin placebo-controlled studies.
 This experience corresponds with a total experience of 1250.9 patient-years.
 A total of 1106 lurasidone hydrochloride tablets -treated patients had at least 24 weeks and 371 lurasidone hydrochloride tablets -treated patients had at least 52 weeks of exposure.
 
@@ -59,11 +59,11 @@ There were no adverse reactions associated with discontinuation in subjects trea
 
 Adverse Reactions Occurring at an Incidence of 2% or More in lurasidone hydrochloride tablets -Treated Patients: Adverse reactions associated with the use of lurasidone hydrochloride tablets(incidence of 2% or greater, rounded to the nearest percent and lurasidone hydrochloride tablets incidence greater than placebo) that occurred during acute therapy (up to 6 weeks in patients with bipolar depression) are shown in Table 20.
 
-Table 20: Adverse Reactions in 2% or More of lurasidone hydrochloride tablets -Treated Patients and That Occurred at Greater Incidence than in the Placebo-Treated Patients in the Adult Short-term Monotherapy Bipolar Depression Study
+Table 20: Adverse Reactions in 2% orMore of lurasidone hydrochloride tablets -Treated Patients and That Occurred at Greater Incidence than in the Placebo-Treated Patients in the Adult Short-term Monotherapy Bipolar Depression Study
 
 | Percentage of Patients Reporting Reaction |  |  |  |  |
 | --- | --- | --- | --- | --- |
-| Body System or Organ Class Dictionary-derived Term | Placebo (N= 168) (%) | Lurasidone hydrochloride tablets 20-60 mg/day (N=164) (%) | Lurasidone hydrochloride tablets 80- 120 mg/day (N=167) (%) | All lurasidone hydrochloride tablets (N=331) (%) |
+| Body System or Organ Class Dictionary-derived Term | Placebo (N= 168) (%) | Lurasidone Hydrochloride Tablets 20-60 mg/day (N=164) (%) | Lurasidone Hydrochloride Tablets 80- 120 mg/day (N=167) (%) | Lurasidone Hydrochloride Tablets (N=331) (%) |
 | Gastrointestinal Disorders |  |  |  |  |
 | Nausea | 8 | 10 | 17 | 14 |
 | Dry Mouth | 4 | 6 | 4 | 5 |
@@ -248,7 +248,7 @@ Incidence of EPS by dose is provided in Table 28.
 
 Table 28: Incidence of EPS Compared to Placebo in the Bipolar Depression Study in Pediatric Patients (10 to 17 years)
 
-| Adverse Event Term | Placebo (N=172) (%) | Lurasidone Hydrochloride 20 to 80 mg/day (N=175) (%) |
+| Adverse Event Term | Placebo (N=172) (%) | Lurasidone Hydrochloride Tablets 20 to 80 mg/day (N=175) (%) |
 | --- | --- | --- |
 | All EPS events* | 5 | 6 |
 | All EPS events, excluding Akathisia/Restlessness | 4 | 3 |

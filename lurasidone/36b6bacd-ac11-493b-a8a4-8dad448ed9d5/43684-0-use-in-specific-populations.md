@@ -102,7 +102,7 @@ Lurasidone hydrochloride tablets are not approved for the treatment of patients 
 
 Reduce the maximum recommended dosage in patients with moderate or severe renal impairment (CLcr<50 mL/minute).
 Patients with impaired renal function (CLcr<50 mL/minute) had higher exposure to lurasidone than patients with normal renal function [see Clinical Pharmacology (12.3)].
-Greater exposure may increase the risk of lurasidone hydrochloride tablets -associated adverse reactions [see Dosage and Administration (2.4)]
+Greater exposure may increase the risk of lurasidone hydrochloride tablets -associated adverse reactions [see Dosage and Administration (2.4)].
 
 ## 8.7 Hepatic Impairment
 

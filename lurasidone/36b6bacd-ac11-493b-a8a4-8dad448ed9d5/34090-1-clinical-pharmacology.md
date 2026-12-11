@@ -33,7 +33,7 @@ Absorption and Distribution: Lurasidone hydrochloride tablets are absorbed and r
 It is estimated that 9-19% of an administered dose is absorbed.
 Following administration of 40 mg of lurasidone hydrochloride tablets, the mean (%CV) apparent volume of distribution was 6173 (17.2) L. Lurasidone hydrochloride tablets is highly bound (~99%) to serum proteins.
 
-In a food effect study, lurasidone hydrochloride tablets mean Cmax and AUC were about 3-times and 2-times, respectively, when administered with food compared to the levels observed under fasting conditions.
+In a food effect study, lurasidone hydrochloride tablets meanCmaxand AUC were about 3-times and 2-times, respectively, when administered with food compared to the levels observed under fasting conditions.
 Lurasidone hydrochloride tablets exposure was not affected as meal size was increased from 350 to 1000 calories and was independent of meal fat content [see Dosage and Administration (2.3)].
 
 In clinical studies, establishing the safety and efficacy of lurasidone hydrochloride tablets, patients were instructed to take their daily dose with food [see Dosage and Administration (2.3)].
@@ -55,7 +55,7 @@ Following administration of 40 mg of lurasidone hydrochloride tablets, the mean 
 
 Drug Interaction Studies
 
-Effects of other drugs on the exposure of lurasidone are summarized in Figure 5.
+Effects of other drugs on the exposure of lurasidone are summarized in Figure 1.
 A population PK analyses concluded that coadministration of lithium 300-2400 mg/day or valproate 300-2000 mg/day with lurasidone for up to 6 weeks has minimal effect on lurasidone exposure.
 
 And the effects of lurasidone hydrochloride tablets on the exposures of other drugs are summarized in Figure 2.

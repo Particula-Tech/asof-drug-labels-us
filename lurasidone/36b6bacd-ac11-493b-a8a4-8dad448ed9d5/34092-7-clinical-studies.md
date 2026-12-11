@@ -64,7 +64,7 @@ Table 38: Primary Efficacy Results for the Study in Depressive Episodes Associat
 | Treatment Group | Primary Efficacy Measure: CDRS-R |  |  |
 | --- | --- | --- | --- |
 | Mean Baseline Score (SD) | LS Mean Change from Baseline (SE) | Placebo-subtracted Differencea (95% CI) |  |
-| Lurasidone hydrochloride tablets (20 to 80 mg/day)* Placebo | 59.2 (8.24) | -21.0 (1.06) | -5.7 (-8.4,-3.0) |
+| Lurasidone Hydrochloride Tablets (20 to 80 mg/day)* Placebo | 59.2 (8.24) | -21.0 (1.06) | -5.7 (-8.4,-3.0) |
 | 58.6 (8.26) | -15.3 (1.08) | -- |  |
 
 SD: standard deviation; SE: standard error; LS Mean: least-squares mean; CI: confidence interval, unadjusted for multiple comparisons.

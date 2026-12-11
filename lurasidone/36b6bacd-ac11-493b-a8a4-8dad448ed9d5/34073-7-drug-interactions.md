@@ -2,7 +2,7 @@
 
 ## 7.1 Drugs Having Clinically Important Interactions with lurasidone hydrochloride tablets
 
-Table 34: Clinically Important Drug Interactions with lurasidone hydrochloride tablets
+Table 34: Clinically Important Drug Interactions with Lurasidone Hydrochloride Tablets
 
 | Strong CYP3A4 Inhibitors |  |
 | --- | --- |

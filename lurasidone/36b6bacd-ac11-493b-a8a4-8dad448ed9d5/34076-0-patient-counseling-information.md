@@ -9,7 +9,7 @@ Advise patients and caregivers to look for the emergence of suicidality, especia
 Neuroleptic Malignant Syndrome
 
 Counsel patients about a potentially fatal adverse reaction referred to as Neuroleptic Malignant Syndrome (NMS).
-Advise patients, family members, or caregivers to contact healthcare provider or to report to the emergency room if they experience signs and symptoms of NMS [see Warnings and Precautions (5.4)].
+Advise patients, family members, or caregivers to contact the healthcare provider or to report to the emergency room if they experience signs and symptoms of NMS [see Warnings and Precautions (5.4)].
 
 Tardive Dyskinesia
 
@@ -38,11 +38,11 @@ Caution patients about performing activities requiring mental alertness, such as
 
 Heat Exposure and Dehydration
 
-Educate patients regarding appropriate care in avoiding overheating and dehydration [see Warnings and Precautions (5.13)].
+Educate patients regarding appropriate care in avoiding overheating and dehydration [seeWarnings and Precautions (5.13)].
 
 Activation of Mania or Hypomania
 
-Advise patients and their caregivers to observe for signs of activation of mania/hypomania [see Warnings and Precautions (5.14)].
+Advise patients and their caregivers to observe for signs of activation of mania/hypomania [seeWarnings and Precautions (5.14)].
 
 Concomitant Medication
 
@@ -58,12 +58,12 @@ Manufactured by:
 
 Alkem Laboratories Ltd.,
 
-INDIA.
+Mumbai - 400 013, INDIA.
 
-Distributed by: Ascend Laboratories, LLC
+Distributed by:
 
-Parsippany, NJ 07054
+Ascend Laboratories, LLC
 
-All brand names listed are the registered trademarks of their respective owners and are not trademarks of Alkem Laboratories Ltd.
+Bedminster, NJ 07921
 
-PT9120-01
+All brand names listed are the registered trademarks of their respective owners and are not trademarks ofAlkem Laboratories Ltd.
