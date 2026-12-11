@@ -404,7 +404,7 @@ www.Skyrizi.com
 
 Rx only
 
-abbvie
+Abbvie
 
 NDC 0074-8300-01
 

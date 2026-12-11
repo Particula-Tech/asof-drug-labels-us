@@ -380,7 +380,7 @@ Proportion of Subjects with Moderately to Severely Active Crohn’s Disease Meet
 
 | Endpoint | Placeboa | SKYRIZI 180 mg Subcutaneous Injectionb | SKYRIZI 360 mg Subcutaneous Injectionc | Treatment Difference vs Placebod (95% CI) |  |  |
 | --- | --- | --- | --- | --- | --- | --- |
-|  |  |  | SKYRIZI 180 mg | SKYRIZI 360 mg |  |  |
+| SKYRIZI 180 mg | SKYRIZI 360 mg |  |  |  |  |  |
 | Clinical Remissione,f |  |  |  |  |  |  |
 | Total Population | N=130 46% | N=135 61% | N=117 57% | 17%g (6%, 28%) |  | 14%g (3%, 26%) |
 | Prior biologic failureh | N=99 40% | N=95 56% | N=83 51% |  |  |  |

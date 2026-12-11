@@ -10,7 +10,7 @@ SKYRIZI (risankizumab-rzaa) injection is a sterile, preservative-free solution s
 | 150 mg/mL single-dose pen | Carton of 1 | 0074-2100-01 |
 | 55 mg/0.37 mL single-dose prefilled syringe | Carton of 1 | 0074-4059-01 |
 | 180 mg/1.2 mL (150 mg/mL) single-dose prefilled syringe | Carton of 1 | 0074-8300-01 |
-|  | Carton of 2 | 0074-8350-01 |
+| Carton of 2 | 0074-8350-01 |  |
 | 150 mg/mL single-dose prefilled syringe | Carton of 1 | 0074-1050-01 |
 | 180 mg/1.2 mL (150 mg/mL) single-dose prefilled cartridge with on-body injector | Kit | 0074-1065-01 |
 | 360 mg/2.4 mL (150 mg/mL) single-dose prefilled cartridge with on-body injector | Kit | 0074-1070-01 |
