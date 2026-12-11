@@ -16,4 +16,4 @@ Manufactured for: Mylan Institutional LLC Morgantown, WV 26505 U.S.A.
 
 Manufactured by: Mylan Institutional Galway, Ireland
 
-Revised: 5/2026 MI:DEXDIJ:RX1
+Revised: 5/2026 MI:DEXDIJ:R15
