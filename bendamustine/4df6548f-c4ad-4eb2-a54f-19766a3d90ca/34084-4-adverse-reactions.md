@@ -91,7 +91,7 @@ Non-hematologic adverse reactions are shown in Table 4.
 
 Table 4: Non-Hematologic Adverse Reactions that Occurred in at Least 5% of Patients who Received Bendamustine Hydrochloride in the NHL Studies
 
-| Adverse Reaction | All Grades n(%) | Grade3 or 4 n(%) |
+| Adverse Reaction | All Grades n (%) | Grade 3 or 4 n (%) |
 | --- | --- | --- |
 |  | Bendamustine Hydrochloride (N=176*) |  |
 | Total number of patients with at least 1 adverse reaction | 176 (100) | 94 (53) |

@@ -19,7 +19,7 @@ Patients should report diarrhea to the healthcare provider so that symptomatic t
 Non-melanoma Skin Cancer (NMSC) Advise patients to undergo regular skin cancer screenings, and to report any suspicious skin changes to their healthcare provider [see Warnings and Precautions (5.8)].
 
 Embryo-Fetal Toxicity Advise pregnant women and females of reproductive potential of the potential risk to a fetus.
-Advise females to inform their healthcare provider of a known or suspected pregnancy [see Warnings and Precautions (5.10), Use inSpecific Populations (8.1, 8.3), and Nonclinical Toxicology (13.1)].
+Advise females to inform their healthcare provider of a known or suspected pregnancy [see Warnings and Precautions (5.10), Use in Specific Populations (8.1, 8.3), and Nonclinical Toxicology (13.1)].
 Advise female patients of reproductive potential to use effective contraception during treatment with VIVIMUSTA and for 6 months after the last dose [see Use in Specific Populations (8.1, 8.3)].
 Advise males with female partners of reproductive potential to use effective contraception during treatment with VIVIMUSTA and for 3 months after the last dose [see Use in Specific Populations (8.3) and Nonclinical Toxicology (13.1)].
 Lactation Advise females not to breastfeed during treatment with VIVIMUSTA and for 1 week after the last dose [see Use in Specific Populations (8.2)].
