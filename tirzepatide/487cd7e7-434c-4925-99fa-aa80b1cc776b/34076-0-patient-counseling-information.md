@@ -42,7 +42,7 @@ Diabetic Retinopathy Complications in Patients with Type 2 Diabetes Mellitus
 
 Inform patients with type 2 diabetes mellitus to contact their healthcare provider if changes in vision are experienced during treatment with ZEPBOUND [see Warnings and Precautions (5.8)].
 
-Unilateral Decreased or Loss of Vision: NAION
+Unilateral Decrease or Loss of Vision: NAION
 
 Advise patients that a rare eye condition called NAION, which can cause acute, painless decreased vision including permanent vision loss, has been reported in patients treated with GLP-1 receptor agonists.
 Instruct patients to contact their healthcare provider immediately if they experience sudden onset of acute, painless, decreased vision; visual field deficits; or other visual disturbance in one eye.
@@ -89,4 +89,4 @@ All rights reserved.
 
 Pat.: www.lilly.com/patents
 
-ZEP-0017-USPI-20261116
+ZEP-0018-USPI-20261209
