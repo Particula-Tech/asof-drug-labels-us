@@ -50,7 +50,7 @@ Because of the potential for serious adverse reactions in breastfed infants from
 
 ## 8.3 Females and Males of Reproductive Potential
 
-FYARRO can cause fetal harm when administered to a pregnant woman [see Warnings and Precautions (5.9), Use in Specific Populations (8.1)].
+FYARRO can cause fetal harm when administered to a pregnant woman [see Warnings and Precautions (5.10), Use in Specific Populations (8.1)].
 
 Pregnancy Testing
 
@@ -68,7 +68,7 @@ Advise males with female partners of reproductive potential to use effective con
 
 Infertility
 
-Although there are no data on the impact of FYARRO on fertility, based on available clinical findings with oral formulation of sirolimus and findings in animals, male and female fertility may be compromised by the treatment with FYARRO [see Warnings and Precautions (5.10), Nonclinical Toxicology (13.1)].
+Although there are no data on the impact of FYARRO on fertility, based on available clinical findings with oral formulation of sirolimus and findings in animals, male and female fertility may be compromised by the treatment with FYARRO [see Warnings and Precautions (5.11), Nonclinical Toxicology (13.1)].
 Ovarian cysts and menstrual disorders (including amenorrhea and menorrhagia) have been reported in females with the use of oral formulation of sirolimus.
 Azoospermia has been reported in males with the use of oral formulation sirolimus and has been reversible upon discontinuation in most cases.
 
@@ -78,7 +78,7 @@ The safety and efficacy of FYARRO in pediatric patients have not been establishe
 
 ## 8.5 Geriatric Use
 
-Of the 34 patients treated with FYARRO, 44% were 65 years of age and older, and 6% were 75 years of age and older.
+Of the 34 patients treated with FYARRO in AMPECT [see Adverse Reactions (6.1)], 44% were 65 years of age and older, and 6% were 75 years of age and older.
 Clinical studies of FYARRO did not include sufficient numbers of patients aged 65 and over to determine whether they respond differently from younger patients.
 
 ## 8.6 Hepatic Impairment

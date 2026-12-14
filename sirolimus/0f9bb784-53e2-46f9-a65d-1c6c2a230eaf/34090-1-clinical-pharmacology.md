@@ -22,7 +22,7 @@ At the recommended dosage, the estimated sirolimus mean (coefficient of variatio
 
 Distribution
 
-Sirolimus protein binding of is >99% (primarily albumin).
+Sirolimus protein binding is >99% (primarily albumin).
 
 Elimination
 
@@ -34,16 +34,16 @@ Sirolimus is metabolized by CYP3A.
 
 Excretion
 
-Following a single radiolabeled oral dose of sirolimus to human subjects, 91% of the radioactivity was recovered in feces and 2% in urine.
+Following a single radiolabeled sirolimus oral dose to human subjects, 91% of the radioactivity was recovered in feces and 2% in urine.
 
 Specific Populations
 
-No clinically significant differences in the pharmacokinetics of sirolimus were observed based on age (18 to 78 years), sex, renal impairment (creatinine clearance 30 to 89 mL/min).
+No clinically significant differences in the pharmacokinetics of sirolimus were observed based on age (18 to 78 years), sex, or renal impairment (creatinine clearance 30 to 89 mL/min).
 The effect of race, severe renal impairment, and severe hepatic impairment on the pharmacokinetics of sirolimus is unknown.
 
 Patients with Hepatic Impairment
 
-No clinically significant differences in the pharmacokinetics of sirolimus were identified for patients with moderate hepatic impairment (total bilirubin >1.5 to 3x ULN and any AST) who received a sirolimus dose of 56 mg/m2 compared to that of patients with normal hepatic function who received a dose of 100 mg/m2.
+No clinically significant differences in the pharmacokinetics of sirolimus were identified for patients with moderate hepatic impairment (total bilirubin >1.5 to 3x ULN and any AST) who received a FYARRO dose of 56 mg/m2 compared to that of patients with normal hepatic function who received a dose of 100 mg/m2.
 The effect of severe hepatic impairment on the pharmacokinetics of sirolimus is unknown.
 
 Drug Interaction Studies

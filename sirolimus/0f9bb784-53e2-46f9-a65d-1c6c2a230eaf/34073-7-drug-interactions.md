@@ -9,7 +9,7 @@ Avoid concomitant use of FYARRO with strong CYP3A inhibitors and P-gp inhibitors
 Reduce the dosage of FYARRO when used concomitantly with a moderate or weak CYP3A inhibitor [see Dosage and Administration (2.3) and Clinical Pharmacology (12.3)].
 
 Sirolimus is a CYP3A and P-gp substrate [see Clinical Pharmacology (12.3)].
-Concomitant use with a CYP3A and P-gp inhibitor may increase sirolimus exposure [see Clinical Pharmacology (12.3)], which may increase the risk of FYARRO-associated adverse reactions.
+Concomitant use with a CYP3A and/or P-gp inhibitor may increase sirolimus exposure [see Clinical Pharmacology (12.3)], which may increase the risk of FYARRO-associated adverse reactions.
 
 Strong CYP3A Inducers and P-gp Inducers
 
