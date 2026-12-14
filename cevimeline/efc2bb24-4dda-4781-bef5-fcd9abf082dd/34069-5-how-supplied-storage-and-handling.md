@@ -11,9 +11,11 @@ Store at 25°C (77°F) excursion permitted to 15°-30°C (59°-86°F)
 
 Rx only
 
-Marketed by: Cosette Pharmaceuticals, Inc. South Plainfield, NJ 07080
+Distributed by:
 
-8-0937CP1 Iss.
-07/2022
+Cosette Pharmaceuticals, Inc.
 
-2000014961
+Bridgewater, NJ 08807
+
+8-0883CP2 Rev.
+09/2026
