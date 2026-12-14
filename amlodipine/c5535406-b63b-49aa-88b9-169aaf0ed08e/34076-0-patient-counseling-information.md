@@ -10,5 +10,5 @@ Potassium Supplements: Advise patients not to use potassium supplements or salt 
 
 Marketed by Cosette Pharmaceuticals, Inc., South Plainfield, NJ 07080
 
-8-AZORCP1 Iss.
-02/2022
+8-AZORCP2 Rev.
+11/2023

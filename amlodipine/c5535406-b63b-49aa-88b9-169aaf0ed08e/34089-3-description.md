@@ -21,3 +21,5 @@ Olmesartan medoxomil is practically insoluble in water and sparingly soluble in 
 
 Each tablet of Azor also contains the following inactive ingredients: silicified microcrystalline cellulose, pregelatinized starch, croscarmellose sodium, and magnesium stearate.
 The color coatings contain polyvinyl alcohol, macrogol/ polyethylene glycol 3350, titanium dioxide, talc, iron oxide yellow (5/40 mg, 10/20 mg, 10/40 mg tablets), iron oxide red (10/20 mg and 10/40 mg tablets), and iron oxide black (10/20 mg tablets).
+
+Azor meets USP Dissolution Test 2.
