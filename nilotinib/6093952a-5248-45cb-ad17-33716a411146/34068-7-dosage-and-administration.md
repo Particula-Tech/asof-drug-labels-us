@@ -45,19 +45,19 @@ Patient Selection
 
 Eligibility for Discontinuation of Treatment
 
-Ph+ CML-CP patients with typical BCR-ABL transcripts, who have been taking Tasigna for a minimum of 3 years and have achieved a sustained molecular response (MR4.5, corresponding to = BCR-ABL/ABL ≤ 0.0032% IS), may be eligible for treatment discontinuation [see Clinical Studies (14.3, 14.4)].
-Information on FDA authorized tests for the detection and quantitation of BCR-ABL transcripts to determine eligibility for treatment discontinuation is available at http://www.fda.gov/CompanionDiagnostics.
-
-Patients with typical BCR-ABL transcripts (e13a2/b2a2 or e14a2/b3a2), who achieve the sustained MR4.5 criteria, are eligible for discontinuation of Tasigna.
+Ph+ CML-CP patients with typical BCR::ABL1 transcripts, who have been taking Tasigna for a minimum of 3 years and have achieved a sustained molecular response (MR4.5, corresponding to = BCR::ABL1IS ≤ 0.0032%), may be eligible for treatment discontinuation [see Clinical Studies (14.3, 14.4)].
+Use an FDA-authorized test that has been validated to have a limit of quantification greater than MR4.5 (BCR-ABL1, IS ≤ 0.0032%).
+Information on FDA authorized tests for the detection and quantitation of BCR::ABL transcripts to determine eligibility for treatment discontinuation is available at http://www.fda.gov/CompanionDiagnostics.
+Patients with typical BCR::ABL1 transcripts (e13a2/b2a2 or e14a2/b3a2), who achieve the sustained MR4.5 criteria, are eligible for discontinuation of Tasigna.
 Patients must continue to be monitored for possible loss of molecular remission after treatment discontinuation.
 Use the same FDA-authorized test to consistently monitor molecular response levels while on and off treatment.
 
 Consider discontinuation in patients with newly diagnosed Ph+ CML-CP who have:
 
 - been treated with Tasigna for at least 3 years
-- maintained a molecular response of at least MR4.0 (corresponding to = BCR-ABL/ABL ≤ 0.01% IS) for one year prior to discontinuation of therapy
+- maintained a molecular response of at least MR4.0 (corresponding to = BCR::ABL1IS ≤ 0.01%) for one year prior to discontinuation of therapy
 - achieved an MR4.5 for the last assessment taken immediately prior to discontinuation of therapy
-- been confirmed to express the typical BCR-ABL transcripts (e13a2/b2a2 or e14a2/b3a2)
+- been confirmed to express the typical BCR::ABL1 transcripts (e13a2/b2a2 or e14a2/b3a2)
 - no history of accelerated phase or blast crisis
 - no history of prior attempts of treatment-free remission discontinuation that resulted in relapse.
 
@@ -65,23 +65,23 @@ Consider discontinuation in patients with Ph+ CML-CP that are resistant or intol
 
 - been treated with Tasigna for a minimum of 3 years
 - been treated with imatinib only prior to treatment with Tasigna
-- achieved a molecular response of MR4.5 (corresponding to = BCR-ABL/ABL ≤ 0.0032% IS)
+- achieved a molecular response of MR4.5 (corresponding to = BCR::ABL1IS ≤ 0.0032%)
 - sustained an MR4.5 for a minimum of one year immediately prior to discontinuation of therapy
-- been confirmed to express the typical BCR-ABL transcripts (e13a2/b2a2 or e14a2/b3a2)
+- been confirmed to express the typical BCR::ABL1 transcripts (e13a2/b2a2 or e14a2/b3a2)
 - no history of accelerated phase or blast crisis
 - no history of prior attempts of treatment-free remission discontinuation that resulted in relapse.
 
-Monitor BCR-ABL transcript levels and complete blood count (CBC) with differential in patients who have discontinued Tasigna therapy monthly for one year, then every 6 weeks for the second year, and every 12 weeks thereafter [see Warnings and Precautions (5.16)].
+Monitor BCR::ABL1 transcript levels and complete blood count (CBC) with differential in patients who have discontinued Tasigna therapy monthly for one year, then every 6 weeks for the second year, and every 12 weeks thereafter [see Warnings and Precautions (5.16)].
 
-Upon the loss of MR4.0 (corresponding to = BCR-ABL/ABL ≤ 0.01% IS) during the treatment-free phase, monitor BCR-ABL transcript levels every 2 weeks until BCR-ABL levels remain lower than major molecular response [(MMR), corresponding to MR3.0 or = BCR-ABL/ABL ≤ 0.1% IS] for 4 consecutive measurements.
+Upon the loss of MR4.0 (corresponding to = BCR::ABL1IS ≤ 0.01%) during the treatment-free phase, monitor BCR::ABL1 transcript levels every 2 weeks until BCR::ABL1 levels remain lower than major molecular response [(MMR), corresponding to MR3.0 or = BCR::ABL1IS ≤ 0.1%] for 4 consecutive measurements.
 The patient can then proceed to the original monitoring schedule.
 
 ## 2.3 Reinitiation of Treatment in Patients Who Lose Molecular Response After Discontinuation of Therapy With Tasigna
 
 - Newly diagnosed patients who lose MMR must reinitiate treatment within 4 weeks at the dose level prior to discontinuation of therapy [see Warnings and Precautions (5.16)].
-  Patients who reinitiate Tasigna therapy should have their BCR-ABL transcript levels monitored monthly until major molecular response is re-established and every 12 weeks thereafter.
+  Patients who reinitiate Tasigna therapy should have their BCR::ABL1 transcript levels monitored monthly until major molecular response is re-established and every 12 weeks thereafter.
 - Patients resistant or intolerant to prior treatment that included imatinib with confirmed loss of MR4.0 (2 consecutive measures separated by at least 4 weeks showing loss of MR4.0) or loss of MMR must reinitiate treatment within 4 weeks at the dose level prior to discontinuation of therapy [see Warnings and Precautions (5.16)].
-  Patients who reinitiate Tasigna therapy should have their BCR-ABL transcript levels monitored monthly until previous major molecular response or MR4.0 is re-established and every 12 weeks thereafter.
+  Patients who reinitiate Tasigna therapy should have their BCR::ABL1 transcript levels monitored monthly until previous major molecular response or MR4.0 is re-established and every 12 weeks thereafter.
 
 ## 2.4 Dosage Modification for QT Interval Prolongation
 
@@ -125,7 +125,7 @@ If clinically significant moderate or severe non-hematologic toxicity develops (
 
 Table 5: Dosage Adjustments for Other Non-Hematologic Toxicities
 
-| Degree of “other Non-hematologic toxicity” | Dosage adjustment |
+| Degree of “other non-hematologic toxicity” | Dosage adjustment |
 | --- | --- |
 | Other clinically moderate or severe non-hematologic toxicity | Adult patients: 1. Withhold Tasigna until toxicity has resolved. 2. Resume treatment at 400 mg once daily if previous dose was 300 mg twice daily in adult patients newly diagnosed with CML-CP or 400 mg twice daily in adult patients with resistant or intolerant CML-CP and CML-AP. 3. Discontinue treatment if the prior dose was 400 mg once daily in adult patients. 4. If clinically appropriate, consider re-escalation of the dose to 300 mg (newly diagnosed Ph+ CML-CP) or 400 mg (resistant or intolerant Ph+ CML-CP and CML-AP) twice daily. |
 |  | Pediatric patients: 1. Interrupt Tasigna until toxicity has resolved. 2. Resume treatment at 230 mg/m2 once daily if previous dose was 230 mg/m2 twice daily; discontinue treatment if prior dose was 230 mg/m2 once daily. 3. If clinically appropriate, consider re-escalation of the dose to 230 mg/m2 twice daily. |
@@ -143,6 +143,7 @@ Table 6: Dose Adjustments for Adult Patients With Hepatic Impairment
 | Newly diagnosed Ph+ CML in chronic phase | Mild (Child-Pugh A), Moderate (Child-Pugh B), or Severe (Child-Pugh C) | Reduce dosage to 200 mg twice daily. Increase dosage to 300 mg twice daily based on tolerability. |
 | Resistant or intolerant Ph+ CML in chronic phase or accelerated phase | Mild or Moderate | Reduce dosage to 300 mg twice daily. Increase dosage to 400 mg twice daily based on tolerability. |
 |  | Severe | Reduce dosage to 200 mg twice daily. Increase dosage to 300 mg twice daily and then to 400 mg twice daily based on tolerability. |
+| Abbreviations: Ph+ CML, Philadelphia chromosome positive chronic myeloid leukemia |  |  |
 
 ## 2.8 Dosage Modification With Concomitant Strong CYP3A4 Inhibitors
 

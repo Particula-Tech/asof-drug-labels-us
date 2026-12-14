@@ -110,19 +110,19 @@ Advise pregnant women of the potential risk to a fetus.
 
 Advise females of reproductive potential to use effective contraception during treatment and for 14 days after the last dose [see Use in Specific Populations (8.1, 8.3), Clinical Pharmacology (12.1)].
 
-## 5.16 Monitoring of BCR-ABL Transcript Levels
+## 5.16 Monitoring of BCR::ABL1 Transcript Levels
 
-Monitoring of BCR-ABL Transcript Levels in Patients Who Discontinued Tasigna
+Monitoring of BCR::ABL1 Transcript Levels in Patients Who Discontinued Tasigna
 
-Monitor BCR-ABL transcript levels in patients eligible for treatment discontinuation using an FDA authorized test validated to measure molecular response levels with a sensitivity of at least MR4.5 (BCR-ABL/ABL ≤ 0.0032% IS).
-In patients who discontinue Tasigna therapy, assess BCR-ABL transcript levels monthly for one year, then every 6 weeks for the second year, and every 12 weeks thereafter during treatment discontinuation [see Clinical Studies (14.3,14.4), Dosage and Administration (2.2)].
+Monitor BCR::ABL1 transcript levels in patients eligible for treatment discontinuation using an FDA-authorized test validated to measure molecular response levels with a sensitivity of at least MR4.5 (BCR::ABL1IS ≤ 0.0032%).
+In patients who discontinue Tasigna therapy, assess BCR::ABL1 transcript levels monthly for one year, then every 6 weeks for the second year, and every 12 weeks thereafter during treatment discontinuation [see Clinical Studies (14.3,14.4), Dosage and Administration (2.2)].
 
-Newly diagnosed patients must reinitiate Tasigna therapy within 4 weeks of a loss of major molecular response [(MMR), corresponding to MR3.0 or = BCR-ABL/ABL ≤ 0.1% IS].
+Newly diagnosed patients must reinitiate Tasigna therapy within 4 weeks of a loss of major molecular response [(MMR), corresponding to MR3.0 or = BCR::ABL1IS ≤ 0.1%].
 
-Patients resistant or intolerant to prior treatment which included imatinib must reinitiate Tasigna therapy within 4 weeks of a loss of MMR or confirmed loss of MR4.0 (two consecutive measures separated by at least 4 weeks showing loss of MR4.0, corresponding to = BCR-ABL/ABL ≤ 0.01% IS).
+Patients resistant or intolerant to prior treatment which included imatinib must reinitiate Tasigna therapy within 4 weeks of a loss of MMR or confirmed loss of MR4.0 (two consecutive measures separated by at least 4 weeks showing loss of MR4.0, corresponding to = BCR::ABL1IS ≤ 0.01%).
 
-For patients who fail to achieve MMR after three months of treatment reinitiation, BCR-ABL kinase domain mutation testing should be performed.
+For patients who fail to achieve MMR after three months of treatment reinitiation, BCR::ABL1 kinase domain mutation testing should be performed.
 
-Monitoring of BCR-ABL Transcript Levels in Patients Who Have Reinitiated Therapy After Loss of Molecular Response
+Monitoring of BCR::ABL1 Transcript Levels in Patients Who Have Reinitiated Therapy After Loss of Molecular Response
 
-Monitor CBC and BCR-ABL transcripts in patients who reinitiate treatment with Tasigna due to loss of molecular response quantitation every 4 weeks until a major molecular response is re-established, then every 12 weeks.
+Monitor CBC and BCR::ABL1 transcripts in patients who reinitiate treatment with Tasigna due to loss of molecular response quantitation every 4 weeks until a major molecular response is re-established, then every 12 weeks.

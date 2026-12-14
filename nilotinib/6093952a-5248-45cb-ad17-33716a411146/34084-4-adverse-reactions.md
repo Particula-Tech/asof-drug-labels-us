@@ -63,7 +63,7 @@ Table 7: Most Frequently Reported Non-Hematologic Adverse Reactions (Regardless 
 
 |  |  | Patients With Newly Diagnosed Ph+ CML-CP |  |  |  |
 | --- | --- | --- | --- | --- | --- |
-|  |  | Tasigna 300 mg twice daily | imatinib 400 mg once daily | Tasigna 300 mg twice daily | imatinib 400 mg once daily |
+|  |  | Tasigna 300 mg twice daily | Imatinib 400 mg once daily | Tasigna 300 mg twice daily | Imatinib 400 mg once daily |
 |  |  | N = 279 | N = 280 | N = 279 | N = 280 |
 | Body System and Adverse Reaction |  | All Grades (%) |  | CTC Gradesb 3/4 (%) |  |
 | Skin and subcutaneous tissue disorders | Rash | 38 | 19 | < 1 | 2 |
@@ -110,7 +110,7 @@ Table 8: Most Frequently Reported Non-Hematologic Adverse Reactions in Adult Pat
 |  |  | All Grades (%) | CTC Gradesb 3/4 (%) | All Grades (%) | CTC Gradesb 3/4 (%) |
 | Skin and subcutaneous tissue disorders | Rash | 36 | 2 | 29 | 0 |
 |  | Pruritus | 32 | < 1 | 20 | 0 |
-|  | Night sweat | 12 | < 1 | 27 | 0 |
+|  | Night sweats | 12 | < 1 | 27 | 0 |
 |  | Alopecia | 11 | 0 | 12 | 0 |
 | Gastrointestinal disorders | Nausea | 37 | 1 | 22 | < 1 |
 |  | Constipation | 26 | < 1 | 19 | 0 |
@@ -151,7 +151,7 @@ Table 9: Percent Incidence of Clinically Relevant Grade 3/4* Laboratory Abnormal
 | --- | --- | --- | --- | --- |
 |  | Newly diagnosed adult Ph+ CML-CP |  | Resistant or intolerant adult Ph+ |  |
 |  |  |  | CML-CP | CML-AP |
-|  | Tasigna 300 mg twice daily N = 279 (%) | imatinib 400 mg once daily N = 280 (%) | Tasigna 400 mg twice daily N = 321 (%) | Tasigna 400 mg twice daily N = 137 (%) |
+|  | Tasigna 300 mg twice daily N = 279 (%) | Imatinib 400 mg once daily N = 280 (%) | Tasigna 400 mg twice daily N = 321 (%) | Tasigna 400 mg twice daily N = 137 (%) |
 | Hematologic parameters |  |  |  |  |
 | Thrombocytopenia | 10 | 9 | 301 | 423 |
 | Neutropenia | 12 | 22 | 312 | 424 |
