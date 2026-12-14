@@ -42,8 +42,6 @@ Administration
 
 Advise patients that Doxorubicin Hydrochloride Injection can cause their urine to appear red for 1 to 2 days after administration.
 
-SAGENT® Mfd. for SAGENT Pharmaceuticals Schaumburg, IL 60195 (USA) Made in India ©2024 Sagent Pharmaceuticals
+sagent® Mfd. for SAGENT Pharmaceuticals Schaumburg, IL 60173 (USA) Made in India ©2025 Sagent Pharmaceuticals
 
-Revised: August 2024
-
-SAGENT Pharmaceuticals ®
+Revised: June 2025
