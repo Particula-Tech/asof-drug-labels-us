@@ -42,7 +42,7 @@ Acute Gallbladder Disease
 Inform patients of the risk of acute gallbladder disease.
 Instruct patients to contact their healthcare provider for appropriate clinical follow-up if gallbladder disease is suspected [see Warnings and Precautions (5.8)].
 
-Unilateral Decreased or Loss of Vision: NAION
+Unilateral Decrease or Loss of Vision: NAION
 
 Advise patients that a rare eye condition called NAION, which can cause acute, painless decreased vision including permanent vision loss, has been reported in patients treated with GLP-1 receptor agonists.
 Instruct patients to contact their healthcare provider immediately if they experience sudden onset of acute, painless, decreased vision; visual field deficits; or other visual disturbance in one eye.
@@ -88,4 +88,4 @@ All rights reserved.
 
 Pat.: www.lilly.com/patents
 
-MOU-0013-USPI-20261116
+MOU-0014-USPI-20261208
