@@ -4,4 +4,4 @@ NDC 59762-0405-4 Dispense the enclosed Medication Guide to each patient GREENSTO
 
 # PRINCIPAL DISPLAY PANEL
 
-NDC 59762-0406-1 Dispense the enclosed Medication Guide to each patient GREENSTONE® BRAND ONE month pack (1 Tablet) Once-a-Month 1 tablet risedronate sodium tablets 150 mg Rx only
+NDC 59762-0406-1 Risedronate Sodium Tablets 150mg Dispense the enclosed Medication Guide to each patient ONE month pack (1 Tablet) Once-a-Month 1 tablet Rx only VIATRIS
