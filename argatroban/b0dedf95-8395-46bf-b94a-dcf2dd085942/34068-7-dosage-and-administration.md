@@ -56,7 +56,7 @@ Check the aPTT 2 hours after initiation of therapy and after any dose change to 
 
 After the initiation of argatroban injection, adjust the dose (not to exceed 10 mcg/kg/min) as necessary to obtain a steady-state aPTT in the target range [see Clinical Studies (14.1)].
 
-## 2.3 Dosing in Patients Undergoing Percutaneous Coronary Intervention
+## 2.3 Dosing in Patients Undergoing Percutaneous Coronary Interventions
 
 ### Initial Dosage
 
@@ -75,44 +75,45 @@ Continue titrating the dose until a therapeutic ACT (between 300 and 450 seconds
 In case of dissection, impending abrupt closure, thrombus formation during the procedure, or inability to achieve or maintain an ACT over 300 seconds, additional bolus doses of 150 mcg/kg may be administered and the infusion dose increased to 40 mcg/kg/min.
 Check the ACT after each additional bolus or change in the rate of infusion.
 
-Table 2: Recommended Starting and Maintenance Doses (Within the Target ACT Range) of Argatroban Injection in Patients Undergoing PCI without Hepatic Impairment (1 mg/mL Final Concentration)
+Table 2: Recommended Starting and Maintenance Doses (within the Target ACT Range) of Argatroban Injection in Patients Undergoing PCI without Hepatic Impairment (1 mg/mL Final Concentration)
 
 | Body Weight (kg) | Starting Bolus Dose(350 mcg/kg) |  | Starting and Maintenance Continuous Infusion DosingFor ACT 300-450 seconds25 mcg/kg/min |  |
 | --- | --- | --- | --- | --- |
 | Bolus Dose (mcg) | Bolus Volume (mL) | Continuous Infusion Dose (mcg/min) | Continuous Infusion Rate (mL/hr) |  |
-| 50 | 17500 | 18 | 1250 | 75 |
-| 60 | 21000 | 21 | 1500 | 90 |
-| 70 | 24500 | 25 | 1750 | 105 |
-| 80 | 28000 | 28 | 2000 | 120 |
-| 90 | 31500 | 32 | 2250 | 135 |
-| 100 | 35000 | 35 | 2500 | 150 |
-| 110 | 38500 | 39 | 2750 | 165 |
-| 120 | 42000 | 42 | 3000 | 180 |
-| 130 | 45500 | 46 | 3250 | 195 |
-| 140 | 49000 | 49 | 3500 | 210 |
-| NOTE: 1 mg = 1000 mcg; 1 kg = 2.2 lbs |  |  |  |  |
+| 50 | 17,500 | 18 | 1,250 | 75 |
+| 60 | 21,000 | 21 | 1,500 | 90 |
+| 70 | 24,500 | 25 | 1,750 | 105 |
+| 80 | 28,000 | 28 | 2,000 | 120 |
+| 90 | 31,500 | 32 | 2,250 | 135 |
+| 100 | 35,000 | 35 | 2,500 | 150 |
+| 110 | 38,500 | 39 | 2,750 | 165 |
+| 120 | 42,000 | 42 | 3,000 | 180 |
+| 130 | 45,500 | 46 | 3,250 | 195 |
+| 140 | 49,000 | 49 | 3,500 | 210 |
+| NOTE: 1 mg = 1,000 mcg; 1 kg = 2.2 lbs |  |  |  |  |
 
 Table 3: Recommended Dose Adjustments of Argatroban Injection for Patients Outside of ACT Target Range Undergoing PCI without Hepatic Impairment (1 mg/mL Final Concentration)
 
 | Body Weight (kg) | If ACTLess than 300 secondsDosage AdjustmentAdditional intravenous bolus dose of 150 mcg/kg should be administered if ACT less than 300 seconds.30 mcg/kg/min |  |  |  | If ACTGreater than 450 secondsDosage AdjustmentNo bolus dose is given if ACT greater than 450 seconds15 mcg/kg/min |  |
 | --- | --- | --- | --- | --- | --- | --- |
 | Additional Bolus Dose (mcg) | Bolus Volume (mL) | Continuous Infusion Dose (mcg/min) | Continuous Infusion Rate (mL/hr) | Continuous InfusionDose(mcg/min) | Continuous InfusionRate(mL/hr) |  |
-| 50 | 7500 | 8 | 1500 | 90 | 750 | 45 |
-| 60 | 9000 | 9 | 1800 | 108 | 900 | 54 |
-| 70 | 10500 | 11 | 2100 | 126 | 1050 | 63 |
-| 80 | 12000 | 12 | 2400 | 144 | 1200 | 72 |
-| 90 | 13500 | 14 | 2700 | 162 | 1350 | 81 |
-| 100 | 15000 | 15 | 3000 | 180 | 1500 | 90 |
-| 110 | 16500 | 17 | 3300 | 198 | 1650 | 99 |
-| 120 | 18000 | 18 | 3600 | 216 | 1800 | 108 |
-| 130 | 19500 | 20 | 3900 | 234 | 1950 | 117 |
-| 140 | 21000 | 21 | 4200 | 252 | 2100 | 126 |
-| NOTE: 1 mg = 1000 mcg; 1 kg = 2.2 lbs |  |  |  |  |  |  |
+| 50 | 7,500 | 8 | 1,500 | 90 | 750 | 45 |
+| 60 | 9,000 | 9 | 1,800 | 108 | 900 | 54 |
+| 70 | 10,500 | 11 | 2,100 | 126 | 1,050 | 63 |
+| 80 | 12,000 | 12 | 2,400 | 144 | 1,200 | 72 |
+| 90 | 13,500 | 14 | 2,700 | 162 | 1,350 | 81 |
+| 100 | 15,000 | 15 | 3,000 | 180 | 1,500 | 90 |
+| 110 | 16,500 | 17 | 3,300 | 198 | 1,650 | 99 |
+| 120 | 18,000 | 18 | 3,600 | 216 | 1,800 | 108 |
+| 130 | 19,500 | 20 | 3,900 | 234 | 1,950 | 117 |
+| 140 | 21,000 | 21 | 4,200 | 252 | 2,100 | 126 |
+| NOTE: 1 mg = 1,000 mcg; 1 kg = 2.2 lbs |  |  |  |  |  |  |
 
 ### Monitoring Therapy
 
 For use in PCI, therapy with argatroban injection is monitored using ACT.
 Obtain ACTs before dosing, 5 to 10 minutes after bolus dosing, following adjustments in the infusion rate, and at the end of the PCI procedure.
+
 Obtain additional ACTs every 20 to 30 minutes during a prolonged procedure.
 
 ### Continued Anticoagulation after PCI
@@ -131,26 +132,26 @@ Monitor the aPTT closely, and adjust the dosage as clinically indicated.
 Achievement of steady-state aPTT levels may take longer and require more dose adjustments in patients with hepatic impairment compared to patients with normal hepatic function.
 
 For patients with hepatic impairment undergoing PCI and who have HIT or are at risk for HIT, carefully titrate argatroban until the desired level of anticoagulation is achieved.
-Use of argatroban in PCI patients with clinically significant hepatic disease or AST/ALT levels ≥ 3 times the upper limit of normal should be avoided [see Warnings and Precautions (5.2)].
+Use of argatroban in PCI patients with clinically significant hepatic disease or AST/ALT levels greater than or equal to 3 times the upper limit of normal should be avoided [see Warnings and Precautions (5.2)].
 
 ## 2.5 Conversion to Oral Anticoagulant Therapy
 
 ### Initiating Oral Anticoagulant Therapy
 
-When converting patients from argatroban to oral anticoagulant therapy, consider the potential for combined effects on INR with co-administration of argatroban and warfarin.
+When converting patients from argatroban to oral anticoagulant therapy, consider the potential for combined effects on INR with coadministration of argatroban and warfarin.
 A loading dose of warfarin should not be used.
 Initiate therapy using the expected daily dose of warfarin.
 To avoid prothrombotic effects and to ensure continuous anticoagulation when initiating warfarin, it is suggested that argatroban and warfarin therapy be overlapped.
 There are insufficient data available to recommend the duration of the overlap.
 
-### Co-Administration of Warfarin and Argatroban Injection at Doses Up to 2 mcg/kg/min
+### Coadministration of Warfarin and Argatroban Injection at Doses up to 2 mcg/kg/min
 
-Measure INR daily while argatroban injection and warfarin are co-administered.
-In general, with doses of argatroban injection up to 2 mcg/kg/min, argatroban injection can be discontinued when the INR is > 4 on combined therapy.
+Measure INR daily while argatroban injection and warfarin are coadministered.
+In general, with doses of argatroban injection up to 2 mcg/kg/min, argatroban injection can be discontinued when the INR is greater than 4 on combined therapy.
 After argatroban injection is discontinued, repeat the INR measurement in 4 to 6 hours.
 If the repeat INR is below the desired therapeutic range, resume the infusion of argatroban injection and repeat the procedure daily until the desired therapeutic range on warfarin alone is reached.
 
-### Co-Administration of Warfarin and Argatroban Injection at Doses Greater than 2 mcg/kg/min
+### Coadministration of Warfarin and Argatroban Injection at Doses Greater than 2 mcg/kg/min
 
 For doses of argatroban greater than 2 mcg/kg/min, the relationship of INR between warfarin alone to the INR on warfarin plus argatroban is less predictable.
 In this case, in order to predict the INR on warfarin alone, temporarily reduce the dose of argatroban injection to a dose of 2 mcg/kg/min.

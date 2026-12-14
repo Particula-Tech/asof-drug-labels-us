@@ -57,7 +57,7 @@ Dosing was titrated as needed to achieve and maintain an aPTT of 1.5 to 3 times 
 Most patients required multiple dose adjustments to maintain anticoagulation parameters within the desired range.
 During the 30-day study period, thrombotic events occurred during argatroban administration to two patients: and following argatroban discontinuation in three other patients.
 Major bleeding occurred among two patients: one patient experienced an intracranial hemorrhage after 4 days of argatroban therapy in the setting of sepsis and thrombocytopenia and another patient experienced an intracranial hemorrhage after receiving argatroban for greater than 14 days.
-The study findings did not establish the safe and effective use of argatroban in pediatric patients and the dosing of 1 mcg/kg/in was not supported by the pharmacokinetic data described below.
+The study findings did not establish the safe and effective use of argatroban in pediatric patients and the dosing of 1 mcg/kg/min was not supported by the pharmacokinetic data described below.
 
 ### Pediatric Pharmacokinetics (PK) and Pharmacodynamics (PD)
 
@@ -65,7 +65,7 @@ PK parameters of argatroban were characterized in population PK/PD analysis mode
 Argatroban clearance in these seriously ill pediatric patients (0.16 L/hr/kg) was 50% lower compared to argatroban clearance in healthy adults (0.31 L/hr/kg).
 Four pediatric patients with elevated bilirubin (secondary to cardiac complications or hepatic impairment) had, on average, 80% lower clearance (0.03 L/hr/kg) when compared to pediatric patients with normal bilirubin levels.
 
-These PK/PD analysis models based on a goal of aPTT prolongation of 1.5 to 3 times the baseline value and avoidance of an aPTT > 100 seconds for seriously ill pediatric patients with HIT/HITTS who require an alternative to heparin suggested the following:
+These PK/PD analysis models based on a goal of aPTT prolongation of 1.5 to 3 times the baseline value and avoidance of an aPTT greater than 100 seconds for seriously ill pediatric patients with HIT/HITTS who require an alternative to heparin suggested the following:
 
 - •For patients with normal hepatic function, a starting infusion rate of 0.75 mcg/kg/min may have comparable aPTT responses as a starting dose of 2 mcg/kg/min in healthy adults.
   Additionally, based on an evaluation of aPTT every two hours, increasing the dosage by 0.1 to 0.25 mcg/kg/min could achieve additional aPTT responses.
@@ -85,4 +85,4 @@ The studies were not sized appropriately to detect differences in safety between
 ## 8.6 Hepatic Impairment
 
 Dose reduction and careful titration are required when administering argatroban to patients with hepatic impairment.
-Reversal of anticoagulant effect may be prolonged in this population [see Dosage and Administration (2.3), Warning and Precautions (5.2), Clinical Pharmacology (12.3)].
+Reversal of anticoagulant effect may be prolonged in this population [see Dosage and Administration (2.4), Warning and Precautions (5.2), Clinical Pharmacology (12.3)].

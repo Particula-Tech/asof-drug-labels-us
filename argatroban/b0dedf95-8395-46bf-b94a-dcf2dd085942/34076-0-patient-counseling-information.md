@@ -12,6 +12,4 @@ Manufactured for: Mylan Institutional LLC Morgantown, WV 26505 U.S.A.
 
 Manufactured by: Mylan Institutional Galway, Ireland
 
-50095562
-
-Revised: 8/2025 MI:ARGAIJ:R7
+Revised: 10/2026 MI:ARGAIJ:RX

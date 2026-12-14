@@ -22,16 +22,16 @@ Representative steady-state plasma argatroban concentrations and anticoagulant e
 
 ### Effect on International Normalized Ratio (INR)
 
-Because argatroban is a direct thrombin inhibitor, co-administration of argatroban and warfarin produces a combined effect on the laboratory measurement of the INR.
+Because argatroban is a direct thrombin inhibitor, coadministration of argatroban and warfarin produces a combined effect on the laboratory measurement of the INR.
 However, concurrent therapy, compared to warfarin monotherapy, exerts no additional effect on vitamin K–dependent factor Xa activity.
 
 The relationship between INR on co-therapy and warfarin alone is dependent on both the dose of argatroban and the thromboplastin reagent used.
 This relationship is influenced by the International Sensitivity Index (ISI) of the thromboplastin.
 Data for 2 commonly utilized thromboplastins with ISI values of 0.88 (Innovin, Dade) and 1.78 (Thromboplastin C Plus, Dade) are presented in Figure 2 for an argatroban dose of 2 mcg/kg/min.
 Thromboplastins with higher ISI values than shown result in higher INRs on combined therapy of warfarin and argatroban.
-These data are based on results obtained in normal individuals [see Drug Interactions (7.2), Dosage and Administration (2.5)].
+These data are based on results obtained in normal individuals [see Drug Interactions (7.2), Dosage and Administration (2.5), Warnings and Precautions (5.3)].
 
-Figure 2 demonstrates the relationship between INR for warfarin alone and INR for warfarin co-administered with argatroban at a dose of 2 mcg/kg/min.
+Figure 2 demonstrates the relationship between INR for warfarin alone and INR for warfarin coadministered with argatroban at a dose of 2 mcg/kg/min.
 To calculate INR for warfarin alone (INRW), based on INR for co-therapy of warfarin and argatroban (INRWA), when the argatroban dose is 2 mcg/kg/min, use the equation next to the appropriate curve.
 Example: At a dose of 2 mcg/kg/min and an INR performed with Thromboplastin A, the equation 0.19 + 0.57 (INRWA) = INRW would allow a prediction of the INR on warfarin alone (INRW).
 Thus, using an INRWA value of 4.0 obtained on combined therapy: INRW = 0.19 + 0.57 (4) = 2.47 as the value for INR on warfarin alone.
@@ -76,14 +76,14 @@ Average percent recovery of unchanged drug, relative to total dose, was 16% in u
 
 #### Hepatic Impairment
 
-The dosage of argatroban should be decreased in patients with hepatic impairment [see Dosage and Administration (2.3) and Warnings and Precautions (5.2)].
-Patients with hepatic impairment were not studied in percutaneous coronary intervention (PCI) trials.
-At a dose of 2.5 mcg/kg/min, hepatic impairment is associated with decreased clearance and increased elimination half-life of argatroban (to 1.9 mL/kg/min and 181 minutes, respectively, for patients with a Child-Pugh score > 6).
+The dosage of argatroban should be decreased in patients with hepatic impairment [see Dosage and Administration (2.4) and Warnings and Precautions (5.2)].
+Patients with hepatic impairment were not studied in percutaneous coronary interventions (PCI) trials.
+At a dose of 2.5 mcg/kg/min, hepatic impairment is associated with decreased clearance and increased elimination half-life of argatroban (to 1.9 mL/kg/min and 181 minutes, respectively, for patients with a Child-Pugh score greater than 6).
 
 #### Renal Impairment
 
 No dosage adjustment is necessary in patients with renal dysfunction.
-The effect of renal disease on the pharmacokinetics of argatroban was studied in 6 subjects with normal renal function (mean Clcr = 95 ± 16 mL/min) and in 18 subjects with mild (mean Clcr = 64 ± 10 mL/min), moderate (mean Clcr = 41 ± 5.8 mL/min), and severe (mean Clcr = 5 ± 7 mL/min) renal impairment.
+The effect of renal disease on the pharmacokinetics of argatroban was studied in 6 subjects with normal renal function (mean CLcr = 95 ± 16 mL/min) and in 18 subjects with mild (mean CLcr = 64 ± 10 mL/min), moderate (mean CLcr = 41 ± 5.8 mL/min), and severe (mean CLcr = 5 ± 7 mL/min) renal impairment.
 The pharmacokinetics and pharmacodynamics of argatroban at dosages up to 5 mcg/kg/min were not significantly affected by renal dysfunction.
 
 Use of argatroban was evaluated in a study of 12 patients with stable end-stage renal disease undergoing chronic intermittent hemodialysis.

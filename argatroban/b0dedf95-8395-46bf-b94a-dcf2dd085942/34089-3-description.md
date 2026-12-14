@@ -9,7 +9,7 @@ The molecular formula of argatroban is C23H36N6O5S•H2O.
 Its molecular weight is 526.65 g/mol.
 The structural formula is:
 
-Argatroban, USP is a white, odorless crystalline powder that is freely soluble in glacial acetic acid, slightly soluble in ethanol, and insoluble in acetone, ethyl acetate, and ether.
+Argatroban, USP is an off-white, odorless crystalline powder that is freely soluble in glacial acetic acid, slightly soluble in ethanol, and insoluble in acetone, ethyl acetate, and ether.
 
 Argatroban Injection, USP is a sterile clear, colorless to pale yellow, slightly viscous solution in a single-dose amber vial containing 250 mg/2.5 mL of argatroban.
 Each mL of sterile, non-pyrogenic solution contains 100 mg argatroban, 300 mg D-sorbitol, and 400 mg dehydrated alcohol in water for injection.

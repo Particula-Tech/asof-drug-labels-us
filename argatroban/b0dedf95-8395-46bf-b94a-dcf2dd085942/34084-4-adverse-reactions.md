@@ -14,7 +14,7 @@ The following safety information is based on all 568 patients treated with argat
 The safety profile of the patients from these studies is compared with that of 193 historical controls in which the adverse events were collected retrospectively.
 Adverse events are separated into hemorrhagic and non-hemorrhagic events.
 
-Major bleeding was defined as bleeding that was overt and associated with a hemoglobin decrease ≥ 2 g/dL, that led to a transfusion of ≥ 2 units, or that was intracranial, retroperitoneal, or into a major prosthetic joint.
+Major bleeding was defined as bleeding that was overt and associated with a hemoglobin decrease greater than or equal to 2 g/dL, that led to a transfusion of greater than or equal to 2 units, or that was intracranial, retroperitoneal, or into a major prosthetic joint.
 Minor bleeding was overt bleeding that did not meet the criteria for major bleeding.
 
 Table 4 gives an overview of the most frequently observed hemorrhagic events, presented separately by major and minor bleeding, sorted by decreasing occurrence among argatroban-treated patients with HIT (with or without thrombosis).
@@ -42,7 +42,7 @@ Table 4: Major and Minor Hemorrhagic Adverse Events in Patients with HITwith or 
 | DIC = disseminated intravascular coagulation. |  |  |
 | BKA = below-the-knee amputation. |  |  |
 
-Table 5 gives an overview of the most frequently observed non-hemorrhagic events sorted by decreasing frequency of occurrence (≥ 2%) among argatroban-treated HIT/HITTS patients.
+Table 5 gives an overview of the most frequently observed non-hemorrhagic events sorted by decreasing frequency of occurrence (greater than or equal to 2%) among argatroban-treated HIT/HITTS patients.
 
 Table 5: Non-hemorrhagic Adverse Events in PatientsPatients may have experienced more than 1 adverse event. with HITwith or without thrombosis
 
@@ -72,7 +72,8 @@ Table 5: Non-hemorrhagic Adverse Events in PatientsPatients may have experienced
 The following safety information is based on 91 patients initially treated with argatroban and 21 patients subsequently re-exposed to argatroban for a total of 112 PCIs with argatroban anticoagulation.
 Adverse events are separated into hemorrhagic (Table 6) and non-hemorrhagic (Table 7) events.
 
-Major bleeding was defined as bleeding that was overt and associated with a hemoglobin decrease ≥ 5 g/dL, that led to a transfusion of ≥ 2 units, or that was intracranial, retroperitoneal, or into a major prosthetic joint.
+Major bleeding was defined as bleeding that was overt and associated with a hemoglobin decrease greater than or equal to 5 g/dL, that led to a transfusion of greater than or equal to 2 units, or that was intracranial, retroperitoneal, or into a major prosthetic joint.
+
 The rate of major bleeding events in patients treated with argatroban in the PCI trials was 1.8%.
 
 Table 6: Major and Minor Hemorrhagic Adverse Events in Patients with HIT Undergoing PCI
@@ -95,7 +96,7 @@ Table 6: Major and Minor Hemorrhagic Adverse Events in Patients with HIT Undergo
 | Other | 0.9 |
 | CABG = coronary artery bypass graft. |  |
 
-Table 7 gives an overview of the most frequently observed non-hemorrhagic events (> 2%), sorted by decreasing frequency of occurrence among argatroban-treated PCI patients.
+Table 7 gives an overview of the most frequently observed non-hemorrhagic events (greater than 2%), sorted by decreasing frequency of occurrence among argatroban-treated PCI patients.
 
 Table 7: Non-hemorrhagic Adverse EventsPatients may have experienced more than 1 adverse event. in Patients with HIT Undergoing PCI
 
@@ -160,3 +161,10 @@ Allergic reactions or suspected allergic reactions in populations other than pat
 Limited data are available on the potential formation of drug-related antibodies.
 Plasma from 12 healthy volunteers treated with argatroban over 6 days showed no evidence of neutralizing antibodies.
 No loss of anticoagulant activity was noted with repeated administration of argatroban to more than 40 patients.
+
+## 6.2 Postmarketing Experience
+
+The following adverse reactions have been identified during post approval use of argatroban.
+Because these reactions are reported voluntarily from a population of uncertain size, it is not always possible to reliably estimate their frequency or establish a causal relationship to drug exposure.
+
+- •Anaphylaxis

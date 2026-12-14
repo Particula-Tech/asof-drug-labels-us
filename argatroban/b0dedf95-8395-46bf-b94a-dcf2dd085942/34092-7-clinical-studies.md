@@ -10,7 +10,7 @@ HIT/HITTS was defined by a fall in platelet count to less than 100,000/μL or a 
 Patients with HITTS also had an arterial or venous thrombosis documented by appropriate imaging techniques or supported by clinical evidence such as acute myocardial infarction, stroke, pulmonary embolism, or other clinical indications of vascular occlusion.
 Patients who had documented histories of positive heparin-dependent antibody tests without current thrombocytopenia or heparin challenge (e.g., patients with latent disease) were also included if they required anticoagulation.
 
-These studies did not include patients with documented unexplained aPTT > 200% of control at baseline, documented coagulation disorder or bleeding diathesis unrelated to HIT, a lumbar puncture within the past 7 days or a history of previous aneurysm, hemorrhagic stroke, or a thrombotic stroke within the past 6 months unrelated to HIT.
+These studies did not include patients with documented unexplained aPTT greater than 200% of control at baseline, documented coagulation disorder or bleeding diathesis unrelated to HIT, a lumbar puncture within the past 7 days or a history of previous aneurysm, hemorrhagic stroke, or a thrombotic stroke within the past 6 months unrelated to HIT.
 
 The initial dose of argatroban was 2 mcg/kg/min.
 Two hours after the start of the argatroban infusion, an aPTT level was obtained and dose adjustments were made (up to a maximum of 10 mcg/kg/min) to achieve a steady-state aPTT value that was 1.5 to 3.0 times the baseline value, not to exceed 100 seconds.
@@ -28,7 +28,7 @@ The test results for the remainder of the patients and controls were either nega
 There was a significant improvement in the composite outcome in patients with HIT and HITTS treated with argatroban versus those in the historical control group (see Table 9).
 The components of the composite endpoint are shown in Table 9.
 
-Table 9: Efficacy Results of Study 1: Composite EndpointDeath (all cause), amputation (all cause), or new thrombosis within 37-day study period and Individual Components, Ranked by SeverityReported as the most severe outcome among the components of composite endpoint (severity ranking: death > amputation > new thrombosis); patients may have had multiple outcomes.
+Table 9: Efficacy Results of Study 1: Composite EndpointDeath (all cause), amputation (all cause), or new thrombosis within 37-day study period and Individual Components, Ranked by SeverityReported as the most severe outcome among the components of composite endpoint (severity ranking: death greater than amputation greater than new thrombosis); patients may have had multiple outcomes.
 
 |  | HIT |  | HITTS |  | HIT/HITTS |  |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -59,9 +59,9 @@ No enhancement of aPTT response was observed in subjects receiving repeated admi
 ### Platelet Count Recovery
 
 In Study 1, 53% of patients with HIT and 58% of patients with HITTS, had a recovery of platelet count by Day 3.
-Platelet Count Recovery was defined as an increase in platelet count to > 100,000/μL or to at least 1.5-fold greater than the baseline count (platelet count at study initiation) by Day 3 of the study.
+Platelet Count Recovery was defined as an increase in platelet count to greater than 100,000/μL or to at least 1.5-fold greater than the baseline count (platelet count at study initiation) by Day 3 of the study.
 
-## 14.2 Percutaneous Coronary Intervention (PCI) Patients with or at Risk for HIT
+## 14.2 Percutaneous Coronary Interventions (PCI) Patients with or at Risk for HIT
 
 In 3 similarly designed trials, argatroban was administered to 91 patients with current or previous clinical diagnosis of HIT or heparin-dependent antibodies, who underwent a total of 112 percutaneous coronary interventions (PCIs) including percutaneous transluminal coronary angioplasty (PTCA), coronary stent placement, or atherectomy.
 Among the 91 patients undergoing their first PCI with argatroban, notable ongoing or recent medical history included myocardial infarction (n = 35), unstable angina (n = 23), and chronic angina (n = 34).

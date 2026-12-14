@@ -13,8 +13,8 @@ Concomitant use of argatroban with antiplatelet agents, thrombolytics, and other
 
 When administering argatroban to patients with hepatic impairment, start with a lower dose and carefully titrate until the desired level of anticoagulation is achieved.
 Achievement of steady-state aPTT levels may take longer and require more argatroban dose adjustments in patients with hepatic impairment compared to patients with normal hepatic function [see Use in Specific Populations (8.6)].
-Also, upon cessation of argatroban infusion in the hepatically impaired patient, full reversal of anticoagulant effects may require longer than 4 hours due to decreased clearance and increased elimination half-life of argatroban [see Dosage and Administration (2.3) and Clinical Pharmacology (12.3)].
-Avoid the use of high doses of argatroban in patients undergoing PCI who have clinically significant hepatic disease or AST/ALT levels ≥ 3 times the upper limit of normal.
+Also, upon cessation of argatroban infusion in the hepatically impaired patient, full reversal of anticoagulant effects may require longer than 4 hours due to decreased clearance and increased elimination half-life of argatroban [see Dosage and Administration (2.4) and Clinical Pharmacology (12.3)].
+Avoid the use of high doses of argatroban in patients undergoing PCI who have clinically significant hepatic disease or AST/ALT levels greater than or equal to 3 times the upper limit of normal.
 
 ## 5.3 Laboratory Tests
 
