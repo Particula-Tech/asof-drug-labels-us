@@ -5,13 +5,21 @@ Accidental Injury Precaution
 Advise patients not to touch their eyes for approximately 20 minutes after application.
 Their eyes will be insensitive due to the effect of the anesthetic, and care should be taken to avoid accidental injuries.
 
-Distributed by: Bausch & Lomb Americas Inc. Bridgewater, NJ 08807 USA
+Distributed by:
 
-Manufactured by: Siegfried-Irvine Irvine, CA 92618 USA
+Bausch & Lomb Americas Inc.
+
+Bridgewater, NJ 08807 USA
+
+Manufactured by:
+
+Siegfried-Irvine
+
+Irvine, CA 92618 USA
 
 Patented.
 See https://patents.bausch.comfor US patent information.
 
-© 2022 Bausch & Lomb Incorporated or its affiliates
+© 2026 Bausch & Lomb Incorporated or its affiliates
 
-9785500
+9785502

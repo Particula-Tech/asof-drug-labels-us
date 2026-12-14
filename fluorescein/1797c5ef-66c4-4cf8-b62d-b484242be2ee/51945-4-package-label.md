@@ -18,7 +18,7 @@ FOR TOPICAL OPHTHALMIC USE
 
 [Eye Image]
 
-Rx only5 mL
+Rx only 5 mL
 
 BAUSCH + LOMB
 
