@@ -99,25 +99,43 @@ Table 3: Recommended Dose of YESINTEK for Subcutaneous Injection in Pediatric Pa
 | 60 kg or more | 45 mg |
 | greater than 100 kg with co-existent moderate-to-severe plaque psoriasis | 90 mg |
 
-## 2.3 Recommended Dosage in Crohn's Disease and Ulcerative Colitis
+## 2.3 Recommended Adult Dosage in Crohn’s Disease
 
 Intravenous Induction Adult Dosage Regimen
 
-A single intravenous infusion dose of YESINTEK using the weight-based dosage regimen specified in Table 4 [see Instructions for dilution of YESINTEK 130 mg vial for intravenous infusion (2.5)].
+The recommended induction dosage is a single intravenous infusion using the weight-based dosage regimen specified in Table 4 [see Instructions for dilution of YESINTEK 130 mg vial for intravenous infusion (6)].
 
-Table 4: Initial Intravenous Dosage of YESINTEK
+Table 4: Initial Intravenous Dosage of YESINTEK in Adult Patients with Crohn’s Disease
 
-| Body Weight of Patient at the time of dosing | Dose | Number of 130 mg/26 mL (5 mg/mL) YESINTEK vials |
-| --- | --- | --- |
-| 55 kg or less | 260 mg | 2 |
-| more than 55 kg to 85 kg | 390 mg | 3 |
-| more than 85 kg | 520 mg | 4 |
+| Body Weight of Patient at the time of dosing | Dose |
+| --- | --- |
+| 55 kg or less | 260 mg |
+| greater than 55 kg to 85 kg | 390 mg |
+| greater than 85 kg | 520 mg |
 
 Subcutaneous Maintenance Adult Dosage Regimen
 
 The recommended maintenance dosage is a subcutaneous 90 mg dose administered 8 weeks after the initial intravenous dose, then every 8 weeks thereafter.
 
-## 2.4 General Considerations for Administration
+Recommended Dosage in Ulcerative Colitis
+
+Intravenous Induction Adult Dosage Regimen
+
+The recommended induction dosage is a single intravenous infusion using the weight-based dosage regimen specified in Table 5 [see Instructions for dilution of YESINTEK 130 mg vial for intravenous infusion (2.6)]
+
+Table 5: Initial Intravenous Dosage of YESINTEK in Adult Patients with Ulcerative Colitis
+
+| Body Weight of Patient at the Time of Dosing | Dose |
+| --- | --- |
+| 55 kg or less | 260 mg |
+| greater than 55 kg to 85 kg | 390 mg |
+| greater than 85 kg | 520 mg |
+
+Subcutaneous Maintenance Adult Dosage Regimen
+
+The recommended maintenance dosage is a subcutaneous 90 mg dose administered 8 weeks after the initial intravenous dose, then every 8 weeks thereafter.
+
+## 2.5 General Considerations for Administration
 
 - YESINTEK is intended for use under the guidance and supervision of a healthcare provider.
   YESINTEK should only be administered to patients who will be closely monitored and have regular follow-up visits with a healthcare provider.
@@ -130,11 +148,11 @@ The recommended maintenance dosage is a subcutaneous 90 mg dose administered 8 w
 - Prior to administration, visually inspect YESINTEK for particulate matter and discoloration.
   YESINTEK is a clear, colorless to pale yellow solution.
   Do not use YESINTEK if it is discolored or cloudy, or if other particulate matter is present.
-  YESINTEK does not contain preservatives; therefore, discard any unused product remaining in the vial and/or syringe.
+  YESINTEK does not contain preservatives; therefore, discard any unused product remaining in the vial, syringe and/or prefilled autoinjector.
 
-## 2.5 Preparation and Administration of YESINTEK 130 mg/26 mL (5 mg/mL) Vial for Intravenous Infusion (Crohn's Disease and Ulcerative Colitis)
+## 2.6 Preparation and Administration of YESINTEK 130 mg/26 mL (5 mg/mL) Vial for Intravenous Infusion (Crohn's Disease and Ulcerative Colitis)
 
-YESINTEK solution for intravenous infusion must be diluted, prepared and infused by a healthcare professional using aseptic technique.
+YESINTEK solution for intravenous infusion must be diluted, prepared, and infused by a healthcare professional using aseptic technique.
 
 1. Calculate the dose and the number of YESINTEK vials needed based on patient weight (Table 4).
    Each 26 mL vial of YESINTEK contains 130 mg of ustekinumab-kfce.

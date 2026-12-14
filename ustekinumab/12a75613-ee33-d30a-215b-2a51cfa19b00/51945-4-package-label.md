@@ -116,6 +116,116 @@ Mfg.
 Lic.
 No.: KTK/29/8253/2020
 
+# PRINCIPAL DISPLAY PANEL - 45 mg/ 0.5 mL Autoinjector Carton
+
+NDC 83257-038-51
+
+Yesintek® (ustekinumab-kfce) Injection
+
+45 mg/0.5 mL
+
+For subcutaneous use
+
+Single-dose prefilled Autoinjector
+
+Discard unused portion
+
+Contains one 45 mg/0.5 mL autoinjector
+
+Single-dose prefilled autoinjector.
+Discard unused portion.
+
+Dosage: See Prescribing Information.
+
+Rx only
+
+ATTENTION: Dispense the enclosed medication guide to each patient.
+
+Each 0.5 mL prefilled autoinjector delivers 45 mg ustekinumab-kfce, histidine (0.26 mg), L-histidine monohydrochloride monohydrate (0.35 mg), Polysorbate 80 (0.02 mg), and sucrose (38 mg).
+Hydrochloric acid and sodium hydroxide are used to adjust pH to 5.7- 6.3 during manufacturing.
+
+Storage: Refrigerate at 36° F to 46° F (2° C to 8° C) in the original carton to protect from light.
+Do not freeze.
+Do not shake.
+Keep out of reach of Children.
+
+Prefilled autoinjector can be stored at room temperature up to 86°F (30°C) for up to 30 days in the original carton to protect from light.
+Once stored at room temperature, do not place back in the refrigerator.
+
+Write the date removed from the refrigerator ______/______/_____.
+
+Discard if not used within 30 days at room temperature.
+
+Do not use Yesintek® injection after the expiration date on the carton or on the prefilled autoinjector.
+No preservative.
+
+Manufactured by:
+
+Biocon Biologics Inc.
+
+685 Route 202/206, Suite 204,
+
+Bridgewater, NJ 08807, U.S.A.
+
+U.S. License No. 2324
+
+Product of India
+
+# PRINCIPAL DISPLAY PANEL - 90 mg/mL Autoinjector Carton
+
+NDC 83257-039-51
+
+Yesintek® (ustekinumab-kfce) Injection
+
+90 mg/mL
+
+For subcutaneous use
+
+Single-dose prefilled Autoinjector
+
+Discard unused portion
+
+Contains one 90 mg/mL autoinjector
+
+Single-dose prefilled autoinjector.
+Discard unused portion.
+
+Dosage: See Prescribing Information.
+
+Rx only
+
+ATTENTION: Dispense the enclosed medication guide to each patient.
+
+Each 1 mL prefilled autoinjector delivers 90 mg ustekinumab-kfce, histidine (0.52 mg), L-histidine monohydrochloride monohydrate (0.7 mg), Polysorbate 80 (0.04 mg), and sucrose (76 mg).
+Hydrochloric acid and sodium hydroxide are used to adjust pH to 5.7- 6.3 during manufacturing.
+
+Storage: Refrigerate at 36° F to 46° F (2° C to 8° C) in the original carton to protect from light.
+Do not freeze.
+Do not shake.
+Keep out of reach of Children.
+
+Prefilled autoinjector can be stored at room temperature up to 86°F (30°C) for up to 30 days in the original carton to protect from light.
+Once stored at room temperature, do not place back in the refrigerator.
+
+Write the date removed from the refrigerator ______/______/_____.
+
+Discard if not used within 30 days at room temperature.
+
+Do not use Yesintek® injection after the expiration date on the carton or on the prefilled autoinjector.
+No preservative.
+
+Manufactured by:
+
+Biocon Biologics Inc.
+
+685 Route 202/206, Suite 204,
+
+Bridgewater, NJ 08807, U.S.A.
+
+U.S. License No. 2324
+
+Product of India
+
 # PRINCIPAL DISPLAY PANEL - 130 mg/26 mL Vial Carton
 
 NDC 83257-026-11
@@ -154,6 +264,8 @@ Biocon Biologics Inc.
 685 Route 202/206, Suite 204,
 
 Bridgewater, NJ 08807, U.S.A.
+
+MA 02142 U.S.A.
 
 U.S. License No. 2324
 

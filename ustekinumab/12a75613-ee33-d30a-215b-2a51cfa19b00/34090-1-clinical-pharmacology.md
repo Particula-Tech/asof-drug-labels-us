@@ -51,7 +51,7 @@ These results indicate the pharmacokinetics of ustekinumab were similar between 
 Metabolism
 
 The metabolic pathway of ustekinumab products has not been characterized.
-As a human IgG1κ monoclonal antibody, ustekinumab product are expected to be degraded into small peptides and amino acids via catabolic pathways in the same manner as endogenous IgG.
+As a human IgG1κ monoclonal antibody, ustekinumab products are expected to be degraded into small peptides and amino acids via catabolic pathways in the same manner as endogenous IgG.
 
 Specific Populations
 

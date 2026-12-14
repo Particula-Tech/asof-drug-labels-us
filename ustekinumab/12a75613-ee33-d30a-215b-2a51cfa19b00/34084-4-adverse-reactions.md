@@ -16,9 +16,9 @@ Adult Subjects with Plaque Psoriasis
 
 The safety data reflect exposure to ustekinumab in 3117 adult subjects with plaque psoriasis, including 2414 exposed for at least 6 months, 1855 exposed for at least one year, 1653 exposed for at least two years, 1569 exposed for at least three years, 1482 exposed for at least four years and 838 exposed for at least five years.
 
-Table 5 summarizes the adverse reactions that occurred at a rate of at least 1% with higher rates in the ustekinumab groups during the placebo-controlled period of Ps STUDY 1 and Ps STUDY 2 [see Clinical Studies (14)].
+Table 6 summarizes the adverse reactions that occurred at a rate of at least 1% with higher rates in the ustekinumab groups during the placebo-controlled period of Ps STUDY 1 and Ps STUDY 2 [see Clinical Studies (14)].
 
-Table 5: Adverse Reactions, Reported by ≥1% of Subjects with Plaque Psoriasis and at Higher Rates in the ustekinumab groups through Week 12 in Ps STUDY 1 and Ps STUDY 2
+Table 6: Adverse Reactions, Reported by ≥1% of Subjects with Plaque Psoriasis and at Higher Rates in the ustekinumab groups through Week 12 in Ps STUDY 1 and Ps STUDY 2
 
 |  | Placebo | 45 mg | 90 mg |
 | --- | --- | --- | --- |
@@ -53,7 +53,7 @@ Malignancies
 In the controlled and non-controlled portions of clinical trials in subjects with plaque psoriasis (median follow-up of 3.2 years, representing 8998 patient-years of exposure), 1.7% of ustekinumab-treated subjects reported malignancies excluding non-melanoma skin cancers (0.60 per hundred patient-years of follow-up).
 Non-melanoma skin cancer was reported in 1.5% of ustekinumab-treated subjects (0.52 per hundred patient-years of follow-up) [see Warnings and Precautions (5.4)].
 The most frequently observed malignancies other than non-melanoma skin cancer during the clinical trials were: prostate, melanoma, colorectal and breast.
-Malignancies other than non-melanoma skin cancer in ustekinumab-treated subjects during the controlled and uncontrolled portions of trials were similar in type and number to what would be expected in the general U.S. population according to the SEER database (adjusted for age, gender and race).1
+Malignancies other than non-melanoma skin cancer in ustekinumab-treated subjects during the controlled and uncontrolled portions of trials were similar in type and number to what would be expected in the general U.S. population according to the 1969-2004 SEER database (adjusted for age, gender and race).1
 
 Pediatric Subjects with Plaque Psoriasis
 
@@ -68,7 +68,7 @@ The safety of ustekinumab was assessed in 927 subjects in two randomized, double
 The overall safety profile of ustekinumab in subjects with PsA was consistent with the safety profile seen in clinical trials in adult subjects with plaque psoriasis.
 A higher incidence of arthralgia, nausea, and dental infections was observed in ustekinumab-treated subjects when compared with placebo-treated subjects (3% vs. 1% for arthralgia and 3% vs. 1% for nausea; 1% vs. 0.6% for dental infections) in the placebo-controlled portions of the PsA clinical trials.
 
-Crohn’s Disease
+Adult Subjects with Crohn’s Disease
 
 The safety of ustekinumab was assessed in 1407 subjects with moderately to severely active Crohn’s disease (Crohn’s Disease Activity Index [CDAI] greater than or equal to 220 and less than or equal to 450) in three randomized, double-blind, placebo-controlled, parallel-group, multicenter trials.
 These 1407 subjects included 40 subjects who received a prior investigational intravenous ustekinumab formulation but were not included in the efficacy analyses.
@@ -77,9 +77,9 @@ Subjects who were responders in either trial CD-1 or CD-2 were randomized to rec
 Subjects in these 3 trials may have received other concomitant therapies including aminosalicylates, immunomodulatory agents [azathioprine (AZA), 6-mercaptopurine (6-MP), methotrexate (MTX)], oral corticosteroids (prednisone or budesonide), and/or antibiotics for their Crohn’s disease [see Clinical Studies (14.4)].
 
 The overall safety profile of ustekinumab was consistent with the safety profile seen in the clinical trials in adult subjects with plaque psoriasis and psoriatic arthritis.
-Common adverse reactions in trials CD-1 and CD-2 and in trial CD-3 are listed in Tables 6 and 7, respectively.
+Common adverse reactions in trials CD-1 and CD-2 and in trial CD-3 are listed in Tables 7 and 8, respectively.
 
-Table 6: Common Adverse Reactions Through Week 8 in Trials CD-1 and CD-2 occurring in ≥3% of Ustekinumab - Treated Subjects and Higher Than Subjects Receiving Placebo
+Table 7: Common Adverse Reactions Through Week 8 in Trials CD-1 and CD-2 occurring in ≥3% of Ustekinumab - Treated Subjects and Higher Than Subjects Receiving Placebo
 
 | N=466 | N=470 |  |
 | --- | --- | --- |
@@ -88,7 +88,7 @@ Table 6: Common Adverse Reactions Through Week 8 in Trials CD-1 and CD-2 occurri
 
 Other less common adverse reactions reported in subjects in trials CD-1 and CD-2 included asthenia (1% vs 0.4%), acne (1% vs 0.4%), and pruritus (2% vs 0.4%).
 
-Table 7: Common Adverse Reactions Through Week 44 in Trial CD-3 occurring in ≥3% of Ustekinumab -Treated Subjects and Higher Than Subjects Receiving Placebo
+Table 8: Common Adverse Reactions Through Week 44 in Trial CD-3 occurring in ≥3% of Ustekinumab -Treated Subjects and Higher Than Subjects Receiving Placebo
 
 |  | N=131 |  |
 | --- | --- | --- |

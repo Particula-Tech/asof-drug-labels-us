@@ -5,6 +5,7 @@ YESINTEK (ustekinumab-kfce) is a clear and colorless to pale yellow solution.
 Subcutaneous Injection
 
 - Injection: 45 mg/0.5 mL or 90 mg/mL solution in a single-dose prefilled syringe
+- Injection: 45 mg/0.5 mL or 90 mg/mL solution in a single-dose prefilled autoinjector
 - Injection: 45 mg/0.5 mL solution in a single-dose vial
 
 Intravenous Infusion

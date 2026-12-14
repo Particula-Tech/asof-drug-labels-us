@@ -72,14 +72,14 @@ Psoriatic Arthritis
 
 The safety and effectiveness of YESINTEK have been established for treatment of psoriatic arthritis in pediatric patients 6 years of age and older.
 
-Use of YESINTEK in these age groups is supported by evidence from adequate and well controlled trials of ustekinumab in adult subjects with psoriasis and PsA, pharmacokinetic data from adult subjects with psoriasis, adult subjects with PsA and pediatric subjects with psoriasis, and safety data of ustekinumab from two clinical trials in 44 pediatric subjects 6 to 11 years old with psoriasis and 110 pediatric subjects 12 years of age and older with psoriasis.
+Use of YESINTEK in these age groups is supported by evidence from adequate and well controlled trials of ustekinumab in adult subjects with psoriasis and PsA, pharmacokinetic data of ustekinumab from adult subjects with psoriasis, adult subjects with PsA and pediatric subjects with psoriasis, and safety data from two clinical trials in 44 pediatric subjects 6 to 11 years old with psoriasis and 110 pediatric subjects 12 years of age and older with psoriasis.
 The observed pre-dose (trough) concentrations are generally comparable between adult subjects with psoriasis, adult subjects with PsA and pediatric subjects with psoriasis, and the PK exposure is expected to be comparable between adult and pediatric subjects with PsA [see Adverse Reactions (6.1), Clinical Pharmacology (12.3), and Clinical Studies (14.1, 14.2, 14.3)].
 
 The safety and effectiveness of YESINTEK have not been established in pediatric patients less than 6 years old with psoriatic arthritis.
 
-Crohn’s Disease and Ulcerative Colitis
+Ulcerative Colitis
 
-The safety and effectiveness of YESINTEK have not been established in pediatric patients with Crohn’s disease or ulcerative colitis.
+The safety and effectiveness of YESINTEK have not been established in pediatric patients with ulcerative colitis.
 
 ## 8.5 Geriatric Use
 

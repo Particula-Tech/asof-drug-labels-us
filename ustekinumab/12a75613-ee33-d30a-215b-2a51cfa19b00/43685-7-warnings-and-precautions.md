@@ -9,7 +9,7 @@ Serious infections requiring hospitalization, or otherwise clinically significan
 
 - Plaque Psoriasis: diverticulitis, cellulitis, pneumonia, appendicitis, cholecystitis, sepsis, osteomyelitis, viral infections, gastroenteritis, and urinary tract infections.
 - Psoriatic arthritis: cholecystitis.
-- Crohn's disease: anal abscess, gastroenteritis, ophthalmic herpes zoster, pneumonia, and listeria meningitis.
+- Crohn's disease in adults: anal abscess, gastroenteritis, ophthalmic herpes zoster, pneumonia, and listeria meningitis.
 - Ulcerative colitis: gastroenteritis, ophthalmic herpes zoster, pneumonia, and listeriosis.
 
 Avoid initiating treatment with YESINTEK in patients with any clinically important active infection until the infection resolves or is adequately treated.
@@ -49,7 +49,8 @@ Closely follow patients greater than 60 years of age, those with a medical histo
 ## 5.5 Serious Hypersensitivity Reactions
 
 Serious hypersensitivity reactions, including anaphylaxis and angioedema, have been reported with ustekinumab products in clinical trials and postmarketing.
-Some serious hypersensivitiy reactions have occurred during the first intravenous dose of ustekinumab products [see Adverse Reactions (6.1, 6.3)].
+Some serious hypersensitivity reactions have occurred during the first intravenous dose of ustekinumab products [see Adverse Reactions (6.1, 6.3)].
+
 If a severe or clinically significant hypersensitivity reaction occurs, discontinue YESINTEK immediately and initiate appropriate medical treatment [see Contraindications (4)].
 
 ## 5.6 Posterior Reversible Encephalopathy Syndrome (PRES)

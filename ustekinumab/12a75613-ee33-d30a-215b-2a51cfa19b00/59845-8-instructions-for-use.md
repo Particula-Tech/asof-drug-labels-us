@@ -30,9 +30,7 @@ Important information You Need to Know Before Injecting YESINTEK:
 - Check the expiration date on the prefilled syringe and carton.
   If the expiration date has passed or if the prefilled syringe has been kept at room temperature up to 86°F (30°C) for longer than a maximum single period of 30 days or if the prefilled syringe has been stored above 86°F (30°C), do not use it.
   If the expiration date has passed or if the prefilled syringe has been stored above 86°F (30°C), or at room temperature for longer than 30 days, call the healthcare provider or pharmacist, or call Biocon Biologics at 1-833-986-1468 for help.
-
 - Make sure the syringe is not damaged.
-
 - Check the prefilled syringe for any particles or discoloration.
   The liquid in the prefilled syringe should look clear and colorless to pale yellow.
 - Do not use if it is frozen, discolored, cloudy or has large particles.
@@ -44,11 +42,11 @@ Important information You Need to Know Before Injecting YESINTEK:
 - To reduce the risk of accidental needle sticks, each prefilled syringe has a needle guard that is automatically activated to cover the needle after you have given the injection.
   Do not pull back on the plunger at any time.
   Do not attempt to remove the needle safety guard from the prefilled syringe.
+- The needle cap on the prefilled syringe is not made with dry natural rubber.
 
 Storing YESINTEK prefilled syringes
 
 - Store YESINTEK prefilled syringes in the refrigerator between 36ºF to 46ºF (2ºC to 8ºC).
-
 - Store YESINTEK prefilled syringes in the original carton to protect from light.
 - Do not freeze YESINTEK prefilled syringes.
 - If needed, YESINTEK prefilled syringe may be stored at room temperature up to 86°F (30°C) for a maximum single period of up to 30 days in the original carton to protect from light.
@@ -174,7 +172,240 @@ Product of India
 
 This Instructions for Use has been approved by the U.S. Food and Drug Administration.
 
-Revised: 03/2026
+Revised: 04/2026
+
+INSTRUCTIONS FOR USE
+
+YESINTEK® (Yes-in-tek)
+
+(ustekinumab-kfce)
+
+injection, for subcutaneous use
+
+single-dose prefilled autoinjector
+
+This Instructions for Use contains information on how to inject YESINTEK using a prefilled autoinjector.
+
+Read this Instructions for Use before you start using YESINTEK prefilled autoinjector.
+A healthcare provider should show you how to prepare and give an injection of YESINTEK prefilled autoinjector the right way.
+
+If you cannot give the injection:
+
+- ask a healthcare provider to help you, or
+- ask someone who has been trained by a healthcare provider to give the injections.
+
+Do not try to inject YESINTEK prefilled autoinjector until you have been shown how to inject YESINTEK prefilled autoinjector by a healthcare provider.
+
+Important information You Need to Know Before Injecting YESINTEK:
+
+- For subcutaneous use only (inject directly under the skin).
+- Before you start, check the carton to make sure that it is the right dose.
+  You will have either 45 mg or 90 mg as prescribed by the healthcare provider.
+  - If the dose is 45 mg, you will receive one 45 mg prefilled autoinjector.
+  - If the dose is 90 mg, you will receive either one 90 mg prefilled autoinjector or two 45 mg prefilled autoinjectors.
+    If you receive two 45 mg prefilled autoinjectors for a 90 mg dose, you will need to give two injections, one right after the other.
+- Check the expiration date on the prefilled autoinjector and carton.
+  If the expiration date has passed or if the prefilled autoinjector has been kept at room temperature up to 86°F (30°C) for longer than a maximum single period of 30 days or if the prefilled autoinjector has been stored above 86°F (30°C), do not use it.
+  If the expiration date has passed or if the prefilled autoinjector has been stored above 86°F (30°C), or at room temperature for longer than 30 days, call the healthcare provider or pharmacist, or call Biocon Biologics at 1-833-986-1468 for help.
+- Make sure the autoinjector is not damaged.
+- Check the prefilled autoinjector for any particles or discoloration.
+  The liquid in the prefilled autoinjector should look clear and colorless to pale yellow.
+- Do not use if it is frozen, discolored, cloudy or has large particles.
+  Get a new prefilled autoinjector.
+- Do not shake the prefilled autoinjector at any time.
+  Shaking the prefilled autoinjector may damage the YESINTEK medicine.
+  If the prefilled autoinjector has been shaken, do not use it.
+  Get a new prefilled autoinjector.
+- Do not reuse the prefilled autoinjector.
+  Always use a new prefilled autoinjector for each injection
+- The prefilled autoinjector is not made with natural rubber latex.
+
+Storing YESINTEK prefilled autoinjectors
+
+- Store YESINTEK prefilled autoinjectors in the refrigerator between 36ºF to 46ºF (2ºC to 8ºC).
+- Store YESINTEK prefilled autoinjectors in the original carton to protect from light.
+- Do not freeze YESINTEK prefilled autoinjectors.
+- If needed, YESINTEK prefilled autoinjector may be stored at room temperature up to 86°F (30°C) for a maximum single period of up to 30 days in the original carton to protect from light.
+- Record the date when the prefilled autoinjector is removed from the refrigerator on the carton in the space provided.
+- After a prefilled autoinjector has been stored at room temperature, do not return it to the refrigerator.
+- Throw away (discard) the prefilled autoinjector if it is not used within 30 days at room temperature storage.
+
+Keep YESINTEK and all medicines out of the reach of children.
+
+Parts of YESINTEK prefilled autoinjector
+
+Preparing YESINTEK prefilled autoinjector for Injection
+
+1.
+Take out 1 YESINTEK prefilled autoinjector
+
+- Remove the YESINTEK prefilled autoinjector from the carton and set it down on a clean, flat surface (See Figure B)
+
+Do not use the YESINTEK prefilled autoinjector if the carton looks damaged or if the tamper evident seal is broken.
+
+2.
+Check the YESINTEK prefilled autoinjector
+
+- Check the YESINTEK prefilled autoinjector for damage (see Figure C).
+
+Do not use the YESINTEK prefilled autoinjector if it is damaged.
+
+3.
+Check the expiration date
+
+- Check the expiration date printed on the YESINTEK prefilled autoinjector label (see Figure D).
+
+Do not use the YESINTEK prefilled autoinjector if it is expired.
+
+4.
+Allow the YESINTEK prefilled autoinjector to Warm to Room Temperature
+
+- If the YESINTEK prefilled autoinjector was stored in the refrigerator, let it sit for about 30 minutes to allow it to reach room temperature.
+  Injecting cold medicine can be painful (see Figure E).
+
+Do not warm any other way.
+For example, do not warm it in a microwave, or hot water, or near other heat sources.
+
+Do not remove the cap until you are ready to inject.
+
+5.
+Gather the supplies
+
+- Gather the following additional supplies not included in the carton:
+
+| 1 Alcohol Wipe (See Figure F) |  |
+| --- | --- |
+| 1 Sharps Disposal Container (See Figure G)See Step 15 for instructions on how to throw away (dispose of) the used YESINTEK prefilled autoinjector. |  |
+| 1 Gauze Pad or Cotton Ball (See Figure H) |  |
+| 1 Adhesive Bandage (See Figure I) |  |
+
+6.
+Check the medicine
+
+- After the YESINTEK prefilled autoinjector warms to room temperature, check the medicine in the viewing window (see Figure J). The medicine should look clear and colorless to pale yellow.
+  It is normal to see small air bubbles.
+
+Do not use if the medicine is cloudy, discolored, or has large particles.
+
+7.
+Choose the injection site
+
+- You can inject into (see Figure K):
+  - the front of the thigh (Recommended), or
+  - the stomach area (abdomen), at least two inches away from the belly button.
+  - buttocks
+- If your caregiver is giving you the injection, you may also use the outer area of the upper arms (see Figure K):
+
+Do not inject into skin that is tender, bruised, red, scaly or hard.
+
+Do not inject into areas with scars or stretch marks.
+
+Always rotate (change) injection sites between injections.
+Your injection site should be at least two inches away from your last injection site.
+
+8.
+Wash Hands
+
+- Wash your hands well with soap and water (see Figure L).
+
+9.
+Clean the Injection Site
+
+- Clean the chosen injection site with an alcohol wipe (see Figure M). Then let it air dry.
+
+Do not touch, fan or blow on the injection site after you have cleaned it.
+
+Injecting YESINTEK prefilled autoinjector
+
+10.
+Remove the YESINTEK prefilled autoinjector cap and throw it away
+
+- While holding the body of the YESINTEK prefilled autoinjector with one hand, use the other hand to pull the cap straight off (see Figure N).
+- Throw away (dispose of) the cap into the household trash.
+
+Do not put the cap back on, this may damage the hidden needle.
+
+Do not touch the yellow needle cover or put your fingers near the needle opening.
+
+Do not use the autoinjector if you drop it without the cap on.
+
+11.
+Position the YESINTEK prefilled autoinjector
+
+- Position the YESINTEK prefilled autoinjector at the cleaned injection site.
+
+Place the yellow needle cover of the autoinjector flat against the skin (90 degree angle).
+Make sure you can see the viewing window (see Figure O).
+
+12.
+Start the injection
+
+- To start the injection, press the YESINTEK prefilled autoinjector straight down against the skin (see Figure P).
+
+You will hear the “1st CLICK” as the injection starts.
+
+13.
+Hold down
+
+- Hold the YESINTEK prefilled autoinjector down against your skin and watch the viewing window.
+
+The window will turn completely yellow (see Figure Q), and you will hear a “2nd CLICK”.
+This may take up to 15 seconds.
+
+14.
+Wait 5 seconds
+
+- Continue holding the autoinjector down and wait for 5 seconds after the window turns yellow to make sure all the medicine has been injected (see Figure R).
+
+15.
+Remove the autoinjector from the skin
+
+- Lift the YESINTEK prefilled autoinjector straight up from the skin (see Figure S).
+- The yellow needle cover will extend to lock into place, covering the needle.
+
+After Injection
+
+16.
+Throw away (dispose of) the used YESINTEK prefilled autoinjector
+
+- Throw away the used YESINTEK AUTOINJECTOR in an FDA-cleared sharps disposal container (see Figure T).
+
+- If you do not have an FDA-cleared sharps disposal container, you may use a household container that is:
+  - made of heavy-duty plastic,
+  - can be closed with a tight-fitting, puncture-resistant lid, without sharps being able to come out,
+  - upright and stable during use,
+  - leak-resistant, and
+  - properly labeled to warn of hazardous waste inside the container.
+- When your sharps disposal container is almost full, you will need to follow your community guidelines for the right way to dispose of your sharps disposal container.
+  There may be state or local laws about how you should throw away used needles and syringes.
+  For more information about safe sharps disposal, and for specific information about sharps disposal in the state that you live in, go to the FDA's website at: http://www.fda.gov/safesharpsdisposal
+- Do not dispose of your used sharps disposal container in your household trash unless your community guidelines permit this.
+- Do not recycle your sharps disposal container.
+- If you have any questions, talk to your healthcare provider or pharmacist.
+
+17.
+Check the injection site
+
+- If there is bleeding at the injection site, you can press a cotton ball or gauze pad over the injection site (see Figure U).
+- If needed, you may cover the injection site with an adhesive bandage.
+
+Manufactured by:
+
+Biocon Biologics Inc.
+
+685 Route 202/206, Suite 204,
+
+Bridgewater, NJ 08807, U.S.A.
+
+U.S. License No. 2324
+
+Product of India
+
+© 2026 Biocon Biologics Inc.
+
+This Instructions for Use has been approved by the U.S. Food and Drug Administration.
+
+Approved: 08/2026
 
 INSTRUCTIONS FOR USE
 
@@ -256,7 +487,7 @@ Step 1: Preparing the injection
 Step 2: Preparing your injection site
 
 - Choose an injection site around the stomach area (abdomen), buttocks, and upper legs (thighs).
-- If a caregiver is giving the injection, the outer area of the upper arms may also be used.
+  If a caregiver is giving the injection, the outer area of the upper arms may also be used.
   (See Figure B)
 - Use a different injection site for each injection.
   Do not give an injection in an area of the skin that is tender, bruised, red or hard.
