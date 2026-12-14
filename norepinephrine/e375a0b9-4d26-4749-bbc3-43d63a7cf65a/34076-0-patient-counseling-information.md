@@ -6,8 +6,8 @@ Advise the patient, family, or caregiver to report signs of extravasation urgent
 
 Manufactured for Baxter Healthcare Corporation One Baxter Parkway Deerfield, IL 60015 USA Made in India
 
-Revised date: January 2022
+Revised date: September 2026
 
-07-19-00-4047
+07-19-00-0653
 
-PSLEA-020566-00
+1313000701-01
