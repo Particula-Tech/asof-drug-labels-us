@@ -21,5 +21,5 @@ Use caution when administering Gleevec with CYP2D6 substrates that have a narrow
 
 ## 7.5 Interactions With Methotrexate
 
-Gleevec may delay the clearance of methotrexate and result in sustained methotrexate concentrations when methotrexate is used at high doses (> 500 mg/m2).
+Gleevec may delay the clearance of methotrexate and result in sustained methotrexate concentrations when methotrexate is used at high doses (≥500 mg/m2).
 Refer to the prescribing information for methotrexate injection for recommendations on management of methotrexate concentrations.

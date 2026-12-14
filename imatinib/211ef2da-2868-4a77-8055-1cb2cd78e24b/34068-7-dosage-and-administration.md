@@ -57,7 +57,8 @@ Dose increase from 100 mg to 400 mg for these patients may be considered in the 
 
 ## 2.9 Adult Patients With DFSP
 
-The recommended dose of Gleevec is 800 mg/day for adult patients with DFSP.
+The recommended dose of Gleevec is 400 mg/day for adult patients with DFSP.
+Dose increase from 400 mg up to 800 mg/day (given as 400 mg twice daily) may be considered, as clinically indicated, in patients showing clear signs or symptoms of disease progression at a lower dose and in the absence of severe adverse drug reactions if assessments demonstrate an insufficient response to therapy.
 
 ## 2.10 Adult Patients With Metastatic and/or Unresectable GIST
 
@@ -68,7 +69,7 @@ A dose increase up to 800 mg daily (given as 400 mg twice daily) may be consider
 
 The recommended dose of Gleevec is 400 mg/day for the adjuvant treatment of adult patients following complete gross resection of GIST.
 In clinical trials, one year of Gleevec and three years of Gleevec were studied.
-In the patient population defined in Study 2, three years of Gleevec is recommended [see Clinical Studies (14.8)].
+In the patient population defined in Study 2, three years of Gleevec is recommended [see Clinical Studies (14.9)].
 The optimal treatment duration with Gleevec is not known.
 
 ## 2.12 Dose Modification Guidelines
@@ -104,8 +105,7 @@ Table 1: Dose Adjustments for Neutropenia and Thrombocytopenia
 | ASM associated with eosinophilia (starting dose 100 mg) | ANC less than 1 x 109/L and/or platelets less than 50 x 109/L | Stop Gleevec until ANC greater than or equal to 1.5 x 109/L and platelets greater than or equal to 75 x 109/L Resume treatment with Gleevec at previous dose (i.e., dose before severe adverse reaction) |
 | --- | --- | --- |
 | HES/CEL with FIP1L1-PDGFRα fusion kinase (starting dose 100 mg) | ANC less than 1 x 109/L and/or platelets less than 50 x 109/L | Stop Gleevec until ANC greater than or equal to 1.5 x 109/L and platelets greater than or equal to 75 x 109/L Resume treatment with Gleevec at previous dose (i.e., dose before severe adverse reaction) |
-| Chronic Phase CML (starting dose 400 mg) MDS/MPD, ASM and HES/CEL (starting dose 400 mg) GIST (starting dose 400 mg) | ANC less than 1 x 109/L and/or platelets less than 50 x 109/L | Stop Gleevec until ANC greater than or equal to 1.5 x 109/L and platelets greater than or equal to 75 x 109/L Resume treatment with Gleevec at the original starting dose of 400 mg If recurrence of ANC less than 1 x 109/L and/or platelets less than 50 x 109/L, repeat step 1 and resume Gleevec at a reduced dose of 300 mg |
+| Chronic Phase CML (starting dose 400 mg) MDS/MPD, ASM and HES/CEL (starting dose 400 mg) DFSP (starting dose 400 mg) GIST (starting dose 400 mg) | ANC less than 1 x 109/L and/or platelets less than 50 x 109/L | Stop Gleevec until ANC greater than or equal to 1.5 x 109/L and platelets greater than or equal to 75 x 109/L Resume treatment with Gleevec at the original starting dose of 400 mg If recurrence of ANC less than 1 x 109/L and/or platelets less than 50 x 109/L, repeat step 1 and resume Gleevec at a reduced dose of 300 mg |
 | Ph+ CML: Accelerated Phase and Blast Crisis (starting dose 600 mg) Ph+ ALL (starting dose 600 mg) | ANC less than 0.5 x 109/L and/or platelets less than 10 x 109/L | Check if cytopenia is related to leukemia (marrow aspirate or biopsy) If cytopenia is unrelated to leukemia, reduce dose of Gleevec to 400 mg If cytopenia persists 2 weeks, reduce further to 300 mg If cytopenia persists 4 weeks and is still unrelated to leukemia, stop Gleevec until ANC greater than or equal to 1 x 109/L and platelets greater than or equal to 20 x 109/L and then resume treatment at 300 mg |
-| DFSP (starting dose 800 mg) | ANC less than 1 x 109/L and/or platelets less than 50 x 109/L | Stop Gleevec until ANC greater than or equal to 1.5 x 109/L and platelets greater than or equal to 75 x 109/L Resume treatment with Gleevec at 600 mg In the event of recurrence of ANC less than 1 x 109/L and/or platelets less than 50 x 109/L, repeat step 1 and resume Gleevec at reduced dose of 400 mg |
 | Pediatric newly diagnosed chronic phase CML (starting dose 340 mg/m2) | ANC less than 1 x 109/L and/or platelets less than 50 x 109/L | Stop Gleevec until ANC greater than or equal to 1.5 x 109/L and platelets greater than or equal to 75 x 109/L Resume treatment with Gleevec at previous dose (i.e., dose before severe adverse reaction) In the event of recurrence of ANC less than 1 x 109/L and/or platelets less than 50 x 109/L, repeat step 1 and resume Gleevec at reduced dose of 260 mg/m2 |
 | Abbreviations: ANC, absolute neutrophil count; ASM, aggressive systemic mastocytosis; CEL, chronic eosinophilic leukemia; CML, chronic myeloid leukemia; DFSP, dermatofibrosarcoma protuberans; HES, hypereosinophilic syndrome; MDS/MPD, myelodysplastic/myeloproliferative diseases; PDGFR, platelet-derived growth factor receptor; Ph+ CML, Philadelphia chromosome positive chronic myeloid leukemia; Ph+ ALL, Philadelphia chromosome positive acute lymphoblastic leukemia. |  |  |

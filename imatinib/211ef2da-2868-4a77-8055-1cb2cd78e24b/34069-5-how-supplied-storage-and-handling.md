@@ -1,28 +1,17 @@
 # 16 HOW SUPPLIED/STORAGE AND HANDLING
 
-Gleevec film-coated tablets are supplied as 100 mg and 400 mg tablets for oral administration.
-Each 100 mg tablet contains 119.5 mg of imatinib mesylate equivalent to 100 mg of imatinib free base.
-Each 400 mg tablet contains 478 mg of imatinib mesylate equivalent to 400 mg of imatinib free base.
+How Supplied:
 
-- 100-mg tablets
+Gleevec is supplied as follows:
 
-Very dark yellow to brownish orange, film-coated tablets, round, biconvex with bevelled edges, debossed with “NVR” on one side, and “SA” with score on the other side.
+| Strength | Tablet Description | Packaging | NDC |
+| --- | --- | --- | --- |
+| 100 mg | Very dark yellow to brownish orange, film coated tablets, round, biconvex with bevelled edges, debossed with “NVR” on one side, and “SA” with a score on the other side | Bottle of 90 tablets | 0078-0401-34 |
+| 400 mg | Very dark yellow to brownish orange, film-coated tablets, ovaloid, biconvex with bevelled edges, debossed with “gleevec” on one side, and score on the other side | Carton containing one blister pack of 30 tablets | 0078-0649-30 |
+| Carton containing 3 blister packs of 10 tablets each | 0078-0649-13 |  |  |
+| 400 mg | Very dark yellow to brownish orange, film-coated tablets, ovaloid, biconvex with bevelled edges, debossed with “400” on one side, and score on the other side with “SL” on each side of the score | Carton containing 3 blister packs of 10 tablets each | 0078-1490-13 |
 
-Bottles of 90 tablets…………………………………NDC 0078-0401-34
-
-- 400-mg tablets
-
-Very dark yellow to brownish orange, film-coated tablets, ovaloid, biconvex with bevelled edges, debossed with “gleevec” on one side and score on the other side.
-
-Unit Dose (blister pack of 30) ………………………NDC 0078-0649-30
-
-Unit Dose (carton box including 3 blister packs of 10)…………NDC 0078-0649-13
-
-Very dark yellow to brownish orange, film-coated tablets, ovaloid, biconvex with bevelled edges, debossed with “400” on one side and score on the other side with “SL” on each side of the score.
-
-Unit Dose (carton box including 3 blister packs of 10)………....NDC 0078-1490-13
-
-Storage and Handling
+Storage and Handling:
 
 Store at 20°C to 25°C (68°F to 77°F); excursions permitted between 15°C and 30°C (59°F and 86°F) [see USP Controlled Room Temperature].
 Protect from moisture.

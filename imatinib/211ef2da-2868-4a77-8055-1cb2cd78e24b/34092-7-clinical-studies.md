@@ -334,15 +334,17 @@ Table 25: Response in DFSP
 |  | Number of patients (n = 18) | % |
 | --- | --- | --- |
 | Complete response | 7 | 39 |
-| Partial response* | 8 | 44 |
+| Partial response1 | 8 | 44 |
 | Total responders | 15 | 83 |
-| *5 patients made disease free by surgery. |  |  |
+| 15 patients made disease free by surgery. |  |  |
 
 Twelve of these 18 patients either achieved a complete response (7 patients) or were made disease free by surgery after a partial response (5 patients, including one child) for a total complete response rate of 67%.
 A further 3 patients achieved a partial response, for an overall response rate of 83%.
 Of the 8 patients with metastatic disease, five responded (62%), three of them completely (37%).
 For the 10 study patients with the PDGF B gene rearrangement, there were 4 complete and 6 partial responses.
 The median duration of response in the Phase 2 study was 6.2 months, with a maximum duration of 24.3 months, while in the published literature it ranged between 4 weeks and more than 20 months.
+
+Since the original approval, data derived from published literature using imatinib 400mg daily have shown consistent anti-tumor activity in DFSP.
 
 ## 14.9 Gastrointestinal Stromal Tumors
 
