@@ -19,8 +19,8 @@ Data are available through Month 24.
 Patients treated with ranibizumab in Study AMD-2 received a mean of 21 total treatments out of a possible 24 from Day 0 through Month 24.
 
 In both studies, the primary efficacy endpoint was the proportion of patients who maintained vision, defined as losing fewer than 15 letters of visual acuity at 12 months compared with baseline.
-Almost all ranibizumab--treated patients (approximately 95%) maintained their visual acuity.
-Among ranibizumab--treated patients, 31% to 37% experienced a clinically significant improvement in vision, defined as gaining 15 or more letters at 12 months.
+Almost all ranibizumab-treated patients (approximately 95%) maintained their visual acuity.
+Among ranibizumab-treated patients, 31% to 37% experienced a clinically significant improvement in vision, defined as gaining 15 or more letters at 12 months.
 The size of the lesion did not significantly affect the results.
 Detailed results are shown in Table 3, Table 4, and Figure 1 below.
 
@@ -124,7 +124,97 @@ Table 5 Visual Acuity Outcomes at Month 6 in Study RVO-1 and Study RVO-2
 |  |  | Sham (n=132) |  | Sham (n=130) |  |
 |  | p < 0.01 for all time points |  |  |  |  |
 
-## 14.3 Myopic Choroidal Neovascularization (mCNV)
+## 14.3 Diabetic Macular Edema (DME)
+
+Efficacy and safety data of ranibizumab are derived from studies D-1 and D-2 (See Section 14.4 Diabetic Retinopathy below).
+All enrolled patients had DR and DME at baseline.
+The safety and efficacy of ranibizumab were assessed in two randomized, double-masked, 3-year studies.
+The studies were sham-controlled through Month 24.
+Patient age ranged from 21 to 91 years, with a mean age of 62 years.
+A total of 759 patients (ranibizumab 0.3 mg, 250 patients; ranibizumab 0.5 mg, 252 patients; sham, 257 patients) were enrolled, with 582 (77%) completing through Month 36.
+In Studies D-1 and D-2, patients received monthly ranibizumab 0.3 mg or 0.5 mg intravitreal injections or monthly sham injections during the 24-month controlled treatment period.
+From Months 25 through 36, patients who previously received sham were eligible to receive monthly ranibizumab 0.5 mg and patients originally randomized to monthly ranibizumab 0.3 mg or 0.5 mg continued to receive their assigned dose.
+All patients were eligible for macular focal/grid laser treatment beginning at Month 3 of the 24-month treatment period or panretinal photocoagulation (PRP) as needed.
+Through Month 24, macular focal/grid laser treatment was administered in 94 of 250 (38%) patients treated with ranibizumab 0.3 mg and 185 of 257 (72%) patients treated with sham; PRP was administered in 2 of 250 (1%) patients treated with ranibizumab 0.3 mg and 30 of 257 (12%) patients treated with sham.
+Compared to monthly ranibizumab 0.3 mg, no additional benefit was observed with monthly treatment with ranibizumab 0.5 mg.
+At Month 24, after monthly treatment with ranibizumab 0.3 mg, the following clinical results were observed:
+
+Table 6 Visual Acuity Outcomes at Month 24 in Study D-1 and D-2
+
+| Outcome Measure | StudyD-1: Sham, n=130; Ranibizumab 0.3 mg, n=125 D-2: Sham, n=127; Ranibizumab 0.3 mg, n=125 | Sham | Ranibizumab 0.3 mg | Estimated Difference (95% CI)Adjusted estimate based on stratified model; p ≤ 0.01 |
+| --- | --- | --- | --- | --- |
+| Gain of ≥15 letters in visual acuity (%) | D-1 | 12% | 34% | 21% (11%, 30%) |
+| D-2 | 18% | 45% | 24% (14%, 35%) |  |
+| Loss of <15 letters in visual acuity (%) | D-1 | 92% | 98% | 7% (2%, 13%) |
+| D-2 | 90% | 98% | 8% (2%, 14%) |  |
+| Mean change in visual acuity (letters) | D-1 | 2.3 | 10.9 | 8.5 (5.4, 11.5) |
+| D-2 | 2.6 | 12.5 | 9.6 (6.1, 13.0) |  |
+
+| Figure 6 |
+| --- |
+| Mean Change in Visual Acuity from Baseline to Month 36 in Study D-1 and Study D-2 p < 0.01 for all time points comparing ranibizumab 0.3 mg to sham through Month 24 |
+
+Visual acuity outcomes observed at Month 24 in patients treated with ranibizumab 0.3 mg were maintained with continued treatment through Month 36 in both DME studies.
+Patients in the sham arms who received ranibizumab 0.5 mg beginning at Month 25 achieved lesser VA gains compared to patients who began treatment with ranibizumab at the beginning of the studies.
+
+In Studies D-1 and D-2, patients received monthly injections of ranibizumab for 12 or 36 months, after which 500 patients opted to continue in the long-term follow-up study.
+Of 298 patients who had at least 12 months of follow-up from Month 36, 58 (19.5%) patients maintained vision with no further therapy.
+The remaining 202 patients were followed for less than 12 months.
+
+## 14.4 Diabetic Retinopathy (DR)
+
+Efficacy and safety data of ranibizumab are derived from Studies D-1 and D-2 [see Clinical Studies (14.3)] and D-3.
+All enrolled patients in Studies D-1 and D-2 had DR and DME at baseline.
+Study D-3 enrolled DR patients both with and without DME at baseline.
+
+Of the 759 patients enrolled in Studies D-1 and D-2, 746 patients had a baseline assessment of fundus photography.
+Patients had baseline Early Treatment Diabetic Retinopathy Study Diabetic Retinopathy Severity Scores (ETDRS-DRSS) ranging from 10 to 75.
+At baseline, 62% of patients had non-proliferative diabetic retinopathy (NPDR) (ETDRS-DRSS less than 60) and 31% had proliferative diabetic retinopathy (PDR) (ETDRS-DRSS greater than or equal to 60).
+The ETDRS-DRSS could not be graded in 5% of patients at baseline, and 2% of patients had absent or questionable DR at baseline.
+Approximately 20% of the overall population had prior PRP.
+
+After monthly treatment with ranibizumab 0.3 mg, the following clinical results were observed (Table 7; Figure 7):
+
+Table 7 ≥3-Step and ≥2-Step Improvement at Month 24 in Study D-1 and Study D-2
+
+| Outcome Measure | StudyD-1: Sham, n=124; Ranibizumab 0.3 mg, n=117 D-2: Sham, n=115; Ranibizumab 0.3 mg, n=117 | Sham | Ranibizumab 0.3 mg | Estimated Difference (95% CI)Adjusted estimate based on stratified model |
+| --- | --- | --- | --- | --- |
+| ≥3-step improvement from baseline in ETDRS-DRSSp < 0.05 for all time points comparing Ranibizumab 0.3 mg to sham from Month 12 through Month 24 | D-1 | 2% | 17% | 15% (7%, 22%) |
+| D-2 | 0% | 9% | 9% (4%, 14%) |  |
+| ≥2-step improvement from baseline in ETDRS-DRSSp < 0.05 for all time points comparing Ranibizumab 0.3 mg to sham from Month 3 through Month 24 | D-1 | 4% | 39% | 35% (26%, 44%) |
+| D-2 | 7% | 37% | 31% (21%, 40%) |  |
+
+At Month 24, DR improvement by ≥3-steps in ETDRS-DRSS from baseline in subgroups examined (e.g., age, gender, race, baseline visual acuity, baseline HbA1c, prior DME therapy at baseline, baseline DR severity (NPDR, PDR)) were generally consistent with the results in the overall population.
+
+The difference in the proportion of patients treated with ranibizumab 0.3 mg compared to sham who achieved DR improvement based on the ETDRS-DRSS was observed as early as Month 3 for ≥2-step improvement or at Month 12 for ≥3-step improvement.
+
+| Figure 7 |
+| --- |
+| Proportion of Patients with ≥ 3-Step and ≥ 2-Step Improvement from Baseline in ETDRS Diabetic Retinopathy Severity Level over Time in Study D-1 and Study D-2 |
+| ≥3-Step Improvement from Baseline Over Time ≥2-Step Improvement from Baseline Over Time |
+
+Study D-3 enrolled DR patients with and without DME; 88 (22%) eyes with baseline DME and 306 (78%) eyes without baseline DME and balanced across treatment groups.
+Study D-3 was a randomized, active-controlled study where patient age ranged from 20 to 83 with a mean age of 51 years.
+A total of 394 study eyes from 305 patients, including 89 who had both eyes randomized, were enrolled (ranibizumab, 191 study eyes; pan-retinal photocoagulation; 203 study eyes).
+All eyes in the ranibizumab group received a baseline 0.5 mg intravitreal injection followed by 3 monthly intravitreal injections, after which treatment was guided by pre-specified re-treatment criteria.
+Patients had baseline ETDRS-DRSS ranging from 20 to 85.
+At baseline, 11% of eyes had NPDR (ETDRS-DRSS less than 60), 50% had mild-to-moderate PDR (ETDRS-DRSS equal to 60, 61, or 65), and 37% had high-risk PDR (ETDRS-DRSS greater than or equal to 71).
+
+An analysis of data from Study D-3 demonstrated that at Year 2 in the ranibizumab group, 31.7% and 28.4% of eyes in the subgroups with baseline DME and without baseline DME, respectively, had ≥ 3-step improvement from baseline in ETDRS-DRSS.
+
+Table 8 Proportion of Eyes with ≥ 3-Step and ≥ 2-Step Improvement from Baseline in ETDRS-DRSS at Year 2 in Study D-3
+
+| Outcome Measure (in ETDRS-DRSS) | Eyes with Baseline DME n = 41 | Eyes without Baseline DME n = 148 |
+| --- | --- | --- |
+|  | Ranibizumab group |  |
+| ≥ 3-step improvement from baseline 95% CI for percentage | 13 (31.7%) (17.5%, 46.0%) | 42 (28.4%) (21.1%, 35.6%) |
+| ≥ 2-step improvement from baseline 95% CI for percentage | 24 (58.5%) (43.5%, 73.6%) | 56 (37.8%) (30.0%, 45.7%) |
+
+| Figure 8 |
+| --- |
+| Proportion of Eyes in the ranibizumab group with ≥ 3-Step and ≥ 2-Step Improvement from Baseline in ETDRS-DRSS at Year 1 and Year 2 in Study D-3 |
+
+## 14.5 Myopic Choroidal Neovascularization (mCNV)
 
 The efficacy and safety data of ranibizumab were assessed in a randomized, double-masked, active-controlled 3- month study in patients with mCNV.
 Patients age ranged from 18 to 87 years, with a mean age of 55 years.
@@ -135,10 +225,10 @@ The retreatment criteria in Group II were disease activity guided, based on BCVA
 
 Visual gains for the two ranibizumab 0.5 mg treatment arms were superior to the active control arm.
 The mean change in BCVA from baseline at Month 3 was: +12.1 letters for Group I, +12.5 letters for Group II and +1.4 letters for the PDT group.
-(Figure 6; Table 6).
+(Figure 9; Table 9).
 Efficacy was comparable between Group I and Group II.
 
-Table 6 Mean Change in Visual Acuity and Proportion of Patients who Gained ≥15 letters from Baseline at Month 3
+Table 9 Mean Change in Visual Acuity and Proportion of Patients who Gained ≥15 letters from Baseline at Month 3
 
 | Mean (SD) | Estimated Difference (95% CI)Adjusted estimates based on stratified models; p < 0.01 | Percent | Estimated Difference (95% CI) |  |
 | --- | --- | --- | --- | --- |
@@ -147,7 +237,7 @@ Table 6 Mean Change in Visual Acuity and Proportion of Patients who Gained ≥15
 | Group II | 12.5 (8.8) | 11.4 (8.3, 14.5) | 40.5 | 26.0 (13.1, 38.9) |
 | Control (PDT) | 1.4 (12.2) |  | 14.5 |  |
 
-| Figure 6 Mean Change in Visual Acuity from Baseline to Month 3 in mCNV Study |
+| Figure 9 Mean Change in Visual Acuity from Baseline to Month 3 in mCNV Study |
 | --- |
 
 The proportion of patients who gained ≥15 letters (ETDRS) by Month 3 was 37.1% and 40.5% for ranibizumab Groups I and II, respectively and 14.5% for the PDT group.

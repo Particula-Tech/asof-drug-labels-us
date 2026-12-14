@@ -4,6 +4,8 @@
 
 FOR OPHTHALMIC INTRAVITREAL INJECTION.
 
+Prefilled syringes: A 30-gauge × ½ inch sterile injection needle is needed but not included.
+
 Vials: A 5-micron sterile filter needle (18-gauge × 1-1/2 inch or 19-gauge × 1-1/2 inch), a 1-mL Luer lock syringe and a 30- gauge × ½ inch sterile injection needle are needed but not included.
 
 ## 2.2 Neovascular (Wet) Age-Related Macular Degeneration (AMD)
@@ -26,39 +28,76 @@ In Studies RVO-1 and RVO-2, patients received monthly injections of ranibizumab 
 In spite of being guided by optical coherence tomography and visual acuity re-treatment criteria, patients who were then not treated at Month 6 experienced on average, a loss of visual acuity at Month 7, whereas patients who were treated at Month 6 did not.
 Patients should be treated monthly [see Clinical Studies (14.2)].
 
-## 2.4 Myopic Choroidal Neovascularization (mCNV)
+## 2.4 Diabetic Macular Edema (DME) and Diabetic Retinopathy (DR)
+
+BYOOVIZ 0.3 mg (0.05 mL of 6 mg/mL solution) is recommended to be administered by intravitreal injection once a month (approximately 28 days).
+
+## 2.5 Myopic Choroidal Neovascularization (mCNV)
 
 BYOOVIZ 0.5 mg (0.05 mL of 10 mg/mL BYOOVIZ solution) is recommended to be initially administered by intravitreal injection once a month (approximately 28 days) for up to 3 months.
-Patients may be retreated if needed [see Clinical Studies (14.3)].
+Patients may be retreated if needed [see Clinical Studies (14.5)].
 
-## 2.5 Preparation for Administration
+## 2.6 Preparation for Administration
+
+Prefilled Syringe:
+
+The prefilled syringe is sterile and is for single-dose only.
+Do not use the product if the packaging is damaged or has been tampered with.
+
+To prepare BYOOVIZ for intravitreal administration, please adhere to these instructions for use.
+Read all the instructions carefully before using the prefilled syringe.
+
+The opening of the sealed tray and all subsequent steps should be done under aseptic conditions.
+
+For the intravitreal injection, a 30-gauge × ½ inch sterile injection needle should be used (not provided).
+
+Note: the dose must be set to 0.05 mL.
+
+| Device description |  |
+| --- | --- |
+| BYOOVIZ prefilled syringe is available in 2 dose strengths: |  |
+| BYOOVIZ 0.5 mg prefilled syringe with a WHITE finger grip. BYOOVIZ 0.3 mg prefilled syringe with a YELLOW finger grip. |  |
+| Check the labels on the BYOOVIZ carton, syringe tray and prefilled syringe to make sure you have the correct dose strength. |  |
+| Step 1: Prepare Make sure that your pack contains a sterile prefilled syringe in a sealed tray. Peel the lid off the syringe tray, and using aseptic technique, remove the syringe. |  |
+| Step 2: Inspect syringe |  |
+| BYOOVIZ should be clear to slightly opalescent and colorless to pale yellow. Do not use the prefilled syringe if: -the syringe cap is detached from the Luer lock.-particulates, cloudiness, or discoloration are visible.-the syringe is damaged.-the syringe cap is not fully closed.-the gray rubber is visible in the transparent part of the syringe cap when holding the syringe vertically at eye level (see Figure 2), indicating that the syringe has been tampered with. |  |
+| Step 3: Remove syringe cap |  |
+| Twist off (do not pull or snap off) the syringe cap (see Figure 3). |  |
+| Step 4: Attach needle |  |
+| Attach a 30 G × ½ inch sterile injection needle firmly onto the syringe by screwing it tightly onto the Luer lock (see Figure 4).Carefully remove the needle cap by pulling it straight off. Note: Do not wipe the needle at any time. |  |
+| Step 5: Dislodge air bubbles |  |
+| Hold the syringe upright with the needle pointing up.If there are any air bubbles, gently tap the syringe with your finger until the bubbles rise to the top (see Figure 5). |  |
+| Step 6: Expel air and adjust drug dose |  |
+| Hold the syringe at eye level.Look closely and locate the 0.05 mL dose mark on the barrel.Carefully push the plunger rod until the upper edge below the dome of the rubber stopper is aligned with the 0.05 mL dose mark (see Figure 6).You may feel resistance when the rubber stopper contacts the dose mark. The resistance indicates the correct dosing volume of BYOOVIZ has been reached. Note: The plunger rod is completely attached or partially attached to the rubber stopper. If partially attached, do not attempt to attach the plunger rod to the rubber stopper. Do not pull back on the plunger rod at any time to prevent air being drawn into the syringe. |  |
+| Step 7: Inject |  |
+| The injection procedure should be carried out under aseptic conditions.Insert the needle into the injection site.Inject slowly until rubber stopper reaches the bottom of the syringe to deliver the volume of 0.05 mL.After injection, do not recap the needle or detach it from the syringe. Dispose of the used syringe together with the needle in accordance with local requirements or in a sharps disposal container. |  |
 
 Vial:
 
-Using aseptic technique, all of the BYOOVIZ vial contents are withdrawn through a 5-micron (19- gauge × 1-1/2 inch), sterile filter needle attached to a 1 mL syringe (not included).
+Using aseptic technique, all of the BYOOVIZ vial contents are withdrawn through a 5-micron (18-gauge × 1-1/2 inch or 19-gauge × 1-1/2 inch), sterile filter needle attached to a 1 mL syringe (not included).
 The filter needle should be discarded after withdrawal of the vial contents and should not be used for intravitreal injection.
 The filter needle should be replaced with a sterile 30-gauge × ½ inch needle for the intravitreal injection.
 
 Use aseptic technique to carry out the following preparation steps:
 
-1. Prepare for intravitreal injection with the following medical devices for single use (not included):
+1. Prepare for intravitreal injection with the following medical devices for single-dose (not included):
    - a 5-micron sterile filter needle (18-gauge × 1-1/2 inch or 19-gauge × 1-1/2 inch)
    - a 1 mL sterile Luer lock syringe (with marking to measure 0.05 mL)
    - a sterile injection needle (30-gauge × 1/2-inch)
 2. Before withdrawal, disinfect the outer part of the rubber stopper of the vial.
 3. Place a 5-micron filter needle (18-gauge × 1-1/2 inch or 19-gauge × 1-1/2 inch) onto a 1 mL Luer lock syringe using aseptic technique.
 4. Push the filter needle into the center of the vial stopper until the needle touches the bottom edge of the vial.
-5. Withdraw all the liquid from the vial, keeping the vial in an upright position, slightly inclined to ease complete withdrawal.
-6. Ensure that the plunger rod is drawn sufficiently back when emptying the vial in order to completely empty the filter needle.
+5. Withdraw all the liquid from the vial, keeping the vial in an upright position, slightly inclined to ease complete withdrawal (see Figure 1).
+6. Ensure that the plunger rod is drawn sufficiently back when emptying the vial in order to completely empty the filter needle (see Figure 2).
 7. The filter needle should be discarded after withdrawal of the vial contents and must not be used for the intravitreal injection.
 8. Attach a 30-gauge × 1/2-inch sterile injection needle firmly onto the syringe by screwing it tightly onto the Luer lock.
    Carefully remove the needle cap by pulling it straight off.
-   Do not wipe the needle at any time.
+   Do not wipe the needle at any time (see Figure 3).
 9. Hold the syringe with the needle pointing up.
-   If there are any air bubbles, gently tap the syringe with your finger until the bubbles rise to the top.
-10. Hold the syringe at eye level, and carefully push the plunger rod until the plunger tip is aligned with the line that marks 0.05 mL on the syringe.
+   If there are any air bubbles, gently tap the syringe with your finger until the bubbles rise to the top (see Figure 4).
+10. Hold the syringe at eye level, and carefully push the plunger rod until the plunger tip is aligned with the line that marks 0.05 mL on the syringe (see Figure 5).
 
-## 2.6 Administration
+## 2.7 Administration
 
 The intravitreal injection procedure should be carried out under controlled aseptic conditions, which include the use of sterile gloves, a sterile drape, and a sterile eyelid speculum (or equivalent).
 
@@ -68,7 +107,7 @@ Prior to and 30 minutes following the intravitreal injection, patients should be
 Monitoring may also consist of a check for perfusion of the optic nerve head immediately after the injection [see Warnings and Precautions (5.2)].
 Patients should also be monitored for and instructed to report any symptoms suggestive of endophthalmitis without delay following the injection [see Warnings and Precautions (5.1)].
 
-Each vial should only be used for the treatment of a single eye.
-If the contralateral eye requires treatment, a new vial should be used and the sterile field, syringe, gloves, drapes, eyelid speculum, filter needle (vial only), and injection needles should be changed before BYOOVIZ is administered to the other eye.
+Each prefilled syringe or vial should only be used for the treatment of a single eye.
+If the contralateral eye requires treatment, a new prefilled syringe or vial should be used and the sterile field, syringe, gloves, drapes, eyelid speculum, filter needle (vial only), and injection needles should be changed before BYOOVIZ is administered to the other eye.
 
 No special dosage modification is required for any of the populations that have been studied (e.g., gender, elderly).

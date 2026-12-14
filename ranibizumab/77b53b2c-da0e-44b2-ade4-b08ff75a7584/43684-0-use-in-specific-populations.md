@@ -4,7 +4,7 @@
 
 Risk Summary
 
-There are no adequate and well-controlled studies of ranibizumab products administered in pregnant women.
+There are no adequate and well-controlled studies of ranibizumab products administration in pregnant women.
 
 Administration of ranibizumab to pregnant monkeys throughout the period of organogenesis resulted in a low incidence of skeletal abnormalities at intravitreal doses 13-times the predicted human exposure (based on maximal serum trough levels [Cmax]) after a single eye treatment at the recommended clinical dose.
 No skeletal abnormalities were observed at serum trough levels equivalent to the predicted human exposure after a single eye treatment at the recommended clinical dose [see Animal Data].

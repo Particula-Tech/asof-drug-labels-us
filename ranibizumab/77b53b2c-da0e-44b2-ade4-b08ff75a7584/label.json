@@ -5,9 +5,17 @@
   "inn": "ranibizumab",
   "labeler": "Harrow Eye, LLC",
   "package_ndcs": [
-    "82667-018-05"
+    "82667-018-00",
+    "82667-018-05",
+    "82667-018-50",
+    "82667-022-03"
   ],
   "products": [
+    {
+      "form": "INJECTION, SOLUTION",
+      "generic": "ranibizumab",
+      "name": "Byooviz"
+    },
     {
       "form": "INJECTION, SOLUTION",
       "generic": "ranibizumab-nuna",
