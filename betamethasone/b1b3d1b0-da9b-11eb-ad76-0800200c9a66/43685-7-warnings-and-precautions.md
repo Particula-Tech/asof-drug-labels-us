@@ -1,26 +1,26 @@
 # 5 WARNINGS AND PRECAUTIONS
 
-## 5.1 Effects on Endocrine System
+## 5.1 Endocrine System Adverse Reactions
 
-SERNIVO Spray can produce reversible hypothalamic-pituitary-adrenal (HPA) axis suppression with the potential for glucocorticosteroid insufficiency.
+Hypothalamic-Pituitary-Adrenal (HPA) Axis Suppression Topical corticosteroids, including SERNIVO Spray, can cause reversible hypothalamic-pituitary-adrenal (HPA) axis suppression with the potential for glucocorticosteroid insufficiency.
 This may occur during or after withdrawal of treatment.
-Factors that predispose to HPA axis suppression include the use of high-potency corticosteroids, large treatment surface areas, prolonged use, use of occlusive dressings, altered skin barrier, liver failure, and young age.
+Factors that predispose a patient to HPA axis suppression include the use of high-potency corticosteroids, large treatment surface areas, prolonged use, use of occlusive dressings, altered skin barrier, liver failure, and young age.
 
-Evaluation for HPA axis suppression may be done by using the adrenocorticotropic hormone (ACTH) stimulation test.
+Because of the potential for systemic absorption, consider evaluating patients who are at risk of HPA axis suppression periodically for evidence of HPA axis suppression by using the adrenocorticotropic hormone (ACTH) stimulation test.
 
-In a study including 48 evaluable subjects 18 years of age or older with moderate to severe plaque psoriasis, abnormal ACTH stimulation test results suggestive of adrenal suppression were identified in 5 out of 24 (20.8%) subjects after treatment with SERNIVO Spray twice daily for 15 days.
-No subject (0 out of 24) had abnormal ACTH stimulation test results after treatment with SERNIVO Spray twice daily for 29 days [see Clinical Pharmacology (12.2)].
-
-If HPA axis suppression is documented, gradually withdraw the drug, reduce the frequency of application, or substitute with a less potent corticosteroid.
-If signs and symptoms of steroid withdrawal occur, supplemental systemic corticosteroids may be required.
-
-Systemic effects of topical corticosteroids may also manifest as Cushing’s syndrome, hyperglycemia, and glucosuria.
-These events are rare and generally occur after prolonged exposure to larger than recommended doses, particularly with high-potency topical corticosteroids.
-
-Minimize the unwanted risks from endocrine effects by mitigating the risk factors favoring increased systemic bioavailability and by using the product as recommended [see Dosage and Administration (2)].
+If HPA axis suppression is documented, gradually withdraw SERNIVO Spray and consider use of a less potent corticosteroid.
+If signs and symptoms of glucocorticosteroid insufficiency occur, supplemental systemic corticosteroids may be required.
 
 Pediatric patients may be more susceptible to systemic toxicity due to their larger skin surface to body mass ratios.
-Use of SERNIVO Spray is not recommended in pediatric patients [see Use in Specific Populations (8.4)].
+SERNIVO Spray is not approved for use in pediatric patients [see Use in Specific Populations (8.4)].
+
+In a trial of adult subjects with moderate to severe plaque psoriasis, abnormal ACTH stimulation test results suggestive of HPA suppression were identified in 5 out of 24 (20.8%) subjects after treatment with SERNIVO Spray twice daily for 15 days.
+No subject (0 out of 24) had abnormal ACTH stimulation test results after treatment with SERNIVO Spray twice daily for 29 days [see Clinical Pharmacology (12.2)].
+
+Systemic effects of topical corticosteroids, including SERNIVO Spray, may also manifest as Cushing’s syndrome, hyperglycemia, and glucosuria.
+
+Additional Considerations Concomitant use of SERNIVO Spray with other corticosteroid-containing products may increase the total systemic corticosteroid exposure, and result in an increased risk for adverse reactions.
+Minimize the unwanted risks by using SERNIVO Spray as recommended [see Dosage and Administration (2.1)].
 
 ## 5.2 Ophthalmic Adverse Reactions
 
@@ -32,6 +32,7 @@ Advise patients to report any visual symptoms and consider referral to an ophtha
 
 ## 5.3 Allergic Contact Dermatitis
 
+Use of topical corticosteroids, including SERNIVO Spray, can cause allergic contact dermatitis.
 Allergic contact dermatitis with corticosteroids is usually diagnosed by observing failure to heal rather than noting a clinical exacerbation.
 Corroborate such an observation with appropriate diagnostic patch testing.
-If irritation develops, discontinue the topical corticosteroid and institute appropriate therapy.
+If allergic contact dermatitis develops, gradually withdraw SERNIVO Spray and institute appropriate therapy.

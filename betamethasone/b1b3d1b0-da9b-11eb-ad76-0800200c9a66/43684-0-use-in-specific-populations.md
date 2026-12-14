@@ -10,15 +10,11 @@ Advise pregnant women that SERNIVO Spray may increase the risk of having a low b
 In animal reproduction studies, increased malformations, including umbilical hernias, cephalocele, and cleft palate, were observed after intramuscular administration of betamethasone dipropionate to pregnant rabbits during the period of organogenesis (see Data).
 The available data do not allow the calculation of relevant comparisons between the systemic exposure of betamethasone dipropionate observed in animal studies to the systemic exposure that would be expected in humans after topical use of SERNIVO Spray.
 
-The estimated background risk of major birth defects and miscarriage for the indicated population is unknown.
+The background risk of major birth defects and miscarriage for the indicated population is unknown.
 All pregnancies have a background risk of birth defect, loss, or other adverse outcomes.
 In the U.S. general population, the estimated risk of major birth defects and miscarriage in clinically recognized pregnancies is 2 to 4% and 15 to 20%, respectively.
 
-Data
-
-Animal Data
-
-Administration of 0.05 mg/kg betamethasone dipropionate intramuscularly to pregnant rabbits during the period of organogenesis caused malformations.
+Data Animal Data: Administration of 0.05 mg/kg betamethasone dipropionate intramuscularly to pregnant rabbits during the period of organogenesis caused malformations.
 The abnormalities observed included umbilical hernias, cephalocele, and cleft palate.
 
 ## 8.2 Lactation
@@ -37,14 +33,14 @@ Advise breastfeeding women not to apply SERNIVO Spray directly to the nipple and
 
 ## 8.4 Pediatric Use
 
-Safety and effectiveness of SERNIVO Spray in patients younger than 18 years of age have not been studied, therefore use in pediatric patients is not recommended.
-Because of a higher ratio of skin surface area to body mass, pediatric patients are at greater risk of systemic toxicity, including HPA axis suppression and adrenal insufficiency, when treated with topical drugs.
-[see Warnings and Precautions (5.1)]
+The safety and effectiveness of SERNIVO Spray have not been established in pediatric patients.
 
-Rare systemic effects such as Cushing's syndrome, linear growth retardation, delayed weight gain, and intracranial hypertension have been reported in pediatric patients, especially those with prolonged exposure to large doses of high potency topical corticosteroids.
+Because of a higher ratio of skin surface area to body mass, pediatric patients are at greater risk than adults of systemic toxicity, including HPA axis suppression and adrenal insufficiency, when treated with topical corticosteroids [see Warnings and Precautions (5.1)].
+
+Systemic effects such as Cushing’s syndrome, linear growth retardation, delayed weight gain, and intracranial hypertension have been reported in pediatric patients, especially those with prolonged exposure to large doses of high potency topical corticosteroids.
 
 Local adverse reactions including skin atrophy have also been reported with use of topical corticosteroids in pediatric patients.
 
 ## 8.5 Geriatric Use
 
-Clinical studies of SERNIVO Spray did not include sufficient numbers of subjects who were 65 years of age or older to determine whether they respond differently from younger subjects.
+Clinical studies of SERNIVO Spray did not include sufficient numbers of subjects who were 65 years of age or older to determine whether they respond differently from younger adult subjects.
