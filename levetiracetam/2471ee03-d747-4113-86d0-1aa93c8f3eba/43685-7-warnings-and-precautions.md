@@ -61,9 +61,7 @@ Should suicidal thoughts and behavior emerge during treatment, the prescriber ne
 Levetiracetam may cause somnolence and fatigue.
 Patients should be monitored for these signs and symptoms and advised not to drive or operate machinery until they have gained sufficient experience on levetiracetam to gauge whether it adversely affects their ability to drive or operate machinery.
 
-Somnolence
-
-In controlled trials of adult patients with epilepsy experiencing partial-onset seizures, 15% of levetiracetam-treated patients reported somnolence, compared to 8% of placebo-treated patients.
+Somnolence In controlled trials of adult patients with epilepsy experiencing partial-onset seizures, 15% of levetiracetam-treated patients reported somnolence, compared to 8% of placebo-treated patients.
 There was no clear dose response up to 3000 mg/day.
 In a study where there was no titration, about 45% of patients receiving 4000 mg/day reported somnolence.
 The somnolence was considered serious in 0.3% of levetiracetam-treated patients, compared to 0% in the placebo group.
@@ -132,7 +130,7 @@ A total of 3.2% of levetiracetam-treated and 1.8% of placebo-treated patients ha
 Of the levetiracetam-treated patients with a low neutrophil count, all but one rose towards or to baseline with continued treatment.
 No patient was discontinued secondary to low neutrophil counts.
 Pediatric Patients 4 Years to < 16 Years Statistically significant decreases in WBC and neutrophil counts were seen in levetiracetam-treated patients as compared to placebo.
-The mean decreases from baseline in the levetiracetam-treated group were 0.4 × 109/L and -­0.3 × 109/L, respectively, whereas there were small increases in the placebo group.
+The mean decreases from baseline in the levetiracetam-treated group were -0.4 × 109/L and -­0.3 × 109/L, respectively, whereas there were small increases in the placebo group.
 Mean relative lymphocyte counts increased by 1.7% in levetiracetam-treated patients, compared to a decrease of 4% in placebo patients (statistically significant).
 In the controlled trial, more levetiracetam-treated patients had a possibly clinically significant abnormally low WBC value (3% of levetiracetam-treated patients versus 0% of placebo-treated patients), however, there was no apparent difference between treatment groups with respect to neutrophil count (5% of levetiracetam-treated patients versus 4.2% of placebo-treated patients).
 No patient was discontinued secondary to low WBC or neutrophil counts.

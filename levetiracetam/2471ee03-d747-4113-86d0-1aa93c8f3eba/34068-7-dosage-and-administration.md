@@ -101,7 +101,7 @@ Table 1: Dosing Adjustment Regimen for Adult Patients with Renal Impairment
 | Severe | < 30 | 250 to 500 | Every 12 hours |
 | ESRD patients using dialysis | ---- | 500 to 1,000* | Every 24 hours* |
 
-* Following dialysis, a 250 to 500 mg supplemental dose is recommended.
+*Following dialysis, a 250 to 500 mg supplemental dose is recommended.
 
 ## 2.6 Discontinuation of Levetiracetam Tablets
 
