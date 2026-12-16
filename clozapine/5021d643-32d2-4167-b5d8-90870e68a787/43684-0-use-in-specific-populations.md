@@ -2,12 +2,9 @@
 
 ## 8.1 Pregnancy
 
-Pregnancy Exposure Registry
+Risk Summary
 
-There is a pregnancy exposure registry that monitors pregnancy outcomes in women exposed to atypical antipsychotics, including clozapine, during pregnancy.
-Healthcare providers are encouraged to advise patients to register by calling the National Pregnancy Registry for Atypical Antipsychotics at1-866-961-2388 or visiting http://womensmentalhealth.org/clinical-and-research-programs/pregnancyregistry/.
-
-Risk Summary Neonates exposed to antipsychotic drugs, including clozapine, during the third trimester are at risk for extrapyramidal and/or withdrawal symptoms following delivery (see Clinical Considerations).
+Neonates exposed to antipsychotic drugs, including clozapine, during the third trimester are at risk for extrapyramidal and/or withdrawal symptoms following delivery (see Clinical Considerations).
 Available data from published epidemiologic studies over decades of use with clozapine during pregnancy have not established a drug-associated risk of major birth defects, miscarriage, or adverse maternal or fetal outcomes (see Data).
 There are risks to the mother associated with untreated schizophrenia and with exposure to antipsychotics, including clozapine, during pregnancy (see Clinical Considerations).
 In animal reproduction studies, no adverse developmental effects were observed when clozapine was administered orally to pregnant rats or rabbits during the period of organogenesis, or to pregnant rats during pregnancy and lactation, at doses up to approximately 0.4 and 0.9 times the maximum recommended human dose (MRHD) of 900 mg/day, for rats and rabbits respectively, based on mg/m2 body surface area (see Data).

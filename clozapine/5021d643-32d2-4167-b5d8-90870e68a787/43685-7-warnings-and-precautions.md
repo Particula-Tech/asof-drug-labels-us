@@ -15,7 +15,7 @@ ANC Monitoring and Dosage Modifications
 Prior to initiating clozapine treatment, obtain a baseline ANC.
 Clozapine initiation is not recommended in patients with a baseline ANC less than 1500/μL.
 Throughout clozapine treatment, regularly monitor ANC.
-Table 1 provides recommendations for dosage modifications (dosage interruption and treatment discontinuation), based on ANC levels, during clozapine treatment and frequency of ANC monitoring [see Dosage and Administration (2.3)].
+Table 1provides recommendations for dosage modifications (dosage interruption and treatment discontinuation), based on ANC levels, during clozapine treatment and frequency of ANC monitoring [see Dosage and Administration (2.3)].
 
 ANC Monitoring and Dosage Modification in Patients with Benign Ethnic Neutropenia
 

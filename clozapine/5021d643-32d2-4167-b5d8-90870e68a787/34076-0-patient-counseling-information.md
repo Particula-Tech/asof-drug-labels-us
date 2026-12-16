@@ -11,7 +11,7 @@ Instruct patients (and caregivers) [see Warnings and Precautions (5.1)]:
 
 - Instruct patients to immediately report to their health care provider any symptom or sign of during clozapine tablets treatment.
 
-- About the importance of having frequent ANC testing.
+-About the importance of having frequent ANC testing.
 
 - Orthostatic Hypotension, Bradycardia, and Syncope: Inform patients and caregivers about the risk of orthostatic hypotension and syncope, especially during the period of initial dose titration.
   Instruct them to strictly follow the clinician’s instructions for dosage and administration [see Dosage and Administration (2.2, 2.6)].
@@ -35,13 +35,12 @@ Instruct patients (and caregivers) [see Warnings and Precautions (5.1)]:
 - Missed Doses and Re-initiating Treatment: Inform patients and caregivers that if the patient misses taking clozapine tablets for 1 day or more, they should not restart their medication at the same dosage but should contact their physician for dosing instructions [see Dosage and Administration (2.6), Warnings and Precautions (5.1, 5.2)].
 - Pregnancy: Advise pregnant women to notify their healthcare provider if they become pregnant or intend to become pregnant during treatment with clozapine.
   Advise patients that clozapine tablets may cause extrapyramidal and/or withdrawal symptoms (agitation, hypertonia, hypotonia, tremor, somnolence, respiratory distress, and feeding disorder) in a neonate.
-  Advise patients that there is a pregnancy exposure registry that monitors pregnancy outcomes in women exposed to clozapine tablets during pregnancy [see Use in Specific Populations (8.1)].
 - Lactation: Advise breastfeeding women using clozapine to monitor infants for excess sedation and to seek medical care if they notice this sign.
   Inform breastfeeding women using clozapine that their healthcare provider will monitor infants for neutropenia [see Use in Specific Populations (8.2)].
-- Concomitant Medication: Advise patients to inform their healthcare provider if they are taking, or plan to take, any prescription or over-the-counter drugs; there is a potential for significant drug-drug interactions [see Dosage and Administration (2.7), Drug Interactions (7.1)].
+- Concomitant Medication:Advise patients to inform their healthcare provider if they are taking, or plan to take, any prescription or over-the-counter drugs; there is a potential for significant drug-drug interactions [see Dosage and Administration (2.7), Drug Interactions (7.1)].
 
 Distributed by: Aurobindo Pharma USA, Inc. 279 Princeton-Hightstown Road East Windsor, NJ 08520 Manufactured by: Aurobindo Pharma Limited Hyderabad-500 032, India
 
-Revised: 07/2025
+Revised: 10/2026
 
 *Zyprexa® (olanzapine) is a registered trademark of Eli Lilly and Company.

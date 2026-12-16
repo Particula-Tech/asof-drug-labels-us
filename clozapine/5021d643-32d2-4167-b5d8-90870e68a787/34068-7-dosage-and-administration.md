@@ -31,14 +31,14 @@ Clozapine Tablets Dosage Modifications Based on ANC Results and Frequency of ANC
 | Recommended Dosage Modification | Recommended Frequency of ANC Testing During Clozapine Tablets Treatment |
 | --- | --- |
 | ANC Within Normal Range (≥ 1500/μL) |  |
-| No dosage modification; continue treatment | Day 1 to Month 6: Weekly Month 7 to Month 12: Every 2 weeks Month 13 and thereafter: Every month |
-| If clozapine tablets treatment is reinitiated after a dosage interruption (e.g., patient had neutropenia which required dosage interruption and now has a normal ANC level) for: < 30 days, continue the previous ANC testing frequency ≥ 30 days, obtain ANC tests according to the frequency for patients who initiate treatment |  |
+| No dosage modification; continue treatment | Day 1 to Month 6: WeeklyMonth 7 to Month 12: Every 2 weeksMonth 13 and thereafter: Every month |
+| If clozapine tablets treatment is reinitiated after a dosage interruption (e.g., patient had neutropenia which required dosage interruption and now has a normal ANC level) for: < 30 days, continue the previous ANC testing frequency≥ 30 days, obtain ANC tests according to the frequency for patients who initiate treatment |  |
 | Mild Neutropenia (ANC between 1000 to 1499/μL)1 |  |
-| No dosage modification; continue treatment | Three times weekly Once ANC ≥ 1500/μL, recommend returning to the patient’s last Normal Range ANC testing frequency |
+| No dosage modification; continue treatment | Three times weeklyOnce ANC ≥ 1500/μL, recommend returning to the patient’s last Normal Range ANC testing frequency |
 | Moderate Neutropenia (ANC between 500 to 999/μL)1 |  |
-| Interrupt treatment and recommend hematology consultation Resume treatment once ANC ≥1000/μL | Daily Once ANC ≥ 1000/μL, three times weekly Once ANC ≥ 1500/μL, test weekly for 4 weeks. If ANC ≥ 1500/μL after monitoring weekly for 4 weeks, return to the patient’s last Normal Range ANC testing frequency |
+| Interrupt treatment and recommend hematology consultationResume treatment once ANC ≥1000/μL | DailyOnce ANC ≥ 1000/μL, three times weeklyOnce ANC ≥ 1500/μL, test weekly for 4 weeks. If ANC ≥ 1500/μL after monitoring weekly for 4 weeks, return to the patient’s last Normal Range ANC testing frequency |
 | Severe Neutropenia (ANC less than 500/μL)1 |  |
-| Discontinue treatment and recommend hematology consultation | Daily Once ANC ≥ 1000/μL, three times weekly Once ANC ≥ 1500/μL, if the benefits outweigh the risks of restarting treatment, resume treatment and obtain ANC tests according to the frequency for patients who initiate treatment |
+| Discontinue treatment and recommend hematology consultation | DailyOnce ANC ≥ 1000/μL, three times weeklyOnce ANC ≥ 1500/μL, if the benefits outweigh the risks of restarting treatment, resume treatment and obtain ANC tests according to the frequency for patients who initiate treatment |
 | 1 Confirm all initial reports of ANC less than 1500/μL with a repeat ANC measurement within 24 hours |  |
 
 ## 2.4 Dosage Modifications Based on ANC Results for Patients with Benign Ethnic Neutropenia
@@ -52,12 +52,12 @@ Clozapine Tablets Dosage Modifications Based on ANC Results and Frequency of ANC
 | Recommended Dosage Modification | Recommended Frequency of ANC Testing During Clozapine Tablets Treatment in Patients with BEN |
 | --- | --- |
 | ANC Within the Normal Range for Patients with BEN (≥ 1000/μL) |  |
-| No dosage modification; continue treatment | Day 1 to Month 6: Weekly Month 7 to Month 12: Every 2 weeks Month 13 and thereafter: Monthly |
-| If clozapine tablets treatment is reinitiated after a dosage interruption (e.g., patient had neutropenia which required dosage interruption and now their ANC (≥ 1000/μL and ≥ the patient’s ANC baseline prior to treatment) for: < 30 days, continue previous ANC testing frequency ≥ 30 days, obtain ANC tests according to the frequency for patients with BEN who initiate treatment |  |
+| No dosage modification; continue treatment | Day 1 to Month 6: WeeklyMonth 7 to Month 12: Every 2 weeksMonth 13 and thereafter: Monthly |
+| If clozapine tablets treatment is reinitiated after a dosage interruption (e.g., patient had neutropenia which required dosage interruption and now their ANC (≥ 1000/μL and ≥ the patient’s ANC baseline prior to treatment) for: < 30 days, continue previous ANC testing frequency≥ 30 days, obtain ANC tests according to the frequency for patients with BEN who initiate treatment |  |
 | Neutropenia in Patients with BEN (ANC level between 500 to 999/μL)2 |  |
-| Recommend hematology consultation No dosage modification; continue treatment | Three times weekly Once ANC ≥ 1000/μL and ≥ the patient’s ANC baseline, obtain ANC tests weekly for 4 weeks If ANC ≥1000/μL and ≥ the patient’s baseline after monitoring for 4 weeks, return to the patient’s last Normal ANC Range testing frequency for patients with BEN |
+| Recommend hematology consultationNo dosage modification; continue treatment | Three times weeklyOnce ANC ≥ 1000/μL and ≥ the patient’s ANC baseline, obtain ANC tests weekly for 4 weeksIf ANC ≥1000/μL and ≥ the patient’s baseline after monitoring for 4 weeks, return to the patient’s last Normal ANC Range testing frequency for patients with BEN |
 | Severe Neutropenia in Patients with BEN (ANC level less than 500/μL)2 |  |
-| Discontinue treatment and recommend hematology consultation | Daily Once ANC ≥ 500/μL, obtain ANC three times weekly Once ANC ≥ 1000/μL and ≥ the patient’s baseline, if the benefits outweigh the risks of restarting treatment, resume treatment and obtain ANC tests according to the frequency for patients with BEN who initiate treatment |
+| Discontinue treatment and recommend hematology consultation | DailyOnce ANC ≥ 500/μL, obtain ANC three times weeklyOnce ANC ≥ 1000/μL and ≥ the patient’s baseline, if the benefits outweigh the risks of restarting treatment, resume treatment and obtain ANC tests according to the frequency for patients with BEN who initiate treatment |
 | 1 Benign Ethnic Neutropenia (BEN) is also known as Duffy-null associated neutrophil count. 2 Confirm all initial reports of ANC less than 1500/μL with a repeat ANC measurement within 24 hours. |  |
 
 ## 2.5 Discontinuation of Clozapine Tablets Treatment
