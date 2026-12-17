@@ -11,7 +11,7 @@ ZIEXTENZO is provided in a carton containing one sterile 6 mg/0.6 mL prefilled s
 ZIEXTENZO prefilled syringe does not bear graduation marks and is intended only to deliver the entire contents of the syringe (6 mg/0.6 mL) for direct administration.
 
 Store refrigerated at 2°C to 8°C (36°F to 46°F) in the original carton to protect from light or physical damage.
-Discard syringes stored at temperatures between 20°C to 35°C (68°F to 95°F) for more than 120 hours.
+Discard syringes stored at temperatures between 20°C and 35°C (68°F and 95°F) for more than 120 hours.
 Avoid freezing; if frozen, thaw in the refrigerator before administration.
 Discard syringe if frozen more than once.
 

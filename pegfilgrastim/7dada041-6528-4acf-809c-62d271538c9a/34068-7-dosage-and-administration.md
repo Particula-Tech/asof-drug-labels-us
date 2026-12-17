@@ -23,7 +23,7 @@ Before using ZIEXTENZO:
 
 - •Remove the carton from the refrigerator and allow the ZIEXTENZO prefilled syringe to reach room temperature, 20°C to 25°C (68°F to 77°F) for a minimum of 15-30 minutes.
   Do not warm in any other way.
-  Discard any prefilled syringe left at temperatures between 20°C to 35°C (68°F to 95°F) for greater than 120 hours.
+  Discard any prefilled syringe left at temperatures between 20°C and 35°C (68°F and 95°F) for greater than 120 hours.
 - •ZIEXTENZO is a clear, colorless to slightly yellowish solution.
   Parenteral drug products should be inspected visually for particulate matter and discoloration prior to administration, whenever solution and container permit.
   Do not administer ZIEXTENZO if discoloration or particulates are observed.
