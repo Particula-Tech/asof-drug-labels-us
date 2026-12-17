@@ -47,5 +47,5 @@ Zagreb, Croatia
 
 Manufactured For: Teva Pharmaceuticals Parsippany, NJ 07054
 
-Iss.
-2/2026
+Rev.
+A 11/2026
