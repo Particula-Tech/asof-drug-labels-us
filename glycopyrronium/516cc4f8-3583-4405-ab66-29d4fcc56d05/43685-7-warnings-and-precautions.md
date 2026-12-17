@@ -1,103 +1,58 @@
-# WARNINGS
+# 5 WARNINGS AND PRECAUTIONS
 
-This drug should be used with great caution, if at all, in patients with glaucoma.
-Exposure to excessive amounts of benzyl alcohol has been associated with toxicity (hypotension, metabolic acidosis), particularly in neonates, and an increased incidence of kernicterus, particularly in small preterm infants.
-There have been rare reports of deaths, primarily in preterm infants, associated with exposure to excessive amounts of benzyl alcohol.
-The amount of benzyl alcohol from medications is usually considered negligible compared to that received in flush solutions containing benzyl alcohol.
-Administration of high dosages of medications containing this preservative must take into account the total amount of benzyl alcohol administered.
-The amount of benzyl alcohol at which toxicity may occur is not known.
-If the patient requires more than the recommended dosages or other medications containing this preservative, the practitioner must consider the daily metabolic load of benzyl alcohol from these combined sources (see PRECAUTIONS, Pediatric Use).
+## 5.1 Risk of Benzyl Alcohol Toxicity in Neonates
 
-Glycopyrrolate injection may produce drowsiness or blurred vision.
-The patient should be cautioned regarding activities requiring mental alertness such as operating a motor vehicle or other machinery or performing hazardous work while taking this drug.
+Serious adverse reactions, including fatal reactions, of new onset or worsening metabolic acidosis that progressed to neurotoxicity, and in some cases gasping syndrome, have been reported in low-birth-weight neonates (less than 2,500 grams) and preterm neonates (gestational age less than 34 weeks) who received benzyl alcohol (BA)-containing drugs intravenously.
+Gasping syndrome is a life-threatening condition in neonates caused by BA toxicity, and is primarily characterized by multiorgan dysfunction secondary to metabolic acidosis, which leads to gasping respirations and death.
+The minimum amount of BA at which these serious adverse reactions, including fatal reactions, may occur is not known.
 
-In addition, in the presence of fever, high environmental temperature and/or during physical exercise, heat prostration can occur with use of anticholinergic agents including glycopyrrolate (due to decreased sweating), particularly in children and the elderly.
+When prescribing Glycopyrrolate Injection in neonates, consider the combined daily amount of BA from all sources including Glycopyrrolate Injection (Glycopyrrolate Injection vial contains 9.0 mg of BA per mL), and other drugs with inactive ingredients with the same metabolic pathway as BA, which may increase BA exposure and lead to an increased risk of BA toxicity [see Use in Specific Populations (8.4)].
+
+Use a BA-free glycopyrrolate injection product in neonates through 44 weeks postmenstrual age when possible [see Dosage and Administration (2.1)].
+
+## 5.2 Precipitation of Acute Glaucoma
+
+Glycopyrrolate Injection may cause mydriasis and increase intraocular pressure in patients with glaucoma.
+Advise patients with glaucoma to promptly seek medical care in the event that they experience symptoms of acute angle closure glaucoma (pain and reddening of the eyes, accompanied by dilated pupils).
+
+## 5.3 Drowsiness or Blurred Vision
+
+Glycopyrrolate Injection may cause drowsiness or blurred vision.
+Warn patients not to participate in activities requiring mental alertness, such as operating a motor vehicle or other machinery or performing hazardous work, until these issues resolve.
+
+## 5.4 Heat Prostration
+
+In the presence of fever, high environmental temperature, and/or during physical exercise, heat prostration can occur with use of anticholinergic agents including Glycopyrrolate Injection (due to decreased sweating), particularly in children and the elderly.
+Advise patients to avoid exertion and high environmental temperature after receiving Glycopyrrolate Injection.
+
+## 5.5 Intestinal Obstruction
 
 Diarrhea may be an early symptom of incomplete intestinal obstruction, especially in patients with ileostomy or colostomy.
-In this instance treatment with glycopyrrolate injection would be inappropriate and possibly harmful.
+In this instance treatment with Glycopyrrolate Injection is inappropriate and possibly harmful.
+Glycopyrrolate is contraindicated in patients with these conditions.
 
-# PRECAUTIONS
+## 5.6 Tachycardia
 
-## General
+Investigate any tachycardia before giving Glycopyrrolate Injection because an increase in the heart rate may occur.
+Use with caution in patients with coronary artery disease, congestive heart failure, cardiac arrhythmias, hypertension, or hyperthyroidism.
 
-Investigate any tachycardia before giving glycopyrrolate injection since an increase in the heart rate may occur.
+## 5.7 Risk of Use in Patients with Renal Impairment
 
-Use with caution in patients with: coronary artery disease; congestive heart failure; cardiac arrhythmias; hypertension; hyperthyroidism.
+Renal elimination of glycopyrrolate may be significantly reduced in patients with renal failure.
+Dosage adjustments may be necessary in this population [see Clinical Pharmacology (12.3)].
 
-Use with caution in patients with renal disease since the renal elimination of glycopyrrolate may be severely impaired in patients with renal failure.
-Dosage adjustments may be necessary (see Pharmacokinetics, Renal Impairment).
+## 5.8 Autonomic Neuropathy, Hepatic Disease, Ulcerative Colitis, Prostatic Hypertrophy, or Hiatal Hernia
 
-Use glycopyrrolate with caution in the elderly and in all patients with autonomic neuropathy, hepatic disease, ulcerative colitis, prostic hypertrophy, or hiatal hernia, since anticholinergic drugs may aggravate these conditions.
+Use Glycopyrrolate Injection with caution in the elderly and in all patients with autonomic neuropathy, hepatic disease, ulcerative colitis, prostatic hypertrophy, or hiatal hernia, because anticholinergic drugs may aggravate these conditions.
+Consider dose reduction and closely monitor the elderly and patients with autonomic neuropathy, hepatic disease, ulcerative colitis, prostatic hypertrophy, or hiatal hernia.
 
-The use of anticholinergetic drugs in the treatment of gastric ulcer may produce a delay in gastric emptying due to antral statis.
+## 5.9 Delayed Gastric Emptying/Gastric Stasis
 
-## Information for the Patient
+The use of anticholinergic drugs, including Glycopyrrolate Injection, in the treatment of peptic ulcer may produce a delay in gastric emptying due to antral stasis.
+Monitor patients for symptoms such as vomiting, dyspepsia, early satiety, abdominal distention, and increased abdominal pain.
+Discontinue Glycopyrrolate Injection treatment if these symptoms develop or worsen on treatment.
 
-Because glycopyrrolate injection may produce drowsiness or blurred vision, the patient should be cautioned not to engage in activities requiring mental alertness and/or visual acuity such as operating a motor vehicle or other machinery, or performing hazardous work while taking this drug (see WARNINGS).
+## 5.10 Light Sensitivity
 
-The patient also should be cautioned about the use of this drug during exercise or hot weather since overheating may result in heat stroke.
-
-The patient may experience a possible sensitivity of the eyes to light.
-
-## Drug Interactions
-
-The concurrent use of glycopyrrolate injection with other anticholinergics or medications with anticholinergic activity, such as phenothiazines, antiparkinson drugs, or tricyclic antidepressants, may intensify the antimuscarinic effects and may result in an increase in anticholinergic side effects.
-
-Concomitant administration of glycopyrrolate injection and potassium chloride in a wax matrix may increase the severity of potassium chloride-induced gastrointestinal lesions as a result of a slower gastrointestinal transit time.
-
-## Carcinogenesis and Mutagenesis and Impairment of Fertility
-
-Long-term studies in animals have not been performed to evaluate carcinogenic potential.
-Studies to evaluate the mutagenic potential of glycopyrrolate have not been conducted.
-In reproduction studies in rats, dietary administration of glycopyrrolate resulted in diminished rates of conception in a dose-related manner.
-Other studies in dogs suggest that this may be due to diminished seminal secretion which is evident at high doses of glycopyrrolate.
-
-## Pregnancy
-
-### Teratogenic Effects
-
-Reproduction studies with glycopyrrolate were performed in rats at a dietary dose of approximately 65 mg/kg/day (exposure was approximately 320 times the maximum recommended daily human dose of 2 mg on a mg/m2 basis) and rabbits at intramuscular doses of up to 0.5 mg/kg/day (exposure was approximately 5 times the maximum recommended daily human dose on a mg/m2 basis).
-These studies produced no teratogenic effects to the fetus.
-Because animal reproduction studies are not always predictive of human response, this drug should be used during pregnancy only if clearly needed.
-
-Single-dose studies in humans found that very small amounts of glycopyrrolate passed the placental barrier.
-
-### Nonteratogenic Effects
-
-Published literature suggest the following regarding the use of glycopyrrolate during pregnancy.
-Unlike atropine, glycopyrrolate in normal doses (0.004 mg/kg) does not appear to affect fetal heart rate or fetal heart rate variability to a significant degree.
-Concentrations of glycopyrrolate in umbilical venous and aterial blood and in the amniotic fluid are low after intramuscular administration to parturients.
-Therefore, glycopyrrolate does not appear to penetrate through the placental barrier in significant amounts.
-In reproduction studies in rats, dietary administration of glycopyrrolate resulted in diminished rates of pup survival in a dose-related manner.
-
-## Nursing Mothers
-
-It is not known whether this drug is excreted in human milk.
-Because many drugs are excreted in human milk, caution should be exercised when glycopyrrolate injection is administered to a nursing woman.
-As with other anticholinergics, glycopyrrolate may cause suppression of lactation (see ADVERSE REACTIONS).
-
-## Pediatric Use
-
-Due to its benzyl alcohol content, glycopyrrolate injection should not be used in neonates, i.e., patients less than 1 month of age.
-
-Safety and effectiveness in pediatric patients have not been established for the management of peptic ulcer.
-
-Dysrhythmias associated with the use of glycopyrrolate intravenously as a premedicant or during anesthesia have been observed in pediatric patients.
-
-Infants, patients with Down’s syndrome, and pediatric patients with spastic paralysis or brain damage may experience an increased response to anticholinergics, thus increasing the potential for side effects.
-
-A paradoxical reaction characterized by hyperexcitability may occur in pediatric patients taking large doses of anticholinergics including glycopyrrolate injection.
-Infants and young children are especially susceptible to the toxic effects of anticholinergics.
-
-Benzyl alcohol, a component of this drug product, has been associated with serious adverse events and death, particularly in pediatric patients.
-The “gasping syndrome", (characterized by central nervous system depression, metabolic acidosis, gasping respirations, and high levels of benzyl alcohol and its metabolites found in the blood and urine) has been associated with benzyl alcohol dosages >99 mg/kg/day in neonates and low-birth-weight neonates.
-Additional symptoms may include gradual neurological deterioration, seizures, intracranial hemorrhage, hemotologic abnormalities, skin breakdown, hepatic and renal failure, hypotension, bradycardia, and cardiovascular collapse.
-Although normal therapeutic doses of this product deliver amounts of benzyl alcohol that are substantially lower than those reported in association with the “gasping syndrome”, the minimum amount of benzyl alcohol at which toxicity may occur is not known.
-Premature and low-birthweight infants, as well as patients receiving high dosages, may be more likely to develop toxicity.
-Practitioners administering this and other medications containing benzyl alcohol should consider the combined daily metabolic load of benzyl alcohol from all sources.
-
-## Geriatric Use
-
-Clinical Studies of glycopyrrolate injection did not include sufficient numbers of subjects aged 65 and over to determine whether they respond differently from younger subjects.
-Other reported clinical experience has not identified differences in responses between the elderly and younger patients.
-In general, dose selection for an elderly patient should be cautious, usually starting at the low end of the dosing range, reflecting the greater frequency of decreased hepatic, renal, or cardiac function, and of concomitant disease or other therapy.
+Patients may experience sensitivity of the eyes to light.
+Advise patients to protect their eyes from light after receiving Glycopyrrolate Injection.
