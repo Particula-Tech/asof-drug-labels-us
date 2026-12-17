@@ -12,20 +12,6 @@ Rx Only
 
 120 Capsules
 
-PACKAGE LABEL -PRINCIPAL DISPLAY PANEL - 150 MG LABEL
-
-APOTEX CORP. NDC 60505-3801-5
-
-Nilotinib Capsules
-
-Equivalent to 150 mg nilotinib
-
-150 mg
-
-Rx only
-
-500 Capsules
-
 PACKAGE LABEL -PRINCIPAL DISPLAY PANEL - 150 MG OUTER CARTON LABEL
 
 APOTEX CORP. NDC 60505-3801-2
@@ -39,20 +25,6 @@ Equivalent to 150 mg nilotinib
 Rx only
 
 4 x 28 Capsules
-
-PACKAGE LABEL -PRINCIPAL DISPLAY PANEL - 200 MG LABEL
-
-APOTEX CORP. NDC 60505-3802-5
-
-Nilotinib Capsules
-
-Equivalent to 200 mg nilotinib
-
-200 mg
-
-Rx only
-
-500 Capsules
 
 PACKAGE LABEL -PRINCIPAL DISPLAY PANEL - 200 MG OUTER CARTON LABEL
 
