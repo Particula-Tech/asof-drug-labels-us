@@ -35,7 +35,7 @@ An event was considered treatment-emergent if it occurred for the first time or 
 
 Pediatric Patients
 
-Adverse reaction information for pediatric patients was collected in double-blind placebo-controlled studies in 576 pediatric patients 6 to 17 years of age, (286 escitalopram oxalate, 290 placebo) with major depressive disorder.
+Adverse reaction information for pediatric patients was collected in double-blind placebo-controlled studies in 576 pediatric patients 6 to 17 years of age, (286 escitalopram oxalate, 290 placebo) with major depressive disorder and in 273 pediatric patients 7 to 17 years of age (137 escitalopram oxalate, 136 placebo) with generalized anxiety disorder.
 
 The safety and effectiveness of escitalopram oxalate have not been established in pediatric patients less than 12 years of age with MDD or less than 7 years of age with GAD.
 
@@ -65,6 +65,11 @@ Adults
 
 Among the 429 GAD patients who received escitalopram oxalate 10 to 20 mg/day in placebo-controlled trials, 8% discontinued treatment due to an adverse event, as compared to 4% of 427 patients receiving placebo.
 Adverse reactions that were associated with the discontinuation of at least 1% of patients treated with escitalopram oxalate, and for which the rate was at least twice the placebo rate, were nausea (2%), insomnia (1%), and fatigue (1%).
+
+Pediatric Patients
+
+Adverse reactions in pediatric patients 7 to 17 years were associated with discontinuation of 2.9% of 137 patients receiving escitalopram oxalate and 1.5% of 136 patients receiving placebo.
+The most common adverse reaction (incidence at least 1% for escitalopram oxalate and greater than placebo) associated with discontinuation was activation syndrome (1% escitalopram oxalate, 0% placebo), intentional self injury (1% escitalopram oxalate, 0% placebo), epistaxis (1% escitalopram oxalate, 0% placebo), and nausea (1% escitalopram oxalate, 0% placebo).
 
 Incidence of Adverse Reactions in Placebo-Controlled Clinical Trials
 
@@ -124,6 +129,11 @@ The most commonly observed adverse reactions in escitalopram oxalate patients (i
 
 Table 3 enumerates the incidence, rounded to the nearest percent of treatment-emergent adverse reactions that occurred among 429 GAD patients who received escitalopram oxalate 10 to 20 mg/day in placebo-controlled trials.
 Reactions included are those occurring in 2% or more of patients treated with escitalopram oxalate and for which the incidence in patients treated with escitalopram oxalate was greater than the incidence in placebo-treated patients.
+
+Pediatric Patients
+
+The overall profile of adverse reactions in pediatric patients 7 to 17 years in generalized anxiety disorder was generally similar to that seen in adult studies, as shown in Table 3.
+However, the following adverse reactions (excluding those which appear in Table 3) were reported at an incidence of at least 2% for escitalopram oxalate and greater than placebo: dizziness (3% escitalopram oxalate and 2% placebo), nasopharyngitis (3% escitalopram oxalate and 1% placebo), abdominal discomfort (3% escitalopram oxalate and 1% placebo), anxiety (3% escitalopram oxalate and 1% placebo), irritability (2% escitalopram oxalate and 1% placebo), and anger (2% escitalopram oxalate and 0% placebo).
 
 | TABLE 3Adverse Reactions Observed with a Frequency of ≥ 2% and > placebo for Generalized Anxiety Disorder (Adults) |  |  |
 | --- | --- | --- |
@@ -271,9 +281,6 @@ Special Senses: vision blurred, tinnitus.
 
 Urinary System Disorders: urinary frequency, urinary tract infection.
 
-Additional pediatric use information is approved for AbbVie Inc.’s LEXAPRO (escitalopram) oral solution.
-However, due to AbbVie Inc.’s marketing exclusivity rights, this drug product is not labeled with that information.
-
 ## 6.2 Post-Marketing Experience
 
 Adverse Reactions Reported Subsequent to the Marketing of Escitalopram
@@ -317,6 +324,6 @@ Reproductive System and Breast Disorders: menorrhagia, priapism.
 
 Respiratory, Thoracic and Mediastinal Disorders: anosmia, dyspnea, epistaxis, pulmonary embolism, hyposmia, pulmonary hypertension of the newborn.
 
-Skin and Subcutaneous Tissue Disorders: alopecia, angioedema, dermatitis, drug reaction with eosinophilia and systemic symptoms (DRESS), ecchymosis, erythema multiforme, photosensitivity reaction, Stevens Johnson Syndrome, toxic epidermal necrolysis, urticaria.
+Skin and Subcutaneous Tissue Disorders: alopecia, angioedema, cutaneous vasculitis, dermatitis, drug reaction with eosinophilia and systemic symptoms (DRESS), ecchymosis, erythema multiforme, photosensitivity reaction, Stevens Johnson Syndrome, toxic epidermal necrolysis, urticaria.
 
 Vascular Disorders: deep vein thrombosis, flushing, hypertensive crisis, hypotension, orthostatic hypotension, phlebitis, thrombosis.

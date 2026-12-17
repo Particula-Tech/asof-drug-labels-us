@@ -12,7 +12,7 @@ Risk Summary
 Based on data from published observational studies, exposure to SSRIs, particularly in the month before delivery, has been associated with a less than 2-fold increase in the risk of postpartum hemorrhage [see Warnings and Precautions (5.7) and Clinical Considerations].
 
 Available data from published epidemiologic studies and post-marketing reports have not established an increased risk of major birth defects or miscarriage.
-There are risks of persistent pulmonary hypertension of the newborn (PPHN) (see Data) and poor neonatal adaptation (see Clinical Considerations) with exposure to selective serotonin reuptake inhibitors (SSRIs), including escitalopram, during pregnancy.
+There are risks of persistent pulmonary hypertension of the newborn (PPHN) (see Data) and poor neonatal adaptation (see Clinical Considerations) with exposure to selective serotonin reuptake inhibitors (SSRIs), including escitalopram oxalate, during pregnancy.
 There are risks associated with untreated depression in pregnancy (see Clinical Considerations).
 
 In animal reproduction studies, both escitalopram and racemic citalopram have been shown to have adverse effects on embryo/fetal and postnatal development, including fetal structural abnormalities, when administered at doses greater than human therapeutic doses (see Data).
@@ -35,7 +35,7 @@ Use of escitalopram oxalate in the month before delivery may be associated with 
 
 Fetal/Neonatal adverse reactions
 
-Neonates exposed to SSRIs or SNRIs, including escitalopram, late in third trimester have developed complications requiring prolonged hospitalization, respiratory support, and tube feeding.
+Neonates exposed to SSRIs or SNRIs, including escitalopram oxalate, late in third trimester have developed complications requiring prolonged hospitalization, respiratory support, and tube feeding.
 Such complications can arise immediately upon delivery.
 Reported clinical findings have included respiratory distress, cyanosis, apnea, seizures, temperature instability, feeding difficulty, vomiting, hypoglycemia, hypotonia, hypertonia, hyperreflexia, tremor, jitteriness, irritability, and constant crying.
 These features are consistent with either a direct toxic effect of SSRIs and SNRIs or, possibly, a drug discontinuation syndrome.
@@ -101,6 +101,10 @@ In a 24-week, open- label safety study in 118 pediatric patient (aged 7 to 11 ye
 
 Generalized Anxiety Disorder
 
+The safety and effectiveness of escitalopram oxalate for the treatment of generalized anxiety disorder have been established in pediatric patients 7 years of age and older.
+Use of escitalopram oxalate for this indication is supported by evidence from adequate and well-controlled studies in adults with additional evidence from an 8-week, flexible-dose, placebo-controlled study that compared escitalopram oxalate 10 mg to 20 mg once daily to placebo in pediatric patients 7 to 17 years of age with GAD [see Clinical Studies (14.2)].
+The safety of escitalopram oxalate was similar to adult patients with GAD [see Adverse Reactions (6.1)].
+
 The safety and effectiveness of escitalopram oxalate for the treatment of generalized anxiety disorder have not been established in pediatric patients younger than 7 years of age.
 
 Antidepressants increase the risk of suicidal thoughts and behaviors in pediatric patients [see Warnings and Precautions (5.1)].
@@ -116,9 +120,6 @@ However, there was no effect on reproductive function.
 Increased motor activity (both ambulatory and fine movements) was observed in females prior to daily dosing at ≥ 40 mg/kg/day (3.5 times the MRHD based on AUC levels).
 A reversible disruption of learning and memory function was observed in males at 80 mg/kg/day with a NOAEL of 40 mg/kg/day, which was associated with an AUC level 3.5 times those measured at the MRHD in pediatrics.
 There was no effect on learning and memory function in treated female rats.
-
-Additional pediatric use information is approved for AbbVie Inc.’s LEXAPRO (escitalopram) oral solution.
-However, due to AbbVie Inc.’s marketing exclusivity rights, this drug product is not labeled with that information.
 
 ## 8.5 Geriatric Use
 

@@ -58,13 +58,15 @@ Specific Populations
 
 Pediatric Patients
 
+Pediatric patients 7 to 11 years of age: Based on population PK simulations, following multiple dosing of 20 mg/day escitalopram, steady-state Cmax and AUCtau of escitalopram were increased by 93% and 86%, respectively, in pediatric patients with GAD 7 to 11 years of age compared to adults.
+
 Pediatric patients 12 to 17 years of age: In a single dose study of 10 mg escitalopram, AUC of escitalopram decreased by 19%, and Cmax increased by 26% in healthy pediatric subjects 12 to 17 years of age compared to adults.
 Following multiple dosing of 40 mg/day citalopram, escitalopram elimination half-life, steady-state Cmax and AUC were similar in pediatric patients 12 to 17 years of age with MDD compared to adults [see Use in Specific Populations (8.4)].
 
 Geriatric Patients
 
 Escitalopram pharmacokinetics in subjects ≥ 65 years of age were compared to adults in a single-dose and a multiple-dose study.
-Escitalopram AUC and half-life were increased by approximately 50% in elderly subjects, and Cmaxwas unchanged [see Dosage and Administration (2.5), Use in Specific Populations (8.5)].
+Escitalopram AUC and half-life were increased by approximately 50% in elderly subjects, and Cmax was unchanged [see Dosage and Administration (2.5), Use in Specific Populations (8.5)].
 
 Male and Female Patients
 
@@ -125,7 +127,7 @@ Combined administration of racemic citalopram (titrated to 40 mg/day for 28 days
 
 Metoprolol
 
-Administration of 20 mg/day escitalopram for 21 days in healthy volunteers resulted in a 50% increase in Cmax and 82% increase in AUC of the beta-adrenergic blocker metoprolol (given in a single dose of 100 mg).
+Administration of 20 mg/day escitalopram oxalate for 21 days in healthy volunteers resulted in a 50% increase in Cmax and 82% increase in AUC of the beta-adrenergic blocker metoprolol (given in a single dose of 100 mg).
 Increased metoprolol plasma levels have been associated with decreased cardioselectivity.
 Co-administration of escitalopram oxalate and metoprolol had no clinically significant effects on blood pressure or heart rate.
 
@@ -139,6 +141,3 @@ Warfarin
 Administration of 40 mg/day racemic citalopram for 21 days did not affect the pharmacokinetics of warfarin, a CYP3A4 substrate.
 Prothrombin time was increased by 5%.
 The clinical significance of these findings is unknown.
-
-Additional pediatric use information is approved for AbbVie Inc.’s LEXAPRO (escitalopram) oral solution.
-However, due to AbbVie Inc.’s marketing exclusivity rights, this drug product is not labeled with that information.
