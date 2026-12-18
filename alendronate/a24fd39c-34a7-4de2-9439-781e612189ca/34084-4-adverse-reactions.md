@@ -1,8 +1,12 @@
 # 6 ADVERSE REACTIONS
 
+The following clinically significant adverse drug reactions are described elsewhere in the labeling: • Upper Gastrointestinal Adverse Reactions [see Warnings and Precautions (5.1)] • Mineral Metabolism [see Warnings and Precautions (5.2)] • Musculoskeletal Pain [see Warnings and Precautions (5.3)] • Osteonecrosis of the Jaw [see Warnings and Precautions (5.4)] • Atypical Fractures Including Femoral Fractures [see Warnings and Precautions (5.5)] • Renal Impairment [see Warnings and Precautions (5.6)] • Glucocorticoid-Induced Osteoporosis [see Warnings and Precautions (5.7)]
+
 ## 6.1 Clinical Trials Experience
 
 Because clinical trials are conducted under widely varying conditions, adverse reaction rates observed in the clinical trials of a drug cannot be directly compared to rates in the clinical trials of another drug and may not reflect the rates observed in clinical practice.
+
+Treatment of Osteoporosis in Postmenopausal Women
 
 Daily Dosing
 
@@ -11,7 +15,7 @@ Study 1 and Study 2 were identically designed, three-year, placebo-controlled, d
 Overall, 3620 patients were exposed to placebo and 3432 patients exposed to alendronate sodium.
 Patients with pre-existing gastrointestinal disease and concomitant use of non-steroidal anti-inflammatory drugs were included in these clinical trials.
 In Study 1 and Study 2 all women received 500 mg elemental calcium as carbonate.
-In Study 3 and Study 4 all women with dietary calcium intake less than 1000 mg per day received 500 mg calcium and 250 IU Vitamin D per day.
+In Study 3 and Study 4 all women with dietary calcium intake less than 1000 mg per day received 500 mg calcium and 250 international units Vitamin D per day.
 
 Among patients treated with alendronate 10 mg or placebo in Study 1 and Study 2, and all patients in Study 3 and Study 4, the incidence of all-cause mortality was 1.8% in the placebo group and 1.8% in the alendronate sodium group.
 The incidence of serious adverse event was 30.7% in the placebo group and 30.9% in the alendronate sodium group.
@@ -21,7 +25,7 @@ Adverse reactions from these studies considered by the investigators as possibly
 Table 1.
 Osteoporosis Treatment Studies in Postmenopausal Women Adverse Reactions Considered Possibly, Probably, or Definitely Drug Related by the Investigators and Reported in Greater Than or Equal to 1% of Patients
 
-|  | Alendronate sodium 10 mg/day for three years % (n=196) | Placebo % (n=397) | Alendronate sodium 5 mg/day for 2 years and 10 mg/day for either 1 or 2 additional years. % (n=3236) | Placebo % (n=3223) |
+|  | Alendronate sodium 10 mg/day for three years% (n=196) | Placebo % (n=397) | Alendronate sodium 5 mg/day for 2 years and 10 mg/day for either 1 or 2 additional years.% (n=3236) | Placebo % (n=3223) |
 | --- | --- | --- | --- | --- |
 |  | United States/Multinational Studies |  | Fracture Intervention Trail |  |
 | Gastrointestinal |  |  |  |  |
@@ -53,7 +57,7 @@ Aspirin and alendronate sodium were discontinued and the patient recovered.
 In the Study 1 and Study 2 populations, 49-54% had a history of gastrointestinal disorders at baseline and 54-89% used nonsteroidal anti-inflammatory drugs or aspirin at some time during the studies.
 [See Warnings and Precautions (5.1).]
 
-Laboratory Test Findings: In double-blind, multicenter, controlled studies, asymptomatic, mild, and transient decreases in serum calcium and phosphate were observed in approximately 18% and 10%, respectively, of patients taking alendronate sodium versus approximately 12% and 3% of those taking placebo.
+Laboratory Test Findings:In double-blind, multicenter, controlled studies, asymptomatic, mild, and transient decreases in serum calcium and phosphate were observed in approximately 18% and 10%, respectively, of patients taking alendronate sodium versus approximately 12% and 3% of those taking placebo.
 However, the incidences of decreases in serum calcium to less than 8.0 mg/dL (2.0 mM) and serum phosphate to less than or equal to 2.0 mg/dL (0.65 mM) were similar in both treatment groups.
 
 Weekly Dosing
@@ -87,7 +91,6 @@ Daily Dosing
 
 The safety of alendronate 5 mg/day in postmenopausal women 40-60 years of age has been evaluated in three double-blind, placebo-controlled studies involving over 1,400 patients randomized to receive alendronate sodium for either two or three years.
 In these studies the overall safety profiles of alendronate 5 mg/day and placebo were similar.
-
 Discontinuation of therapy due to any clinical adverse event occurred in 7.5% of 642 patients treated with alendronate 5 mg/day and 5.7% of 648 patients treated with placebo.
 
 Weekly Dosing
@@ -164,7 +167,6 @@ The overall safety and tolerability profile in the glucocorticoid-induced osteop
 Paget's Disease of Bone
 
 In clinical studies (osteoporosis and Paget's disease), adverse events reported in 175 patients taking alendronate 40 mg/day for 3-12 months were similar to those in postmenopausal women treated with alendronate 10 mg/day.
-
 However, there was an apparent increased incidence of upper gastrointestinal adverse reactions in patients taking alendronate 40 mg/day (17.7% alendronate sodium vs. 10.2% placebo).
 One case of esophagitis and two cases of gastritis resulted in discontinuation of treatment.
 
@@ -173,26 +175,26 @@ Discontinuation of therapy due to any clinical adverse events occurred in 6.4% o
 
 ## 6.2 Post-Marketing Experience
 
-The following adverse reactions have been identified during post-approval use of alendronate.
+The following adverse reactions have been identified during post-approval use of alendronate or bisphosphonate products.
 Because these reactions are reported voluntarily from a population of uncertain size, it is not always possible to reliably estimate their frequency or establish a causal relationship to drug exposure.
 
-Body as a Whole: hypersensitivity reactions including urticaria and angioedema.
+Body as a Whole:hypersensitivity reactions including urticaria and angioedema.
 Transient symptoms of myalgia, malaise, asthenia and fever have been reported with alendronate, typically in association with initiation of treatment.
 Symptomatic hypocalcemia has occurred, generally in association with predisposing conditions.
 Peripheral edema.
 
-Gastrointestinal: esophagitis, esophageal erosions, esophageal ulcers, esophageal stricture or perforation, and oropharyngeal ulceration.
+Gastrointestinal:esophagitis, esophageal erosions, esophageal ulcers, esophageal stricture or perforation, and oropharyngeal ulceration.
 Gastric or duodenal ulcers, some severe and with complications, have also been reported [see Dosage and Administration (2.6); Warnings and Precautions (5.1)].
 
 Localized osteonecrosis of the jaw, generally associated with tooth extraction and/or local infection with delayed healing, has been reported [see Warnings and Precautions (5.4)].
 
-Musculoskeletal: bone, joint, and/or muscle pain, occasionally severe, and incapacitating [see Warnings and Precautions (5.3)]; joint swelling; low-energy femoral shaft and subtrochanteric fractures [see Warnings and Precautions (5.5)].
+Musculoskeletal:bone, joint, and/or muscle pain, occasionally severe, and incapacitating [see Warnings and Precautions (5.3)]; joint swelling; low-energy femoral shaft and subtrochanteric fractures, and atypical fractures of other bones [see Warnings and Precautions (5.5)].
 
-Nervous System: dizziness and vertigo.
+Nervous System:dizziness and vertigo.
 
-Pulmonary: acute asthma exacerbations.
+Pulmonary:acute asthma exacerbations.
 
-Skin: rash (occasionally with photosensitivity), pruritus, alopecia, severe skin reactions, including Stevens-Johnson syndrome and toxic epidermal necrolysis.
+Skin:rash (occasionally with photosensitivity), pruritus, alopecia, severe skin reactions, including Stevens-Johnson syndrome and toxic epidermal necrolysis.
 
-Special Senses: uveitis, scleritis or episcleritis.
+Special Senses:uveitis, scleritis or episcleritis.
 Cholesteatoma of the external auditory canal (focal osteonecrosis)

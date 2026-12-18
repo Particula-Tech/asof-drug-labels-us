@@ -10,8 +10,8 @@ Once Weekly
 
 Alendronate Sodium Tablets, USP 35 mg*
 
-* EACH TABLET CONTAINS 45.69 mg alendronate sodium (35 mg free acid equivalent).
-USUAL ADULT DOSAGE: One 35 mg tablet once weekly.
+* EACH TABLET CONTAINS45.69 mg alendronate sodium (35 mg free acid equivalent).
+USUAL ADULT DOSAGE:One 35 mg tablet once weekly.
 See accompanying package insert for complete dosage information.
 
 PHARMACIST: Dispense the enclosed Medication Guide to each patient.
@@ -30,8 +30,8 @@ Once Weekly
 
 Alendronate Sodium Tablets, USP 35 mg*
 
-* EACH TABLET CONTAINS 45.69 mg alendronate sodium (35 mg free acid equivalent).
-USUAL ADULT DOSAGE: One 35 mg tablet once weekly.
+* EACH TABLET CONTAINS45.69 mg alendronate sodium (35 mg free acid equivalent).
+USUAL ADULT DOSAGE:One 35 mg tablet once weekly.
 See accompanying package insert for complete dosage information.
 
 PHARMACIST: Dispense the enclosed Medication Guide to each patient.
@@ -50,8 +50,8 @@ Once Weekly
 
 Alendronate Sodium Tablets, USP 35 mg*
 
-* EACH TABLET CONTAINS 45.69 mg alendronate sodium (35 mg free acid equivalent).
-USUAL ADULT DOSAGE: One 35 mg tablet once weekly.
+* EACH TABLET CONTAINS45.69 mg alendronate sodium (35 mg free acid equivalent).
+USUAL ADULT DOSAGE:One 35 mg tablet once weekly.
 See accompanying package insert for complete dosage information.
 
 PHARMACIST: Dispense the Medication Guide provided separately to each patient.
@@ -72,8 +72,8 @@ Once Weekly
 
 Alendronate Sodium Tablets, USP 70 mg*
 
-* EACH TABLET CONTAINS 91.37 mg alendronate sodium (70 mg free acid equivalent).
-USUAL ADULT DOSAGE: One 70 mg tablet once weekly.
+* EACH TABLET CONTAINS91.37 mg alendronate sodium (70 mg free acid equivalent).
+USUAL ADULT DOSAGE:One 70 mg tablet once weekly.
 See accompanying package insert for complete dosage information.
 
 PHARMACIST: Dispense the enclosed Medication Guide to each patient.
@@ -92,8 +92,8 @@ Once Weekly
 
 Alendronate Sodium Tablets, USP 70 mg*
 
-* EACH TABLET CONTAINS 91.37 mg alendronate sodium (70 mg free acid equivalent).
-USUAL ADULT DOSAGE: One 70 mg tablet once weekly.
+* EACH TABLET CONTAINS91.37 mg alendronate sodium (70 mg free acid equivalent).
+USUAL ADULT DOSAGE:One 70 mg tablet once weekly.
 See accompanying package insert for complete dosage information.
 
 PHARMACIST: Dispense the enclosed Medication Guide to each patient.
@@ -112,8 +112,8 @@ Once Weekly
 
 Alendronate Sodium Tablets, USP 70 mg*
 
-* EACH TABLET CONTAINS 91.37 mg alendronate sodium (70 mg free acid equivalent).
-USUAL ADULT DOSAGE: One 70 mg tablet once weekly.
+* EACH TABLET CONTAINS91.37 mg alendronate sodium (70 mg free acid equivalent).
+USUAL ADULT DOSAGE:One 70 mg tablet once weekly.
 See accompanying package insert for complete dosage information.
 
 PHARMACIST: Dispense the Medication Guide provided separately to each patient.

@@ -5,7 +5,7 @@
 Daily Dosing
 
 The efficacy of alendronate 10 mg daily was assessed in four clinical trials.
-Study 1, a three-year, multicenter, double-blind, placebo-controlled, US clinical study enrolled 478 patients with a BMD T-score at or below minus 2.5 with or without a prior vertebral fracture; Study 2, a three-year, multicenter, double blind, placebo controlled Multinational clinical study enrolled 516 patients with a BMD T-score at or below minus 2.5 with or without a prior vertebral fracture; Study 3, the Three-Year Study of the Fracture Intervention Trial (FIT) a study which enrolled 2027 postmenopausal patients with at least one baseline vertebral fracture; and Study 4, the Four-Year Study of FIT: a study which enrolled 4432 postmenopausal patients with low bone mass but without a baseline vertebral fracture.
+Study 1, a three-year, multicenter, double-blind, placebo-controlled, US clinical study enrolled 478 patients with a BMD T-score at or below minus 2.5 with or without a prior vertebral fracture; Study 2, a three-year, multicenter, double-blind, placebo-controlled Multinational clinical study enrolled 516 patients with a BMD T-score at or below minus 2.5 with or without a prior vertebral fracture; Study 3, the Three-Year Study of the Fracture Intervention Trial (FIT) a study which enrolled 2027 postmenopausal patients with at least one baseline vertebral fracture; and Study 4, the Four-Year Study of FIT: a study which enrolled 4432 postmenopausal patients with low bone mass but without a baseline vertebral fracture.
 
 Effect on Fracture Incidence
 
@@ -41,7 +41,7 @@ Furthermore, in this population of patients with baseline vertebral fracture, tr
 In the Three-Year Study of FIT, fractures of the hip occurred in 22 (2.2%) of 1005 patients on placebo and 11 (1.1%) of 1022 patients on alendronate sodium, p=0.047.
 Figure 1 displays the cumulative incidence of hip fractures in this study.
 
-| Figure 1: Cumulative Incidence of Hip Fractures in the Three-Year Study of FIT (patients with radiographic vertebral fracture at baseline) |
+| Figure 1: Cumulative Incidence of Hip Fractures in the Three-Year Study of FIT(patients with radiographic vertebral fracture at baseline) |
 | --- |
 
 Fracture Intervention Trial: Four-Year Study (patients with low bone mass but without a baseline radiographic vertebral fracture)
@@ -51,7 +51,7 @@ The intent of the study was to recruit women with osteoporosis, defined as a bas
 However, due to subsequent revisions to the normative values for femoral neck BMD, 31% of patients were found not to meet this entry criterion and thus this study included both osteoporotic and non-osteoporotic women.
 The results are shown in Table 7 for the patients with osteoporosis.
 
-Table 7: Effect of Alendronate Sodium on Fracture Incidence in Osteoporotic Baseline femoral neck BMD at least 2 SD below the mean for young adult women Patients in the Four-Year Study of FIT (patients without vertebral fracture baseline)
+Table 7: Effect of Alendronate Sodium on Fracture Incidence in Osteoporotic Baseline femoral neck BMD at least 2 SD below the mean for young adult womenPatients in the Four-Year Study of FIT (patients without vertebral fracture baseline)
 
 |  | Alendronate Sodium (n=1545) | Placebo (n=1521) | Absolute Reduction in Fracture Incidence | Relative Reduction in Fracture Risk % |
 | --- | --- | --- | --- | --- |
@@ -78,6 +78,7 @@ Thus, alendronate sodium reduced the incidence of radiographic vertebral fractur
 Effect on Bone Mineral Density
 
 The bone mineral density efficacy of alendronate 10 mg once daily in postmenopausal women, 44 to 84 years of age, with osteoporosis (lumbar spine bone mineral density [BMD] of at least 2 standard deviations below the premenopausal mean) was demonstrated in four double-blind, placebo-controlled clinical studies of two or three years' duration.
+
 Figure 2 shows the mean increases in BMD of the lumbar spine, femoral neck, and trochanter in patients receiving alendronate 10 mg/day relative to placebo-treated patients at three years for each of these studies.
 
 | Figure 2: Osteoporosis Treatment Studies in Postmenopausal Women Increase in BMD Alendronate 10 mg/day at Three Years |
@@ -86,7 +87,7 @@ Figure 2 shows the mean increases in BMD of the lumbar spine, femoral neck, and 
 At three years significant increases in BMD, relative both to baseline and placebo, were seen at each measurement site in each study in patients who received alendronate 10 mg/day.
 Total body BMD also increased significantly in each study, suggesting that the increases in bone mass of the spine and hip did not occur at the expense of other skeletal sites.
 Increases in BMD were evident as early as three months and continued throughout the three years of treatment.
-(See Figure 3 for lumbar spine results.)
+(See Figure 3for lumbar spine results.)
 In the two-year extension of these studies, treatment of 147 patients with alendronate 10 mg/day resulted in continued increases in BMD at the lumbar spine and trochanter (absolute additional increases between years 3 and 5: lumbar spine, 0.94%; trochanter, 0.88%).
 BMD at the femoral neck, forearm and total body were maintained.
 Alendronate sodium was similarly effective regardless of age, race, baseline rate of bone turnover, and baseline BMD in the range studied (at least 2 standard deviations below the premenopausal mean).
@@ -105,7 +106,7 @@ These data, together with the normal bone histology and increased bone strength 
 Effect on Height
 
 Alendronate sodium, over a three- or four-year period, was associated with statistically significant reductions in loss of height vs. placebo in patients with and without baseline radiographic vertebral fractures.
-At the end of the FIT studies the between-treatment group differences were 3.2 mm in the Three-Year Study and 1.3 mm in the Four-Year Study.
+At the end of the FIT studies, the between-treatment group differences were 3.2 mm in the Three-Year Study and 1.3 mm in the Four-Year Study.
 
 Weekly Dosing
 
@@ -212,6 +213,7 @@ Figure 6 shows the mean percent changes from baseline in serum alkaline phosphat
 At six months the suppression in alkaline phosphatase in patients treated with alendronate sodium was significantly greater than that achieved with etidronate and contrasted with the complete lack of response in placebo-treated patients.
 Response (defined as either normalization of serum alkaline phosphatase or decrease from baseline greater than or equal to 60%) occurred in approximately 85% of patients treated with alendronate sodium in the combined studies vs. 30% in the etidronate group and 0% in the placebo group.
 Alendronate sodium was similarly effective regardless of age, gender, race, prior use of other bisphosphonates, or baseline alkaline phosphatase within the range studied (at least twice the upper limit of normal).
+
 Bone histology was evaluated in 33 patients with Paget's disease treated with alendronate 40 mg/day for 6 months.
 As in patients treated for osteoporosis [see Clinical Studies (14.1)], alendronate sodium did not impair mineralization, and the expected decrease in the rate of bone turnover was observed.
 Normal lamellar bone was produced during treatment with alendronate sodium, even where preexisting bone was woven and disorganized.

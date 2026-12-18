@@ -1,10 +1,10 @@
 # 11 DESCRIPTION
 
 Alendronate sodium is a bisphosphonate that acts as a specific inhibitor of osteoclast-mediated bone resorption.
-
 Bisphosphonates are synthetic analogs of pyrophosphate that bind to the hydroxyapatite found in bone.
 
 Alendronate sodium is chemically described as (4-amino-1-hydroxybutylidene) bisphosphonic acid monosodium salt trihydrate.
+
 The empirical formula of alendronate sodium is C 4H 12NNaO 7P 2∙3H 2O and its formula weight is 325.12.
 The structural formula is:
 

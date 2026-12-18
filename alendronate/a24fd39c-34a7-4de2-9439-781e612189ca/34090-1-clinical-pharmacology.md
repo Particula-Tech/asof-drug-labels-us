@@ -39,6 +39,7 @@ In osteoporosis treatment studies alendronate 10 mg/day decreased the markers of
 In osteoporosis prevention studies alendronate 5 mg/day decreased osteocalcin and total serum alkaline phosphatase by approximately 40% and 15%, respectively.
 Similar reductions in the rate of bone turnover were observed in postmenopausal women during one-year studies with once weekly alendronate 70 mg for the treatment of osteoporosis and once weekly alendronate 35 mg for the prevention of osteoporosis.
 These data indicate that the rate of bone turnover reached a new steady-state, despite the progressive increase in the total amount of alendronate deposited within bone.
+
 As a result of inhibition of bone resorption, asymptomatic reductions in serum calcium and phosphate concentrations were also observed following treatment with alendronate sodium.
 In the long-term studies, reductions from baseline in serum calcium (approximately 2%) and phosphate (approximately 4 to 6%) were evident the first month after the initiation of alendronate 10 mg.
 No further decreases in serum calcium were observed for the five-year duration of treatment; however, serum phosphate returned toward prestudy levels during years three through five.
@@ -79,6 +80,7 @@ Absorption
 
 Relative to an intravenous reference dose, the mean oral bioavailability of alendronate in women was 0.64% for doses ranging from 5 to 70 mg when administered after an overnight fast and two hours before a standardized breakfast.
 Oral bioavailability of the 10 mg tablet in men (0.59%) was similar to that in women when administered after an overnight fast and 2 hours before breakfast.
+
 Alendronate sodium 70 mg oral solution and alendronate sodium 70 mg tablet are equally bioavailable.
 
 A study examining the effect of timing of a meal on the bioavailability of alendronate was performed in 49 postmenopausal women.
@@ -105,29 +107,27 @@ Following a single intravenous dose of [14C]alendronate, approximately 50% of th
 Following a single 10 mg intravenous dose, the renal clearance of alendronate was 71 mL/min (64, 78; 90% confidence interval [CI]), and systemic clearance did not exceed 200 mL/min.
 Plasma concentrations fell by more than 95% within 6 hours following intravenous administration.
 The terminal half-life in humans is estimated to exceed 10 years, probably reflecting release of alendronate from the skeleton.
-
 Based on the above, it is estimated that after 10 years of oral treatment with alendronate (10 mg daily) the amount of alendronate released daily from the skeleton is approximately 25% of that absorbed from the gastrointestinal tract.
 
 Specific Populations
 
-Gender: Bioavailability and the fraction of an intravenous dose excreted in urine were similar in men and women.
+Gender:Bioavailability and the fraction of an intravenous dose excreted in urine were similar in men and women.
 
-Geriatric: Bioavailability and disposition (urinary excretion) were similar in elderly and younger patients.
+Geriatric:Bioavailability and disposition (urinary excretion) were similar in elderly and younger patients.
 No dosage adjustment is necessary in elderly patients.
 
-Race: Pharmacokinetic differences due to race have not been studied.
+Race:Pharmacokinetic differences due to race have not been studied.
 
-Renal Impairment: Preclinical studies show that, in rats with kidney failure, increasing amounts of drug are present in plasma, kidney, spleen, and tibia.
+Renal Impairment:Preclinical studies show that, in rats with kidney failure, increasing amounts of drug are present in plasma, kidney, spleen, and tibia.
 In healthy controls, drug that is not deposited in bone is rapidly excreted in the urine.
 No evidence of saturation of bone uptake was found after 3 weeks dosing with cumulative intravenous doses of 35 mg/kg in young male rats.
 Although no formal renal impairment pharmacokinetic study has been conducted in patients, it is likely that, as in animals, elimination of alendronate via the kidney will be reduced in patients with impaired renal function.
-
 Therefore, somewhat greater accumulation of alendronate in bone might be expected in patients with impaired renal function.
 
 No dosage adjustment is necessary for patients with creatinine clearance 35 to 60 mL/min.
 Alendronate sodium is not recommended for patients with creatinine clearance less than 35 mL/min due to lack of experience with alendronate in renal failure.
 
-Hepatic Impairment: As there is evidence that alendronate is not metabolized or excreted in the bile, no studies were conducted in patients with hepatic impairment.
+Hepatic Impairment:As there is evidence that alendronate is not metabolized or excreted in the bile, no studies were conducted in patients with hepatic impairment.
 No dosage adjustment is necessary.
 
 Drug Interactions

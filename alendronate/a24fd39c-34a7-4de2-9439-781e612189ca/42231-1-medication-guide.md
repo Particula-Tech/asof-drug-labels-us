@@ -13,19 +13,18 @@ Alendronate sodium tablets can cause serious side effects including:
 2. Low calcium levels in your blood (hypocalcemia)
 3. Bone, joint, or muscle pain
 4. Severe jaw bone problems (osteonecrosis)
-5. Unusual thigh bone fractures
+5. Unusual breaks in thigh and other bones
 
-- Esophagus problems.
+- 1.
+  Esophagus problems.
 
-Some people who take alendronate sodium tablets may develop problems in the esophagus (the tube that connects the mouth and the stomach).
+Some people who take alendronate sodium tablets may develop problems in the esophagus (the tube that connects the mouth and the stomach).These problems include irritation, inflammation, or ulcers of the esophagus which may sometimes bleed.
 
-These problems include irritation, inflammation, or ulcers of the esophagus which may sometimes bleed.
-
-- It is important that you take alendronate sodium tablets exactly as prescribed to help lower your chance of getting esophagus problems.
-  (See the section " How should I take alendronate sodium tablets?")
+- It is important that you take alendronate sodium tablets exactly as prescribed to help lower your chance of getting esophagus problems.(See the section " How should I take alendronate sodium tablets?")
 - Stop taking alendronate sodium tablets and call your doctor right away if you get chest pain, new or worsening heartburn, or have trouble or pain when you swallow.
 
-- Low calcium levels in your blood (hypocalcemia).
+- 2.
+  Low calcium levels in your blood (hypocalcemia).
 
 Alendronate sodium tablets may lower the calcium levels in your blood.
 If you have low blood calcium before you start taking alendronate sodium tablets, it may get worse during treatment.
@@ -39,21 +38,25 @@ Call your doctor right away if you have symptoms of low blood calcium such as:
 Your doctor may prescribe calcium and vitamin D to help prevent low calcium levels in your blood, while you take alendronate sodium tablets.
 Take calcium and vitamin D as your doctor tells you to.
 
-- Bone, joint, or muscle pain.
+- 3.
+  Bone, joint, or muscle pain.
 
 Some people who take alendronate sodium tablets develop severe bone, joint, or muscle pain.
 
-- Severe jaw bone problems (osteonecrosis).
+- 4.
+  Severe jaw bone problems (osteonecrosis).
 
 Severe jaw bone problems may happen when you take alendronate sodium tablets.
 Your doctor should examine your mouth before you start alendronate sodium tablets.
 Your doctor may tell you to see your dentist before you start alendronate sodium tablets.
 It is important for you to practice good mouth care during treatment with alendronate sodium tablets.
 
-- Unusual thigh bone fractures.
+- 5.
+  Unusual breaks in thigh and other bones.
 
-Some people have developed unusual fractures in their thigh bone.
-Symptoms of a fracture may include new or unusual pain in your hip, groin, or thigh.
+Some people have had unusual bone breaks, including thigh bone when taking alendronate sodium tablets.
+A break in the thigh bone can feel like a new pain in your hip, groin, or thigh.
+People taking alendronate sodium tablets can also have breaks in other bones.
 
 Call your doctor right away if you have any of these side effects.
 
@@ -93,8 +96,7 @@ Before you start alendronate sodium tablets, be sure to talk to your doctor if y
 - Have kidney problems
 - Have been told you have trouble absorbing minerals in your stomach or intestines (malabsorption syndrome)
 - Are pregnant, trying to become pregnant or suspect that you are pregnant.
-  If you become pregnant while taking alendronate sodium tablets, stop taking it and contact your doctor.
-  It is not known if alendronate sodium tablets can harm your unborn baby.
+  If you become pregnant while taking alendronate sodium tablets, stop taking it and contact your doctor.It is not known if alendronate sodium tablets can harm your unborn baby.
 - Are breast-feeding or plan to breast-feed.
   It is not known if alendronate sodium passes into your milk and may harm your baby.
 
@@ -104,7 +106,7 @@ Especially tell your doctor if you take:
 - aspirin
 - Nonsteroidal Anti-Inflammatory (NSAID) medicines
 
-Tell your doctor about all the medicines you take, including prescription and non-prescription medicines, vitamins, and herbal supplements.
+Tell your doctor about all the medicines you take,including prescription and non-prescription medicines, vitamins, and herbal supplements.
 Certain medicines may affect how alendronate sodium tablet works.
 
 Know the medicines you take.
@@ -114,11 +116,11 @@ How should I take alendronate sodium tablets?
 
 - Take alendronate sodium tablets exactly as your doctor tells you.
 - Alendronate sodium tablet works only if taken on an empty stomach.
-- Take alendronate sodium tablets, after you get up for the day and before taking your first food, drink, or other medicine.
+- Take alendronate sodium tablets, afteryou get up for the day and beforetaking your first food, drink, or other medicine.
 - Take alendronate sodium tablets while you are sitting or standing.
 - Do not chew or suck on a tablet of alendronate sodium.
-- Swallow alendronate sodium tablet with a full glass (6-8 oz) of plain water only.
-- Do not take alendronate sodium tablets with mineral water, coffee, tea, soda, or juice.
+- Swallow alendronate sodium tablet with a full glass (6-8 oz) of plain wateronly.
+- Do nottake alendronate sodium tablets with mineral water, coffee, tea, soda, or juice.
 - If you take Alendronate Sodium Tablets Daily:
 - Take 1 alendronate sodium tablet one time a day, every day after you get up for the day and before taking your first food, drink, or other medicine.
 - If you take Once Weekly Alendronate Sodium Tablets:
@@ -159,6 +161,7 @@ The most common side effects of alendronate sodium tablets are:
 - Nausea
 
 You may get allergic reactions, such as hives or swelling of your face, lips, tongue, or throat.
+
 Worsening of asthma has been reported.
 
 Tell your doctor if you have any side effect that bothers you or that does not go away.
@@ -206,4 +209,4 @@ Hangzhou, 310051, CHINA
 
 This Medication Guide has been approved by the U.S. Food and Drug Administration.
 
-Revised: 02/2020
+Revised: 08/2026

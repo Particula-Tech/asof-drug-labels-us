@@ -10,8 +10,8 @@ Parafollicular cell (thyroid) adenomas were increased in high-dose male rats (p=
 These doses are equivalent to approximately 0.3 and 1 times the 40 mg clinical daily dose based on surface area, mg/m 2.
 The relevance of this finding to humans is unknown.
 
-Alendronate was not genotoxic in the in vitro microbial mutagenesis assay with and without metabolic activation, in an in vitro mammalian cell mutagenesis assay, in an in vitro alkaline elution assay in rat hepatocytes, and in an in vivo chromosomal aberration assay in mice.
-In an in vitro chromosomal aberration assay in Chinese hamster ovary cells, however, alendronate gave equivocal results.
+Alendronate was not genotoxic in the in vitromicrobial mutagenesis assay with and without metabolic activation, in an in vitromammalian cell mutagenesis assay, in an in vitroalkaline elution assay in rat hepatocytes, and in an in vivochromosomal aberration assay in mice.
+In an in vitrochromosomal aberration assay in Chinese hamster ovary cells, however, alendronate gave equivocal results.
 
 Alendronate had no effect on fertility (male or female) in rats at oral doses up to 5 mg/kg/day (approximately 1 times the 40 mg clinical daily dose based on surface area, mg/m 2).
 
