@@ -19,29 +19,33 @@ Other than the initial six-month taper, prescribers should consider discontinuin
 
 ## 2.3 Dilution Instructions
 
-- 1.
-  Use aseptic technique when preparing TYRUKO solution for intravenous infusion.
-  Each vial is intended for single use only.
-  Discard any unused portion.
+1.
+Use aseptic technique when preparing TYRUKO solution for intravenous infusion.
+Each vial is intended for single use only.
+Discard any unused portion.
 
-1. 2.
-   TYRUKO is a colorless and clear to slightly opalescent solution.
-   Inspect the TYRUKO vial for particulate material and discoloration prior to dilution and administration.
-   If visible particulates are observed and/or the liquid in the vial is discolored, the vial must not be used.
-2. 3.
-   To prepare the diluted solution, withdraw 15 mL of TYRUKO from the vial using a sterile needle and syringe.
-   Inject TYRUKO into 100 mL of 0.9% Sodium Chloride Injection, USP.
-   No other intravenous diluents may be used to prepare the TYRUKO diluted solution.
-3. 4.
-   Gently invert the TYRUKO diluted solution to mix completely.
-   Do not shake.
-   Inspect the solution visually for particulate material prior to administration.
-4. 5.
-   The final dosage diluted solution has a concentration of 2.6 mg/mL.
-5. 6.
-   Following dilution, infuse TYRUKO solution immediately, or refrigerate the diluted solution at 2°C to 8°C, and use within 4 hours.
-   If stored at 2°C to 8°C, allow the diluted solution to warm to room temperature prior to infusion.
-   DO NOT FREEZE.
+2.
+TYRUKO is a colorless and clear to slightly opalescent solution.
+Inspect the TYRUKO vial for particulate material and discoloration prior to dilution and administration.
+If visible particulates are observed and/or the liquid in the vial is discolored, the vial must not be used.
+
+3.
+To prepare the diluted solution, withdraw 15 mL of TYRUKO from the vial using a sterile needle and syringe.
+Inject TYRUKO into 100 mL of 0.9% Sodium Chloride Injection, USP.
+No other intravenous diluents may be used to prepare the TYRUKO diluted solution.
+
+4.
+Gently invert the TYRUKO diluted solution to mix completely.
+Do not shake.
+Inspect the solution visually for particulate material prior to administration.
+
+5.
+The final dosage diluted solution has a concentration of 2.6 mg/mL.
+
+6.
+Following dilution, infuse TYRUKO solution immediately, or refrigerate the diluted solution at 2°C to 8°C, and use within 96 hours.
+If stored at 2°C to 8°C, allow the diluted solution to warm to room temperature prior to infusion.
+DO NOT FREEZE.
 
 ## 2.4 Administration Instructions
 

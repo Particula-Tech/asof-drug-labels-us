@@ -61,7 +61,7 @@ Instruct patients that if they become pregnant or plan to become pregnant while 
 
 TYRUKO (natalizumab-sztn)
 
-Manufactured by: Sandoz Inc. Princeton, NJ 08540
+Manufactured by: Sandoz Inc. Plainsboro, NJ 08536
 
 US License No. 2003
 

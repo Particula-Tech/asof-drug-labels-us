@@ -98,7 +98,7 @@ Table 4: Adverse Reactions in Study CD3 (Maintenance Study)
 | Musculoskeletal and Connective Tissue Back pain | 12 | 8 |
 | Menstrual Disorder Dysmenorrhea** | 6 | 3 |
 
-* Occurred at an incidence of at least 2% higher in natalizumab -treated patients than placebo-treated patients.
+* Occurred at an incidence of at least 2% higher in natalizumab-treated patients than placebo-treated patients.
 
 ** Percentage based on female patients only.
 
