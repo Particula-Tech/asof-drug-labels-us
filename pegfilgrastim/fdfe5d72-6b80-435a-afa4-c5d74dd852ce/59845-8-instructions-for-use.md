@@ -116,9 +116,9 @@ Neulasta® (pegfilgrastim)
 
 Manufactured by: Amgen Inc. One Amgen Center Drive Thousand Oaks, California 91320-1799 US License No. 1080
 
-Patent: http://pat.amgen.com/onpro/ © 2002 to 2025 Amgen Inc. All rights reserved.
+Patent: http://pat.amgen.com/onpro/ © 2002 to 2026 Amgen Inc. All rights reserved.
 
-http://www.neulasta.com/ 1-844-MYNEULASTA (1-844-696-3852) Revised: 08/2025 V14
+http://www.neulasta.com/ 1-844-MYNEULASTA (1-844-696-3852) Revised: 11/2026 V15
 
 Before You Begin
 
@@ -130,22 +130,22 @@ Before You Begin
 
 | Symbol | Meaning |
 | --- | --- |
-|  | Do not reuse this on-body injector. Single-use only |
-|  | Refer to Instructions for Use |
-|  | Do not use if packaging is damaged |
-|  | Temperature limitation |
-|  | Humidity limitation |
-|  | Expiration date (use by date) |
-|  | Reference/model number |
-|  | Lot number |
-|  | Type BF medical device (protection from electrical shock) |
-|  | Sterilized by ethylene oxide |
-|  | Waterproof up to 8 feet for 1 hour |
-|  | Prescription use only |
+|  | Do not Reuse |
+|  | Refer to Instruction Manual / Booklet |
+|  | Do not use if Package is Damaged and Consult IFU |
+|  | Temperature Limit |
+|  | Humidity Limitation |
+|  | Use-By Date |
+|  | Catalogue Number |
+|  | Batch Code |
+|  | Type BF Applied Part |
+|  | Sterilized Using Ethylene Oxide / Single Sterile Barrier System |
+|  | Waterproof to 8 Feet for Up to 60 Minutes |
+|  | Prescription Use Only |
 |  | MR Unsafe |
-|  | On-body injector for Neulasta® (pegfilgrastim) |
-|  | Neulasta® (pegfilgrastim) prefilled syringe |
-|  | Pressure Limitation |
+|  | On-Body Injector for Neulasta® (pegfilgrastim) |
+|  | Neulasta® (pegfilgrastim) Prefilled Syringe |
+|  | Atmospheric Pressure Limitation |
 
 Do not expose the on-body injector for Neulasta to the following environments as the on-body injector may be damaged and the patient could be injured:
 
