@@ -67,8 +67,8 @@ You may report side effects to FDA at 1-800-FDA-1088.
 
 How should I store BRYHALI?
 
-- • Store BRYHALI at room temperature between 68° to 77°F (20° to 25°C).
-- • Protect from freezing.
+- •Store BRYHALI at room temperature between 68° to 77°F (20° to 25°C).
+- •Protect from freezing.
 - Keep BRYHALI and all medicines out of the reach of children.
 
 General information about the safe and effective use of BRYHALI.
@@ -87,13 +87,14 @@ Inactive ingredients: carbomer copolymer type B, carbomer homopolymer type A, di
 
 Distributed by: Bausch Health US, LLC, Bridgewater, NJ 08807 USA Manufactured by: Bausch Health Companies Inc., Laval, Quebec H7L 4A8, Canada
 
-U.S. Patent Numbers: 8,809,307 and 10,478,502
+Patented.
+See https://patents.ortho-dermatologics.com for US patent information.
 
-BRYHALI is a trademark of Bausch Health Companies Inc. or its affiliates.
+BRYHALI is a registered trademark of Bausch Health Companies Inc. or its affiliates.
 
-© 2020 Bausch Health Companies Inc. or its affiliates
+© 2026 Bausch Health Companies Inc. or its affiliates
 
 - For more information, go to www.bauschhealth.com or call 1-800-321-4576.
 - This Patient Information has been approved by the U.S. Food and Drug Administration.
-- 9652104
-- Revised: 06/2020
+
+Revised: 12/2026 9652105

@@ -1,6 +1,6 @@
 # 16 HOW SUPPLIED/STORAGE AND HANDLING
 
-BRYHALI (halobetasol propionate) lotion, 0.01% is a white to off-white lotion supplied in a white aluminum tube as follows:
+BRYHALI (halobetasol propionate) Lotion, 0.01% is a white to off-white lotion supplied in a white aluminum tube as follows:
 
 - •60 g (NDC 0187-0002-60)
 - •100 g (NDC 0187-0002-01)

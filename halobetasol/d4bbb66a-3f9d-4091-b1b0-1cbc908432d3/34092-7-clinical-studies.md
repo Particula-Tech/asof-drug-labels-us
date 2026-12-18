@@ -13,7 +13,7 @@ Figure 1 shows the primary and secondary efficacy results over time.
 
 Table 2: Primary Efficacy Results at Week 8 in Subjects with Moderate to Severe Plaque Psoriasis
 
-| N=143 | N=74 | N=142 | N=71 |  |
+| (N=143) | (N=74) | (N=142) | (N=71) |  |
 | --- | --- | --- | --- | --- |
 |  | Trial 1 |  | Trial 2 |  |
 | BRYHALI | Vehicle | BRYHALI | Vehicle |  |

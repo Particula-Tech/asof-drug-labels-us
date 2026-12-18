@@ -1,6 +1,6 @@
 # 11 DESCRIPTION
 
-BRYHALI (halobetasol propionate) lotion contains a corticosteroid, halobetasol propionate, as the active ingredient in a white to off-white lotion formulation intended for topical use.
+BRYHALI® (halobetasol propionate) Lotion contains a corticosteroid, halobetasol propionate, as the active ingredient in a white to off-white lotion formulation intended for topical use.
 
 Halobetasol propionate is a synthetic corticosteroid.
 The chemical name for halobetasol propionate is 21-chloro-6α, 9-difluoro-11β, 17-dihydroxy-16β-methylpregna-1, 4-diene-3, 20 –dione, 17-propionate.

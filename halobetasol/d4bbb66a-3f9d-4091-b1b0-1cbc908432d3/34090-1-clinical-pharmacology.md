@@ -18,7 +18,7 @@ An approximate dose of 7 g BRYHALI Lotion was applied once daily for 8 weeks.
 An abnormal HPA axis suppression test, as indicated by a 30-minute post-stimulation cortisol level ≤18 mcg/dL, was reported for 1 (5.6%) subject at Week 4 and for 3 (15.8%) subjects at Week 8.
 The subject suppressed at Week 4 was also suppressed at Week 8.
 These effects were reversible as recovery of HPA axis function was generally prompt with the discontinuation of treatment.
-[See Warnings and Precautions (5.1).]
+[See Warnings and Precautions (5.1)].
 
 ## 12.3 Pharmacokinetics
 
